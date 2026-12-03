@@ -1,0 +1,48 @@
+{
+  "id": "reference-vanmoof-s6-persistent-buy-action",
+  "title": "VanMoof S6 ? Purchase action below the hero",
+  "source_url": "https://www.vanmoof.com/en-NL/our-rides/s6",
+  "source_site_category": "e-commerce",
+  "chapter": "journeys",
+  "feature": "Purchase action below the hero",
+  "task": "Read product details without losing purchase access",
+  "tags": [
+    "VanMoof",
+    "mobility",
+    "benchmarking-pro",
+    "journeys",
+    "product-page"
+  ],
+  "applicable_site_categories": {
+    "e-commerce": "Use for similar product discovery or purchase tasks.",
+    "corporate-business": "Adapt to a public product showcase with a focused range."
+  },
+  "user_opinions": [
+    {
+      "date": "2026-12-03",
+      "note": "I like having Buy Now visible while I browse, but the page gives me more detail than I need for an initial buying decision."
+    }
+  ],
+  "applications": [],
+  "transfer": "Show a primary purchase action in the hero and a compact version below it. Put price, warranty and other buying essentials before optional technical detail.",
+  "acceptance": "Given the hero action scrolls out of view, when the visitor reaches the product introduction, then a compact purchase action is still available without obscuring content.",
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "user-demonstrated",
+      "evidence": "live-demonstration",
+      "result": "The user described Buy Now remaining visible while scrolling through product details.",
+      "limits": "User-led walkthrough. Scroll-linked zoom, timings, hover effects, and device variants remain unverified."
+    }
+  ],
+  "agent_checks": [
+    {
+      "date": "2026-12-03",
+      "basis": "live-interaction",
+      "environment": "Visible Chrome for Windows, desktop window",
+      "action": "Inspect the hero and scroll into the first product introduction.",
+      "result": "The hero button was replaced in view by a compact lower-right warranty and Buy Now bar. The centered header remained visible.",
+      "limits": "One window. CSS viewport dimensions were not measured. No purchase was started."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "reference-vanmoof-s6-rounded-scroll-linked-video",
+  "title": "VanMoof S6 ? Rounded scroll-linked video",
+  "source_url": "https://www.vanmoof.com/en-NL/our-rides/s6",
+  "source_site_category": "e-commerce",
+  "chapter": "motion",
+  "feature": "Rounded scroll-linked video",
+  "task": "Explore rounded product media while scrolling",
+  "tags": [
+    "VanMoof",
+    "mobility",
+    "benchmarking-pro",
+    "motion",
+    "product-page"
+  ],
+  "applicable_site_categories": {
+    "e-commerce": "Use for similar product discovery or purchase tasks.",
+    "corporate-business": "Adapt to a public product showcase with a focused range."
+  },
+  "user_opinions": [
+    {
+      "date": "2026-12-03",
+      "note": "I like the rounded video crops and the way the media scales as I scroll in either direction."
+    }
+  ],
+  "applications": [],
+  "transfer": "Keep a stable rounded frame and drive the media scale from scroll progress. Leave text stable and provide a static crop for reduced motion.",
+  "acceptance": "Given motion is enabled, when the visitor scrolls through the section and reverses direction, then the scale follows the scroll both ways.",
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "user-demonstrated",
+      "evidence": "live-demonstration",
+      "result": "The user reported a rounded video that scales with scrolling and reverses on reverse scrolling.",
+      "limits": "User-led walkthrough. Scroll-linked zoom, timings, hover effects, and device variants remain unverified."
+    }
+  ]
+}

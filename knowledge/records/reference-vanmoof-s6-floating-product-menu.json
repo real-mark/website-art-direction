@@ -1,0 +1,48 @@
+{
+  "id": "reference-vanmoof-s6-floating-product-menu",
+  "title": "VanMoof S6 ? Floating product menu",
+  "source_url": "https://www.vanmoof.com/en-NL/our-rides/s6",
+  "source_site_category": "e-commerce",
+  "chapter": "navigation",
+  "feature": "Floating product menu",
+  "task": "Open product navigation without leaving the product view",
+  "tags": [
+    "VanMoof",
+    "mobility",
+    "benchmarking-pro",
+    "navigation",
+    "product-page"
+  ],
+  "applicable_site_categories": {
+    "e-commerce": "Use for similar product discovery or purchase tasks.",
+    "corporate-business": "Adapt to a public product showcase with a focused range."
+  },
+  "user_opinions": [
+    {
+      "date": "2026-12-03",
+      "note": "I like the centered logo, floating translucent panel, slow expansion and product cutouts."
+    }
+  ],
+  "applications": [],
+  "transfer": "Use a centered compact navigation bar that expands in place. Keep the close action in a stable location and group the main product choices before secondary links.",
+  "acceptance": "Given the menu is closed, when the visitor opens and closes it, then product choices appear and the compact header returns.",
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "user-demonstrated",
+      "evidence": "live-demonstration",
+      "result": "The user described the expandable header and product hover feedback.",
+      "limits": "User-led walkthrough. Scroll-linked zoom, timings, hover effects, and device variants remain unverified."
+    }
+  ],
+  "agent_checks": [
+    {
+      "date": "2026-12-03",
+      "basis": "live-interaction",
+      "environment": "Visible Chrome for Windows, desktop window",
+      "action": "Open Menu, then use the same control to close it.",
+      "result": "The header expanded into a translucent panel with S6 and S6 Open product imagery, secondary links and a locale control, then returned to its compact form.",
+      "limits": "One window. CSS viewport dimensions were not measured. No purchase was started."
+    }
+  ]
+}

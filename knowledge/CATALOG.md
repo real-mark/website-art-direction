@@ -139,6 +139,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | [Gucci · dual handbag taxonomy](records/reference-gucci-dual-handbag-taxonomy.json) | No browser profile |
 | [OpenRouter · model filter panel and compact listings](records/reference-openrouter-model-filter-panel-and-compact-listings.json) | Mobile phone |
 | [USWDS extended mega menu and touch drawer](records/uswds-responsive-mega-menu.json) | Mobile phone, Android phone, Tablet portrait, Desktop |
+| [VanMoof S6 ? Floating product menu](records/reference-vanmoof-s6-floating-product-menu.json) | No browser profile |
 
 ## Motion and interaction
 
@@ -146,6 +147,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | --- | --- |
 | [Astro Docs fixed header during scroll](records/astro-docs-fixed-header.json) | Mobile phone, Android phone, Tablet portrait, Desktop |
 | [USWDS download button outline on hover](records/uswds-outline-button-hover.json) | Desktop |
+| [VanMoof S6 ? Rounded scroll-linked video](records/reference-vanmoof-s6-rounded-scroll-linked-video.json) | No browser profile |
 
 ## Visitor journeys
 
@@ -153,6 +155,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | --- | --- |
 | [Hims · goal-led intake routing](records/reference-hims-goal-led-intake-routing.json) | No browser profile |
 | [Tesla · starting price and exclusions disclosure](records/reference-tesla-starting-price-and-exclusions-disclosure.json) | No browser profile |
+| [VanMoof S6 ? Purchase action below the hero](records/reference-vanmoof-s6-persistent-buy-action.json) | No browser profile |
 | [Warby Parker · browse or guided style choice](records/reference-warby-parker-browse-or-guided-style-choice.json) | No browser profile |
 
 ## Browse by website category
@@ -172,6 +175,9 @@ Direct source means the observation came from that site type. Transfer candidate
 - [Tesla · starting price and exclusions disclosure](records/reference-tesla-starting-price-and-exclusions-disclosure.json) (Direct source)
 - [VanMoof · oversized model identifier on a mobile feature card](records/reference-vanmoof-oversized-model-identifier-on-a-mobile-feature-card.json) (Direct source)
 - [Astro homepage responsive hero type](records/astro-responsive-hero-type.json) (Transfer candidate)
+- [VanMoof S6 ? Floating product menu](records/reference-vanmoof-s6-floating-product-menu.json) (Transfer candidate)
+- [VanMoof S6 ? Purchase action below the hero](records/reference-vanmoof-s6-persistent-buy-action.json) (Transfer candidate)
+- [VanMoof S6 ? Rounded scroll-linked video](records/reference-vanmoof-s6-rounded-scroll-linked-video.json) (Transfer candidate)
 
 ### Landing page
 
@@ -205,6 +211,9 @@ Direct source means the observation came from that site type. Transfer candidate
 - [Patagonia · opening hierarchy and first scroll](records/reference-patagonia-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [SSENSE · opening hierarchy and first scroll](records/reference-ssense-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [UNIQLO · opening hierarchy and first scroll](records/reference-uniqlo-opening-hierarchy-and-first-scroll.json) (Direct source)
+- [VanMoof S6 ? Floating product menu](records/reference-vanmoof-s6-floating-product-menu.json) (Direct source)
+- [VanMoof S6 ? Purchase action below the hero](records/reference-vanmoof-s6-persistent-buy-action.json) (Direct source)
+- [VanMoof S6 ? Rounded scroll-linked video](records/reference-vanmoof-s6-rounded-scroll-linked-video.json) (Direct source)
 - [Warby Parker · browse or guided style choice](records/reference-warby-parker-browse-or-guided-style-choice.json) (Direct source)
 - [Warby Parker · opening hierarchy and first scroll](records/reference-warby-parker-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [USWDS extended mega menu and touch drawer](records/uswds-responsive-mega-menu.json) (Transfer candidate)

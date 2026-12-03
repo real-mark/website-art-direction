@@ -1,0 +1,22 @@
+{
+  "id": "vanmoof-guided-tour",
+  "kind": "maintenance",
+  "summary": "Record VanMoof tour findings on the floating menu, purchase controls and rounded media.",
+  "reason": "Preserve the user preferences and distinguish direct desktop checks from described motion.",
+  "requirements": [
+    "REF-02",
+    "REF-04",
+    "REF-05",
+    "OPS-01"
+  ],
+  "files": [
+    "CHANGELOG.md",
+    "changes/vanmoof-guided-tour.json",
+    "knowledge/CATALOG.md",
+    "knowledge/records/reference-vanmoof-oversized-model-identifier-on-a-mobile-feature-card.json",
+    "knowledge/records/reference-vanmoof-s6-floating-product-menu.json",
+    "knowledge/records/reference-vanmoof-s6-persistent-buy-action.json",
+    "knowledge/records/reference-vanmoof-s6-rounded-scroll-linked-video.json"
+  ],
+  "verification": "Open and close the product menu, observe Buy Now beyond the hero, and validate the library and catalog. Keep scroll-linked zoom and hover behavior attributed to the user."
+}

@@ -39,5 +39,11 @@
   ],
   "transfer": "Use one short model identifier as the typographic anchor. Keep the explore action legible over a stable fallback when product media has not loaded.",
   "acceptance": "Given slow product media, when a model card renders, then the model name and explore action remain legible and usable.",
-  "applications": []
+  "applications": [],
+  "user_opinions": [
+    {
+      "date": "2026-12-03",
+      "note": "I like the separately dismissible country and promotion notices, understated cookie controls, floating header, negative space, subtle arrow and image hover effects, and a language chooser in the footer. The language options should be easy to find on an international website."
+    }
+  ]
 }

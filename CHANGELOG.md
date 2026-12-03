@@ -1,5 +1,11 @@
 # Change history
 
+## vanmoof-guided-tour
+
+- Record VanMoof S6 menu, purchase access, and rounded media findings.
+- Keep user-reported motion separate from direct desktop checks.
+- See [the change record](changes/vanmoof-guided-tour.json).
+
 ## tour-window-companion
 
 - Keep one window and select user-opened public tabs after handoff.
