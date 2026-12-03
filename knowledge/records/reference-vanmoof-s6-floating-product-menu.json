@@ -33,6 +33,13 @@
       "evidence": "live-demonstration",
       "result": "The user described the expandable header and product hover feedback.",
       "limits": "User-led walkthrough. Scroll-linked zoom, timings, hover effects, and device variants remain unverified."
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "user-demonstrated",
+      "evidence": "screenshot",
+      "result": "The supplied desktop captures show the centered header expanded over the hero. Two bike tiles appear before secondary links, with a locale control below. In the highlighted tile state, the S6 link label is brighter, an arrow appears, and the S6 Open label is muted.",
+      "limits": "Static captures show a state difference. The hover trigger is user-reported. Duration, media file format, and keyboard equivalents remain unverified. The voice overlay is outside the website."
     }
   ],
   "agent_checks": [

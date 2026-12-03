@@ -1,5 +1,9 @@
 # Change history
 
+## vanmoof-screenshot-evidence
+
+- Add user-supplied evidence for the VanMoof menu, consent panel and footer.
+
 ## vanmoof-guided-tour
 
 - Record VanMoof S6 menu, purchase access, and rounded media findings.

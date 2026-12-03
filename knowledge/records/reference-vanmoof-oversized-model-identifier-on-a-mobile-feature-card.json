@@ -35,6 +35,13 @@
       "measurements": {
         "scroll_css_px": 0
       }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "user-demonstrated",
+      "evidence": "screenshot",
+      "result": "The supplied desktop views show rounded outer hero framing, a corner cookie panel with accept, reject, settings and close controls, the floating header over a light app-feature section, and a country and language selector in the footer.",
+      "limits": "The clips depict desktop states. Cookie operation, language changes, and measured viewport dimensions were not independently checked. The voice overlay is outside the website."
     }
   ],
   "transfer": "Use one short model identifier as the typographic anchor. Keep the explore action legible over a stable fallback when product media has not loaded.",

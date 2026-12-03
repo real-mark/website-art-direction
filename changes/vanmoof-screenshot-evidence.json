@@ -1,0 +1,18 @@
+{
+  "id": "vanmoof-screenshot-evidence",
+  "kind": "maintenance",
+  "summary": "Add supplied VanMoof screenshots as evidence.",
+  "reason": "Distinguish visible menu and layout states from reported triggers and motion.",
+  "requirements": [
+    "REF-02",
+    "REF-05",
+    "OPS-01"
+  ],
+  "files": [
+    "CHANGELOG.md",
+    "changes/vanmoof-screenshot-evidence.json",
+    "knowledge/records/reference-vanmoof-oversized-model-identifier-on-a-mobile-feature-card.json",
+    "knowledge/records/reference-vanmoof-s6-floating-product-menu.json"
+  ],
+  "verification": "Check the provided captures for visible states and run the library and release checks."
+}
