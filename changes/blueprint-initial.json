@@ -1,0 +1,27 @@
+{
+  "id": "blueprint-initial",
+  "kind": "behavior",
+  "summary": "Add the versioned blueprint, controlled English guidance, release checks, and reconstruction rubric.",
+  "reason": "Preserve skill changes and support independent reconstruction and exact restoration.",
+  "requirements": [
+    "SCOPE-01",
+    "DESIGN-01",
+    "REF-01",
+    "PRJ-01",
+    "TXN-01",
+    "TXN-02",
+    "QA-01",
+    "OPS-01"
+  ],
+  "files": [
+    "AGENTS.md",
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "SKILL.md",
+    "changes/blueprint-initial.json",
+    "evals/reconstruction.json",
+    "references/communication.md",
+    "scripts/release.py"
+  ],
+  "verification": "Check the release history, test acceptance and rejection in an isolated clone, and verify the tagged package against the release receipt. Track independent reconstruction separately."
+}

@@ -14,3 +14,9 @@ Aim for a memorable first impression rooted in the subject and audience. Make th
 5. **Critique rendered evidence and refine.** For an implementation or live-site critique, follow [browser critique and launch gates](references/browser-and-launch.md). Open the actual site, capture and view mobile and desktop screenshots and exercise the real flow. For implementation, fix the highest-impact visual issue found and recapture the same view to confirm it. If the first pass reveals no material defect, compare a focused composition variant and retain the stronger rendering. Keep the report honest about unavailable tools, simulated integrations and outstanding checks.
 
 Scale the effort to the brief. Use the requested delivery surface and the available research, asset and browser tools. For design-only work, show how the primary flow and key composition behave on mobile and label mockups as such. Report the chosen direction, the deliverable and any evidence or consequential limitations appropriate to the scope. Publish only when requested.
+
+## Communication and maintenance
+
+Use [ASD-STE100 controlled English](references/communication.md) for instructions, operational updates, and technical handoffs. Use short action steps, consistent terms, and clear conditions. Apply the requested brand voice to website copy.
+
+Before you change this skill, read [the blueprint](BLUEPRINT.md) and follow [the maintenance procedure](AGENTS.md). Record every change, including a wording edit. For a behavior change, update the blueprint and acceptance coverage in the same commit. Run the release check before you install or distribute an updated copy.
