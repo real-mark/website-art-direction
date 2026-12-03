@@ -133,6 +133,9 @@ def main():
         package(args.tag, args.output)
     else:
         history(git("rev-parse", "HEAD").decode().strip())
+        library = ROOT / "scripts/benchmark-library.py"
+        if library.is_file():
+            subprocess.run([sys.executable, str(library), "check"], check=True)
         print("Release history passed.")
     return 0
 

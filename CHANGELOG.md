@@ -1,5 +1,12 @@
 # Change history
 
+## persistent-benchmark-library
+
+- Search saved observations before collecting more evidence.
+- Add a Playwright capture tool and seed the library with two live mobile disclosure benchmarks.
+- Record transfer decisions, test conditions, limits, and application results.
+- See [the change record](changes/persistent-benchmark-library.json).
+
 ## windows-push-launcher
 
 - Add a Windows launcher. Run the release check before you push.

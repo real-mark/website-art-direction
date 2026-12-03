@@ -1,0 +1,55 @@
+{
+  "id": "uswds-accordion-compact-row",
+  "title": "USWDS accordion with a compact full-width row",
+  "source_url": "https://designsystem.digital.gov/components/accordion/",
+  "feature": "accordion disclosure header",
+  "task": "Open and close a help topic on a phone",
+  "tags": [
+    "accordion",
+    "disclosure",
+    "button",
+    "help",
+    "keyboard",
+    "mobile",
+    "design-system"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "live-interaction",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        390,
+        844
+      ],
+      "actions": [
+        "Observe a collapsed panel.",
+        "Tap the header and verify the panel is visible.",
+        "Press Enter on the header and verify the panel is hidden."
+      ],
+      "result": "Touch opened the selected panel and Enter closed it. Focus remained on the button. The crop showed a bold heading, a leading plus or minus mark and a visually distinct header background.",
+      "measurements": {
+        "collapsed_header_css_px": [
+          314,
+          51
+        ],
+        "expanded_header_css_px": [
+          314,
+          51
+        ],
+        "heading_font": "16.96px",
+        "heading_weight": "700",
+        "expanded_sequence": [
+          "false",
+          "true",
+          "false"
+        ],
+        "focus_after_close": true
+      },
+      "limits": "Tested the selected panel at one emulated phone width. Real devices, screen readers, other panels, and outcome metrics remain unverified."
+    }
+  ],
+  "transfer": "Use a compact full-width disclosure row for short, repeated help topics. Pair the plus or minus mark with a clear heading and expose expanded state on the button.",
+  "acceptance": "Given a collapsed topic at phone width, when the visitor taps its row, then its panel opens and the plus sign changes to a minus. When the visitor presses Enter on the focused row, the panel closes and focus remains on that row.",
+  "applications": []
+}

@@ -12,3 +12,6 @@ Use the [blueprint](BLUEPRINT.md) and [controlled English](references/communicat
 Keep work files and generated archives outside this repository. Keep private eval prompts outside the reconstruction input. Report any release check that you cannot run.
 
 On Windows, double-click [push-to-github.cmd](scripts/push-to-github.cmd) after you configure the GitHub upstream. The launcher checks the committed change history before it pushes. Push release tags separately.
+
+
+For a library-only change, update the existing observation or add a distinct record. Run python scripts/benchmark-library.py check. Use a maintenance change record unless the workflow or behavior changes.

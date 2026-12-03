@@ -1,0 +1,29 @@
+{
+  "id": "persistent-benchmark-library",
+  "kind": "behavior",
+  "summary": "Add reusable browser benchmarking and persistent design observations.",
+  "reason": "Reuse verified evidence across sessions and test new designs without repeating applicable research.",
+  "requirements": [
+    "REF-01",
+    "REF-02",
+    "OPS-01"
+  ],
+  "files": [
+    "AGENTS.md",
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "SKILL.md",
+    "changes/persistent-benchmark-library.json",
+    "evals/evals.json",
+    "evals/reconstruction.json",
+    "knowledge/README.md",
+    "knowledge/records/govuk-accordion-explicit-action.json",
+    "knowledge/records/uswds-accordion-compact-row.json",
+    "references/art-direction.md",
+    "references/benchmarking.md",
+    "scripts/benchmark-capture.mjs",
+    "scripts/benchmark-library.py",
+    "scripts/release.py"
+  ],
+  "verification": "Run live Playwright touch, keyboard, focus, and panel visibility checks at 390 by 844 CSS pixels on the GOV.UK and USWDS examples. Check coverage with an independent reuse brief, validate library records, and reject a duplicate in an isolated copy."
+}

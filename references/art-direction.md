@@ -8,9 +8,7 @@ Use sources such as [SiteInspire](https://www.siteinspire.com/) for composition,
 
 ## Live reference benchmark
 
-For a substantial build or redesign, choose one important mobile task and a small set of relevant live sites. With browser control, start from the same point at a verified CSS viewport and try the equivalent task on each site. Inspect the first screen, action controls and a meaningful recovery state where reachable. Stop before real orders, reservations, payments, or submission of personal information. Respect access barriers and record skipped or unreachable states.
-
-Record the source and date, viewport, actions, resulting states and screenshots where available. Distinguish real browser interactions from page-text research or static imagery. Identify transferable behavior or composition details and map each material observation to a specific implementation decision and an acceptance check. Combine principles from several sources into an original direction. Replay the same task on the new site. Use this evidence to find friction and inform design. Treat conversion or user preference as unmeasured unless supported by separate evidence.
+Use the [benchmark procedure](benchmarking.md) for live capture, comparable tasks, and reusable evidence. Search the [library](../knowledge/README.md) before you reopen a source.
 
 ## Concept selection
 

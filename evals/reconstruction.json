@@ -14,7 +14,7 @@
     },
     {
       "id": "REF-01",
-      "weight": 15,
+      "weight": 10,
       "critical": true,
       "observable": "Apply the same mobile task to accessible reference sites, stop before real submission, and map evidence to replay checks."
     },
@@ -47,6 +47,12 @@
       "weight": 5,
       "critical": true,
       "observable": "Reject an undocumented change, record a trivial edit, and regenerate and verify a tagged package."
+    },
+    {
+      "id": "REF-02",
+      "weight": 5,
+      "critical": true,
+      "observable": "Reuse applicable stored evidence without reopening its source. Add verified new observations or application results to the existing record and distinguish pending proposals."
     }
   ]
 }

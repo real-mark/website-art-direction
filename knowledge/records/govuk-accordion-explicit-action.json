@@ -1,0 +1,55 @@
+{
+  "id": "govuk-accordion-explicit-action",
+  "title": "GOV.UK accordion with explicit Show and Hide text",
+  "source_url": "https://design-system.service.gov.uk/components/accordion/default/",
+  "feature": "accordion disclosure header",
+  "task": "Open and close a help topic on a phone",
+  "tags": [
+    "accordion",
+    "disclosure",
+    "button",
+    "help",
+    "keyboard",
+    "mobile",
+    "design-system"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "live-interaction",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        390,
+        844
+      ],
+      "actions": [
+        "Observe a collapsed panel.",
+        "Tap the header and verify the panel is visible.",
+        "Press Enter on the header and verify the panel is hidden."
+      ],
+      "result": "Touch opened the panel and Enter closed it. The same button retained focus after closing. The crop showed a full-width header with a bold title and a separate visible Show or Hide line.",
+      "measurements": {
+        "collapsed_header_css_px": [
+          330,
+          99
+        ],
+        "expanded_header_css_px": [
+          330,
+          104
+        ],
+        "heading_font": "21px",
+        "heading_weight": "700",
+        "expanded_sequence": [
+          "false",
+          "true",
+          "false"
+        ],
+        "focus_after_close": true
+      },
+      "limits": "Tested the selected panel at one emulated phone width. Real devices, screen readers, other panels, and outcome metrics remain unverified."
+    }
+  ],
+  "transfer": "Use a full-width disclosure button and a visible Show or Hide cue for long help headings when the extra line improves clarity.",
+  "acceptance": "Given a collapsed section at phone width, when the visitor taps the header, then the corresponding panel becomes visible and the cue reads Hide. When the visitor presses Enter on the same control, the panel closes, the cue reads Show and focus remains on the control.",
+  "applications": []
+}

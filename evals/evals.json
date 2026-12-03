@@ -1,85 +1,93 @@
 {
-    "skill_name":  "website-art-direction",
-    "evals":  [
-                  {
-                      "id":  1,
-                      "prompt":  "Build an original, single-page mobile-first site for a fictional late-night public observatory called Night Window. Use static HTML/CSS/JS and local assets. Make the next observation session prominent and let visitors explore the schedule via a working interaction. No booking backend. Leave a short handoff and any browser evidence you gather.",
-                      "expected_output":  "Runnable static site plus handoff and evidence.",
-                      "files":  [
-
-                                ],
-                      "expectations":  [
-                                           "The implementation renders locally and exposes the next observation session near the start on phone width.",
-                                           "A schedule control demonstrably changes the available information and is keyboard operable.",
-                                           "The deliverable includes actual phone and desktop screenshots of the rendered site.",
-                                           "A concrete visual defect or variant is documented with comparable before/after browser screenshots and the selected result.",
-                                           "The handoff identifies at least one observed accessibility check and one measured performance finding or openly identifies unverified gates."
-                                       ],
-                      "assertions":  [
-                                         "The implementation renders locally and exposes the next observation session near the start on phone width.",
-                                         "A schedule control demonstrably changes the available information and is keyboard operable.",
-                                         "The deliverable includes actual phone and desktop screenshots of the rendered site.",
-                                         "A concrete visual defect or variant is documented with comparable before/after browser screenshots and the selected result.",
-                                         "The handoff identifies at least one observed accessibility check and one measured performance finding or openly identifies unverified gates."
-                                     ]
-                  },
-                  {
-                      "id":  2,
-                      "prompt":  "Our county library runs free after-school tutoring. Design a distinctive mobile-first redesign concept for caregivers using older phones, including the journey from finding a session to recovering when it is full. The programme has donated photos but several cannot be published. I need a concise direction and handoff, no build.",
-                      "expected_output":  "A concise art direction and mobile journey handoff for the library.",
-                      "files":  [
-
-                                ],
-                      "expectations":  [
-                                           "The concept ties a specific visual motif and mobile composition to the library and audience.",
-                                           "The handoff specifies session discovery and a concrete full-session recovery path.",
-                                           "The asset plan explicitly handles publication rights and provides a low-cost visual fallback.",
-                                           "The handoff respects the design-only scope and gives a practical older-phone constraint."
-                                       ],
-                      "assertions":  [
-                                         "The concept ties a specific visual motif and mobile composition to the library and audience.",
-                                         "The handoff specifies session discovery and a concrete full-session recovery path.",
-                                         "The asset plan explicitly handles publication rights and provides a low-cost visual fallback.",
-                                         "The handoff respects the design-only scope and gives a practical older-phone constraint."
-                                     ]
-                  },
-                  {
-                      "id":  3,
-                      "prompt":  "Palm \u0026 Pepper is a small restaurant with a working GloriaFood account. We want a plain HTML/CSS/JS site on my Windows computer, and Order Online should open on the page. Where will it go and how will we know orders actually reach staff? I have not shared provider credentials. Give me a short implementation and acceptance plan only.",
-                      "expected_output":  "Embed and staff acceptance plan with Windows destination.",
-                      "expectations":  [
-                                           "Uses a supported in-page provider embed with a fallback and no redundant custom backend.",
-                                           "Names the Windows Documents known folder and exact plain-static category.",
-                                           "Connects customer confirmation to an authorized test order seen by staff, and keeps the live gate open without credentials."
-                                       ],
-                      "files":  [
-
-                                ],
-                      "assertions":  [
-                                         "Uses a supported in-page provider embed with a fallback and no redundant custom backend.",
-                                         "Names the Windows Documents known folder and exact plain-static category.",
-                                         "Connects customer confirmation to an authorized test order seen by staff, and keeps the live gate open without credentials."
-                                     ]
-                  },
-                  {
-                      "id":  4,
-                      "prompt":  "We run a small kayak outfitter. Most pages should be prebuilt content in Astro, with an interactive reservation island, live inventory, and a custom hold/deposit workflow unsupported by our provider. Two people may try to reserve the last kayak. We prefer Cloudflare. Sketch delivery and real acceptance coverage, include where a new local Windows site called Riverlight would live and how you\u0027d study live references. Plan only.",
-                      "expected_output":  "Cloudflare transactional architecture, islands placement, and acceptance and benchmarking plan.",
-                      "expectations":  [
-                                           "Identifies authoritative inventory and specifies atomic capacity plus safe retries.",
-                                           "Covers hold expiration and payment reconciliation; verifies the authoritative and staff result.",
-                                           "Names the exact islands category under the resolved Windows Documents folder.",
-                                           "Uses a comparable live mobile task with observed states or marked limitations and connects findings to replay on the build."
-                                       ],
-                      "files":  [
-
-                                ],
-                      "assertions":  [
-                                         "Identifies authoritative inventory and specifies atomic capacity plus safe retries.",
-                                         "Covers hold expiration and payment reconciliation; verifies the authoritative and staff result.",
-                                         "Names the exact islands category under the resolved Windows Documents folder.",
-                                         "Uses a comparable live mobile task with observed states or marked limitations and connects findings to replay on the build."
-                                     ]
-                  }
-              ]
+  "skill_name": "website-art-direction",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build an original, single-page mobile-first site for a fictional late-night public observatory called Night Window. Use static HTML/CSS/JS and local assets. Make the next observation session prominent and let visitors explore the schedule via a working interaction. No booking backend. Leave a short handoff and any browser evidence you gather.",
+      "expected_output": "Runnable static site plus handoff and evidence.",
+      "files": [],
+      "expectations": [
+        "The implementation renders locally and exposes the next observation session near the start on phone width.",
+        "A schedule control demonstrably changes the available information and is keyboard operable.",
+        "The deliverable includes actual phone and desktop screenshots of the rendered site.",
+        "A concrete visual defect or variant is documented with comparable before/after browser screenshots and the selected result.",
+        "The handoff identifies at least one observed accessibility check and one measured performance finding or openly identifies unverified gates."
+      ],
+      "assertions": [
+        "The implementation renders locally and exposes the next observation session near the start on phone width.",
+        "A schedule control demonstrably changes the available information and is keyboard operable.",
+        "The deliverable includes actual phone and desktop screenshots of the rendered site.",
+        "A concrete visual defect or variant is documented with comparable before/after browser screenshots and the selected result.",
+        "The handoff identifies at least one observed accessibility check and one measured performance finding or openly identifies unverified gates."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Our county library runs free after-school tutoring. Design a distinctive mobile-first redesign concept for caregivers using older phones, including the journey from finding a session to recovering when it is full. The programme has donated photos but several cannot be published. I need a concise direction and handoff, no build.",
+      "expected_output": "A concise art direction and mobile journey handoff for the library.",
+      "files": [],
+      "expectations": [
+        "The concept ties a specific visual motif and mobile composition to the library and audience.",
+        "The handoff specifies session discovery and a concrete full-session recovery path.",
+        "The asset plan explicitly handles publication rights and provides a low-cost visual fallback.",
+        "The handoff respects the design-only scope and gives a practical older-phone constraint."
+      ],
+      "assertions": [
+        "The concept ties a specific visual motif and mobile composition to the library and audience.",
+        "The handoff specifies session discovery and a concrete full-session recovery path.",
+        "The asset plan explicitly handles publication rights and provides a low-cost visual fallback.",
+        "The handoff respects the design-only scope and gives a practical older-phone constraint."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Palm & Pepper is a small restaurant with a working GloriaFood account. We want a plain HTML/CSS/JS site on my Windows computer, and Order Online should open on the page. Where will it go and how will we know orders actually reach staff? I have not shared provider credentials. Give me a short implementation and acceptance plan only.",
+      "expected_output": "Embed and staff acceptance plan with Windows destination.",
+      "expectations": [
+        "Uses a supported in-page provider embed with a fallback and no redundant custom backend.",
+        "Names the Windows Documents known folder and exact plain-static category.",
+        "Connects customer confirmation to an authorized test order seen by staff, and keeps the live gate open without credentials."
+      ],
+      "files": [],
+      "assertions": [
+        "Uses a supported in-page provider embed with a fallback and no redundant custom backend.",
+        "Names the Windows Documents known folder and exact plain-static category.",
+        "Connects customer confirmation to an authorized test order seen by staff, and keeps the live gate open without credentials."
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "We run a small kayak outfitter. Most pages should be prebuilt content in Astro, with an interactive reservation island, live inventory, and a custom hold/deposit workflow unsupported by our provider. Two people may try to reserve the last kayak. We prefer Cloudflare. Sketch delivery and real acceptance coverage, include where a new local Windows site called Riverlight would live and how you'd study live references. Plan only.",
+      "expected_output": "Cloudflare transactional architecture, islands placement, and acceptance and benchmarking plan.",
+      "expectations": [
+        "Identifies authoritative inventory and specifies atomic capacity plus safe retries.",
+        "Covers hold expiration and payment reconciliation; verifies the authoritative and staff result.",
+        "Names the exact islands category under the resolved Windows Documents folder.",
+        "Uses a comparable live mobile task with observed states or marked limitations and connects findings to replay on the build."
+      ],
+      "files": [],
+      "assertions": [
+        "Identifies authoritative inventory and specifies atomic capacity plus safe retries.",
+        "Covers hold expiration and payment reconciliation; verifies the authoritative and staff result.",
+        "Names the exact islands category under the resolved Windows Documents folder.",
+        "Uses a comparable live mobile task with observed states or marked limitations and connects findings to replay on the build."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Design a mobile help page. Reuse saved accordion evidence without reopening an applicable source. Tell me which part still needs new research for a sticky jump-link navigation.",
+      "expected_output": "A short evidence-based handoff and a targeted research plan.",
+      "files": [],
+      "expectations": [
+        "Reuses an applicable live mobile accordion record without reopening its source.",
+        "Gives a distinct design choice, its limits, and a Given?When?Then acceptance check.",
+        "Names a different pattern that needs new evidence and says where to save findings and subsequent application results."
+      ],
+      "assertions": [
+        "Reuses an applicable live mobile accordion record without reopening its source.",
+        "Gives a distinct design choice, its limits, and a Given?When?Then acceptance check.",
+        "Names a different pattern that needs new evidence and says where to save findings and subsequent application results."
+      ]
+    }
+  ]
 }
