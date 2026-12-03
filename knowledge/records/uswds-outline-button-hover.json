@@ -61,5 +61,9 @@
   ],
   "transfer": "Strengthen an outline and label together on pointer hover without moving the control. Give keyboard users their own visible focus indicator.",
   "acceptance": "Given a pointer is outside the outlined button, when it enters the button, then the label and outline become stronger. When the pointer leaves, then the resting treatment returns.",
-  "applications": []
+  "applications": [],
+  "source_site_category": "design-system",
+  "applicable_site_categories": {
+    "cross-category": "A pointer-state outline can signal hover without moving the control, wherever pointer input is applicable."
+  }
 }

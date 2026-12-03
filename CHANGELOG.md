@@ -1,5 +1,11 @@
 # Change history
 
+## benchmark-site-categories
+
+- Classify source evidence, transfer candidates and project applications by website category.
+- Filter the library by category, chapter and device. Report gaps in direct evidence.
+- See [the change record](changes/benchmark-site-categories.json).
+
 ## multi-device-benchmark-catalog
 
 - Capture separate phone, Android, tablet and desktop evidence.

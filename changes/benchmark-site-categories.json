@@ -1,0 +1,31 @@
+{
+  "id": "benchmark-site-categories",
+  "kind": "behavior",
+  "summary": "Add site category classification to benchmark storage, search and catalog.",
+  "reason": "Retrieve evidence relevant to the visitor journey and preserve source provenance.",
+  "requirements": [
+    "REF-02",
+    "REF-04",
+    "OPS-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "SKILL.md",
+    "changes/benchmark-site-categories.json",
+    "evals/evals.json",
+    "evals/reconstruction.json",
+    "knowledge/CATALOG.md",
+    "knowledge/README.md",
+    "knowledge/records/astro-docs-fixed-header.json",
+    "knowledge/records/astro-responsive-hero-type.json",
+    "knowledge/records/govuk-accordion-explicit-action.json",
+    "knowledge/records/uswds-accordion-compact-row.json",
+    "knowledge/records/uswds-outline-button-hover.json",
+    "knowledge/records/uswds-responsive-mega-menu.json",
+    "knowledge/site-categories.json",
+    "references/benchmarking.md",
+    "scripts/benchmark-library.py"
+  ],
+  "verification": "Check taxonomy alignment, combined filters, direct-source priority, cross-category fallback, missing direct evidence, catalog regeneration, and rejection of invalid storage metadata."
+}

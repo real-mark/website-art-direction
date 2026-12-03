@@ -200,5 +200,11 @@
   "transfer": "Use a grouped desktop panel for deep navigation. On narrow touch layouts, put the same section hierarchy in an expandable drawer with a clear close control.",
   "acceptance": "Given the desktop menu is open, when the pointer enters the panel, then it stays open and Escape closes it. Given a narrow touch layout, when the user opens Menu and chooses a section, then its links show and closing the drawer returns focus to Menu.",
   "applications": [],
-  "evidence_url": "https://federalist-3b6ba08e-0df4-44c9-ac73-6fc193b0e19c.sites.pages.cloud.gov/preview/uswds/uswds/develop/iframe.html?id=components-header--extended-megamenu&args=&viewMode=story"
+  "evidence_url": "https://federalist-3b6ba08e-0df4-44c9-ac73-6fc193b0e19c.sites.pages.cloud.gov/preview/uswds/uswds/develop/iframe.html?id=components-header--extended-megamenu&args=&viewMode=story",
+  "source_site_category": "design-system",
+  "applicable_site_categories": {
+    "marketplace-directory": "A grouped panel and touch drawer can support deep listing categories.",
+    "e-commerce": "Product departments can use shared desktop and touch hierarchies.",
+    "institutional-nonprofit": "A large service taxonomy can use a grouped panel and an expandable drawer."
+  }
 }

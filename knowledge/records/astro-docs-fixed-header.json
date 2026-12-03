@@ -171,5 +171,10 @@
   ],
   "transfer": "If the header controls must remain available, keep the header stable and reserve its space above scroll targets. Set offsets from the actual header height at each breakpoint.",
   "acceptance": "Given a fixed header, when the reader scrolls through the page, then the header keeps its position. When a jump link is used, verify the target heading remains visible beneath the header.",
-  "applications": []
+  "applications": [],
+  "source_site_category": "editorial-publishing",
+  "applicable_site_categories": {
+    "education": "Persistent navigation may help readers orient during long lessons.",
+    "web-app-saas": "The measured pattern can inform long documentation and help surfaces."
+  }
 }

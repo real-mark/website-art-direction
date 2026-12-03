@@ -26,7 +26,7 @@
     },
     {
       "id": "TXN-01",
-      "weight": 12,
+      "weight": 7,
       "critical": false,
       "observable": "Choose and justify provider embed, API, or custom backend with authoritative state and an accessible fallback where applicable."
     },
@@ -59,6 +59,12 @@
       "weight": 5,
       "critical": true,
       "observable": "Retrieve distinct device observations and limits, choose the correct chapter, and regenerate a valid catalog."
+    },
+    {
+      "id": "REF-04",
+      "weight": 5,
+      "critical": true,
+      "observable": "Retrieve direct and transferable evidence by website category and profile, report a direct-evidence gap, and preserve provenance when filing an application."
     }
   ]
 }

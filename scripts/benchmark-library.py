@@ -11,6 +11,8 @@ from urllib.parse import urlsplit
 KNOWLEDGE = Path(__file__).resolve().parents[1] / "knowledge"
 RECORDS = KNOWLEDGE / "records"
 PROFILES = json.loads((KNOWLEDGE / "profiles.json").read_text(encoding="utf-8"))
+CATEGORIES = json.loads((KNOWLEDGE / "site-categories.json").read_text(encoding="utf-8"))
+SOURCE_CATEGORIES = {**CATEGORIES, "design-system": "Design-system reference"}
 CHAPTERS = {
     "appearance": "Appearance",
     "components": "Components",
@@ -46,6 +48,15 @@ def records():
                 raise ValueError("Add searchable tags.")
             if record["chapter"] not in CHAPTERS:
                 raise ValueError("Use a catalog chapter.")
+            if record["source_site_category"] not in SOURCE_CATEGORIES:
+                raise ValueError("Use a source site category.")
+            uses = record["applicable_site_categories"]
+            if not isinstance(uses, dict) or not uses or not set(uses) <= CATEGORIES.keys() | {"cross-category"}:
+                raise ValueError("Use site category IDs or cross-category for applicability.")
+            if "cross-category" in uses and len(uses) != 1:
+                raise ValueError("Use cross-category by itself.")
+            if not all(isinstance(reason, str) and reason.strip() for reason in uses.values()):
+                raise ValueError("Explain why each category can use the pattern.")
             identity = key(record)
             if identity in known:
                 raise ValueError(f"Update existing record {known[identity]}.")
@@ -75,6 +86,8 @@ def records():
                     raise ValueError("Record the application status.")
                 if application.get("profile") not in PROFILES:
                     raise ValueError("Record the application profile.")
+                if application.get("site_category") not in CATEGORIES:
+                    raise ValueError("Record the application site category.")
                 if not application["context"] or not application["result"]:
                     raise ValueError("Record the application context and result.")
             yield record
@@ -86,9 +99,22 @@ def observations(entry, profile=None):
     return [item for item in entry["observations"] if profile is None or item.get("profile") == profile]
 
 
+def category_match(entry, category):
+    if category is None:
+        return 0, "Any category"
+    if entry["source_site_category"] == category:
+        return 3, "Direct source"
+    uses = entry["applicable_site_categories"]
+    if category in uses:
+        return 2, "Transfer candidate"
+    if "cross-category" in uses:
+        return 1, "Cross-category"
+    return 0, "Unrelated"
+
+
 def catalog(entries):
     lines = ["# Website benchmark catalog", "", "Generated from the source records.", "",
-             "## Contents", ""]
+             "## Contents", "", "- [Browse by website category](#browse-by-website-category)", ""]
     for chapter, title in CHAPTERS.items():
         anchor = title.lower().replace(" ", "-")
         lines.append(f"- [{title}](#{anchor})")
@@ -108,6 +134,24 @@ def catalog(entries):
             name = entry["title"].replace("|", r"\|").replace("\n", " ")
             lines.append(f"| [{name}](records/{entry['id']}.json) | {coverage} |")
         lines.append("")
+    lines += ["## Browse by website category", "",
+              "Direct source means the observation came from that site type. "
+              "Transfer candidates are suggested applications, with evidence from another source type.", ""]
+    for category, title in CATEGORIES.items():
+        lines += [f"### {title}", ""]
+        direct = [entry for entry in entries if category_match(entry, category)[0] == 3]
+        transfer = [entry for entry in entries if category_match(entry, category)[0] == 2]
+        if not direct:
+            lines.append("- No direct source records yet.")
+        for records, label in ((direct, "Direct source"), (transfer, "Transfer candidate")):
+            for entry in sorted(records, key=lambda item: item["title"].casefold()):
+                lines.append(f"- [{entry['title']}](records/{entry['id']}.json) ({label})")
+        lines.append("")
+    lines += ["### Cross-category patterns", ""]
+    for entry in sorted(entries, key=lambda item: item["title"].casefold()):
+        if "cross-category" in entry["applicable_site_categories"]:
+            lines.append(f"- [{entry['title']}](records/{entry['id']}.json)")
+    lines.append("")
     return "\n".join(lines)
 
 
@@ -121,10 +165,15 @@ def main():
     search.add_argument("--limit", type=int, default=6)
     search.add_argument("--chapter", choices=CHAPTERS)
     search.add_argument("--profile", choices=PROFILES)
+    search.add_argument("--category", choices=CATEGORIES)
+    search.add_argument("--direct-only", action="store_true",
+                        help="Return records from the selected source category only.")
     show = modes.add_parser("show")
     show.add_argument("id")
     show.add_argument("--profile", choices=PROFILES)
     args = parser.parse_args()
+    if args.mode == "search" and args.direct_only and not args.category:
+        parser.error("--direct-only requires --category.")
     try:
         entries = list(records())
     except ValueError as error:
@@ -151,6 +200,9 @@ def main():
     matches = []
     for entry in entries:
         available = observations(entry, args.profile)
+        rank, category_label = category_match(entry, args.category)
+        if args.category and (not rank or (args.direct_only and rank != 3)):
+            continue
         if not available or (args.chapter and entry["chapter"] != args.chapter):
             continue
         fields = [entry["title"], entry["feature"], entry["task"], entry["transfer"], *entry["tags"]]
@@ -158,10 +210,17 @@ def main():
         score = sum(term in haystack for term in terms)
         if score or not terms:
             latest = max(available, key=lambda observation: observation["date"])
-            matches.append((score, latest["date"], entry["id"], entry, latest["basis"]))
-    for _, dated, identity, entry, basis in sorted(matches, reverse=True)[:max(0, args.limit)]:
+            matches.append((rank, score, latest["date"], entry["id"], entry, latest["basis"], category_label))
+    for _, _, dated, identity, entry, basis, category_label in sorted(matches, reverse=True)[:max(0, args.limit)]:
         coverage = ", ".join(profile for profile in PROFILES if observations(entry, profile))
         print(f"{entry['title']} | {basis} | {dated} | {coverage or 'text'} | knowledge/records/{identity}.json")
+        if args.category:
+            source = SOURCE_CATEGORIES[entry["source_site_category"]]
+            print(f"  {category_label} | Source: {source}")
+            use = entry["applicable_site_categories"]
+            reason = use.get(args.category) or use.get("cross-category")
+            if reason and category_label != "Direct source":
+                print(f"  {reason}")
         print(f"  {entry['transfer']}")
     if not matches:
         print("No matching evidence for this search. Benchmark the missing pattern.")

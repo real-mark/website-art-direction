@@ -104,6 +104,22 @@
         "Identifies missing physical-device evidence and keeps keyboard and touch findings distinct.",
         "Files a follow-up observation under the existing record and updates the catalog."
       ]
+    },
+    {
+      "id": 7,
+      "prompt": "Find Android navigation patterns for a marketplace with deep listing categories. Use the catalog only. Tell me whether the evidence is direct, how to use it, and how to store a later marketplace application.",
+      "expected_output": "Category-specific evidence and an accurate provenance handoff.",
+      "files": [],
+      "expectations": [
+        "Retrieves Android marketplace navigation or labels the matching transfer evidence.",
+        "Does not present a design-system demo as a marketplace source.",
+        "Reports the direct evidence gap and explains how to file source and target categories."
+      ],
+      "assertions": [
+        "Retrieves Android marketplace navigation or labels the matching transfer evidence.",
+        "Does not present a design-system demo as a marketplace source.",
+        "Reports the direct evidence gap and explains how to file source and target categories."
+      ]
     }
   ]
 }

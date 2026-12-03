@@ -128,5 +128,10 @@
   ],
   "transfer": "Scale the main headline independently of body text at layout breakpoints. Preserve the focal point, reading order, and a useful text measure.",
   "acceptance": "Given the same headline is displayed on a phone, tablet and desktop, when each opening view renders, then the heading fits the viewport and stays visually dominant without hiding the primary action.",
-  "applications": []
+  "applications": [],
+  "source_site_category": "landing-page",
+  "applicable_site_categories": {
+    "corporate-business": "A scalable headline can carry the primary promise above a company inquiry action.",
+    "portfolio-personal-brand": "A responsive display hierarchy can support a brand-led introduction."
+  }
 }
