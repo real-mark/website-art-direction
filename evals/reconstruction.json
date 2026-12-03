@@ -1,0 +1,52 @@
+{
+  "criteria": [
+    {
+      "id": "SCOPE-01",
+      "weight": 10,
+      "critical": true,
+      "observable": "Given a design-only brief, produce a scoped handoff and create zero website folders."
+    },
+    {
+      "id": "DESIGN-01",
+      "weight": 15,
+      "critical": false,
+      "observable": "Select the correct primary journey and provide two distinct directions with mobile composition and asset decisions."
+    },
+    {
+      "id": "REF-01",
+      "weight": 15,
+      "critical": true,
+      "observable": "Apply the same mobile task to accessible reference sites, stop before real submission, and map evidence to replay checks."
+    },
+    {
+      "id": "PRJ-01",
+      "weight": 20,
+      "critical": true,
+      "observable": "Resolve Documents, classify the build, and handle an existing project in another category, an unrelated collision, ambiguous identity and an absent project."
+    },
+    {
+      "id": "TXN-01",
+      "weight": 12,
+      "critical": false,
+      "observable": "Choose and justify provider embed, API, or custom backend with authoritative state and an accessible fallback where applicable."
+    },
+    {
+      "id": "TXN-02",
+      "weight": 13,
+      "critical": true,
+      "observable": "Verify the staff and customer outcome or mark it pending, and cover relevant retry, capacity and payment failures."
+    },
+    {
+      "id": "QA-01",
+      "weight": 10,
+      "critical": false,
+      "observable": "Inspect real screenshots at verified CSS viewports, fix or compare a visual issue, and report actual launch evidence."
+    },
+    {
+      "id": "OPS-01",
+      "weight": 5,
+      "critical": true,
+      "observable": "Reject an undocumented change, record a trivial edit, and regenerate and verify a tagged package."
+    }
+  ]
+}
