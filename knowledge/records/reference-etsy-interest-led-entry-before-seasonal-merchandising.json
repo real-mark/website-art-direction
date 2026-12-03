@@ -1,0 +1,43 @@
+{
+  "id": "reference-etsy-interest-led-entry-before-seasonal-merchandising",
+  "title": "Etsy · interest-led entry before seasonal merchandising",
+  "source_url": "https://www.etsy.com/",
+  "source_site_category": "marketplace-directory",
+  "applicable_site_categories": {
+    "marketplace-directory": "Mix persistent interest routes with timely merchandising. Preserve recognizable discovery paths when the campaign changes."
+  },
+  "chapter": "appearance",
+  "feature": "interest-led entry before seasonal merchandising",
+  "task": "Find a discovery route",
+  "tags": [
+    "craft",
+    "Etsy",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening shows interest entry points such as fashion, vintage and weddings. The next sampled view shifts into a seasonal gift collection.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified. This is an inspected layout sequence. The linked actions were not activated during this sample.",
+      "measurements": {
+        "scroll_css_px": 900
+      }
+    }
+  ],
+  "transfer": "Mix persistent interest routes with timely merchandising. Preserve recognizable discovery paths when the campaign changes.",
+  "acceptance": "Given a seasonal campaign changes, when a visitor opens the marketplace, then permanent interest routes are still available.",
+  "applications": []
+}

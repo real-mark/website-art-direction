@@ -1,0 +1,43 @@
+{
+  "id": "reference-squoosh-sample-first-tool-onboarding",
+  "title": "Squoosh · sample-first tool onboarding",
+  "source_url": "https://squoosh.app/",
+  "source_site_category": "web-app-saas",
+  "applicable_site_categories": {
+    "web-app-saas": "Offer sample inputs alongside the visitor?s own input. Label differences that matter to the experiment."
+  },
+  "chapter": "appearance",
+  "feature": "sample-first tool onboarding",
+  "task": "Locate the primary task surface",
+  "tags": [
+    "image-tools",
+    "Squoosh",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening viewport exposes drop and paste routes and sample files labeled by size. Both sampled widths expose samples without requiring the visitor to supply a file.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified. This is an inspected layout sequence. The linked actions were not activated during this sample.",
+      "measurements": {
+        "scroll_css_px": 0
+      }
+    }
+  ],
+  "transfer": "Offer sample inputs alongside the visitor?s own input. Label differences that matter to the experiment.",
+  "acceptance": "Given someone has no file ready, when they open the tool, then they can choose a sample and learn how the tool works.",
+  "applications": []
+}

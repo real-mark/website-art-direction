@@ -1,0 +1,118 @@
+{
+  "id": "reference-the-met-opening-hierarchy-and-first-scroll",
+  "title": "The Met · opening hierarchy and first scroll",
+  "source_url": "https://www.metmuseum.org/",
+  "source_site_category": "institutional-nonprofit",
+  "applicable_site_categories": {
+    "institutional-nonprofit": "Use plain section headings to help visitors move from the institution’s identity to the resource they need."
+  },
+  "chapter": "appearance",
+  "feature": "opening hierarchy and first scroll",
+  "task": "Find an appropriate service or resource",
+  "tags": [
+    "museums",
+    "The Met",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "mobile",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        390,
+        844
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 31.3601px in a 351 CSS-pixel box. A different section heading was in view after scrolling 760 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "31.3601px",
+        "heading_width_css_px": 351,
+        "heading_top_css_px": 532,
+        "scroll_css_px": 760,
+        "next_heading_font_size": "25.088px"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "android",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        412,
+        839
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 31.5215px in a 371 CSS-pixel box. A different section heading was in view after scrolling 755 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "31.5215px",
+        "heading_width_css_px": 371,
+        "heading_top_css_px": 532,
+        "scroll_css_px": 755,
+        "next_heading_font_size": "25.2171px"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "tablet",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        820,
+        1180
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 34.5145px in a 738 CSS-pixel box. A different section heading was in view after scrolling 1062 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "34.5145px",
+        "heading_width_css_px": 738,
+        "heading_top_css_px": 532,
+        "scroll_css_px": 1062,
+        "next_heading_font_size": "27.6115px"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 68px in a 830 CSS-pixel box. The sample confirms the opening hierarchy only.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "68px",
+        "heading_width_css_px": 830,
+        "heading_top_css_px": 772,
+        "scroll_css_px": 900
+      }
+    }
+  ],
+  "transfer": "Use plain section headings to help visitors move from the institution’s identity to the resource they need.",
+  "acceptance": "Given the opening page is visible at the target width, when the visitor scans and scrolls once, then the opening hierarchy remains clear and the next major section has a recognizable heading.",
+  "applications": []
+}

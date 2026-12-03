@@ -1,0 +1,45 @@
+{
+  "id": "reference-openrouter-model-filter-panel-and-compact-listings",
+  "title": "OpenRouter · model filter panel and compact listings",
+  "source_url": "https://openrouter.ai/models",
+  "source_site_category": "web-app-saas",
+  "applicable_site_categories": {
+    "web-app-saas": "Keep key comparison attributes near each result. Put secondary filters behind a clearly labeled mobile control that exposes expanded state."
+  },
+  "chapter": "navigation",
+  "feature": "model filter panel and compact listings",
+  "task": "Locate the primary task surface",
+  "tags": [
+    "AI",
+    "OpenRouter",
+    "reference-collection",
+    "navigation"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "live-interaction",
+      "profile": "mobile",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        390,
+        844
+      ],
+      "actions": [
+        "Inspect the opening state.",
+        "Tap the matching public control.",
+        "Inspect the resulting state."
+      ],
+      "result": "At mobile width, tapping Filter opened the model filter panel, exposed modality controls and changed the trigger to expanded. The opening snapshot showed condensed model cards.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified. The target action was checked only on mobile. Keyboard dismissal and focus recovery were not verified.",
+      "measurements": {
+        "interaction": "tap",
+        "device_width_css_px": 390
+      }
+    }
+  ],
+  "transfer": "Keep key comparison attributes near each result. Put secondary filters behind a clearly labeled mobile control that exposes expanded state.",
+  "acceptance": "Given a visitor opens Filter on a phone, when the panel is shown, then filtering controls are available and the active state is exposed.",
+  "applications": []
+}

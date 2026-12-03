@@ -1,0 +1,43 @@
+{
+  "id": "reference-stripe-promise-to-business-model-sequence",
+  "title": "Stripe · promise-to-business-model sequence",
+  "source_url": "https://stripe.com/",
+  "source_site_category": "corporate-business",
+  "applicable_site_categories": {
+    "corporate-business": "Carry one clear proposition into a next section organized by customer type. Give self-service and sales-led customers distinct entry points."
+  },
+  "chapter": "appearance",
+  "feature": "promise-to-business-model sequence",
+  "task": "Understand what the organization offers",
+  "tags": [
+    "finance",
+    "Stripe",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening frame pairs the platform proposition with distinct self-service and contact paths. The first scroll introduces solutions by business model.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified. This is an inspected layout sequence. The linked actions were not activated during this sample.",
+      "measurements": {
+        "scroll_css_px": 900
+      }
+    }
+  ],
+  "transfer": "Carry one clear proposition into a next section organized by customer type. Give self-service and sales-led customers distinct entry points.",
+  "acceptance": "Given an organization visits the public homepage, when it scans the first two screens, then it can identify the offer and find an entry suited to its business model.",
+  "applications": []
+}

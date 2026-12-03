@@ -1,0 +1,46 @@
+{
+  "id": "reference-design-hotels-opening-hierarchy-and-first-scroll",
+  "title": "Design Hotels · opening hierarchy and first scroll",
+  "source_url": "https://www.designhotels.com/",
+  "source_site_category": "hospitality-booking",
+  "applicable_site_categories": {
+    "hospitality-booking": "Connect the place or experience to an actionable next step. Keep the route to availability consistent across widths."
+  },
+  "chapter": "appearance",
+  "feature": "opening hierarchy and first scroll",
+  "task": "Understand the stay and find a route to availability",
+  "tags": [
+    "boutique-hotels",
+    "Design Hotels",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "android",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        412,
+        839
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 21.25px in a 297 CSS-pixel box. The sample confirms the opening hierarchy only.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "21.25px",
+        "heading_width_css_px": 297,
+        "heading_top_css_px": 219,
+        "scroll_css_px": 755
+      }
+    }
+  ],
+  "transfer": "Connect the place or experience to an actionable next step. Keep the route to availability consistent across widths.",
+  "acceptance": "Given the opening page is visible at the target width, when the visitor scans and scrolls once, then the opening hierarchy remains clear and the next major section has a recognizable heading.",
+  "applications": []
+}

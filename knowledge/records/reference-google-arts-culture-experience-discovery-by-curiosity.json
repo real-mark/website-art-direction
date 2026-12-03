@@ -1,0 +1,43 @@
+{
+  "id": "reference-google-arts-culture-experience-discovery-by-curiosity",
+  "title": "Google Arts & Culture · experience discovery by curiosity",
+  "source_url": "https://artsandculture.google.com/",
+  "source_site_category": "experiential-artistic",
+  "applicable_site_categories": {
+    "experiential-artistic": "Use explicit lightweight theme choices at the start of a large visual collection. Offer a second editorial route for visitors who prefer suggestions."
+  },
+  "chapter": "appearance",
+  "feature": "experience discovery by curiosity",
+  "task": "Enter the experience and stay oriented",
+  "tags": [
+    "museums",
+    "Google Arts & Culture",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The first frame asks visitors what they want to explore and offers themed routes. The sampled scroll exposes a separately titled current picks section.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified. This is an inspected layout sequence. The linked actions were not activated during this sample.",
+      "measurements": {
+        "scroll_css_px": 900
+      }
+    }
+  ],
+  "transfer": "Use explicit lightweight theme choices at the start of a large visual collection. Offer a second editorial route for visitors who prefer suggestions.",
+  "acceptance": "Given someone arrives without a particular object in mind, when they inspect the opening and scroll, then they can browse by theme or choose a current recommendation.",
+  "applications": []
+}

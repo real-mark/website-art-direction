@@ -1,0 +1,119 @@
+{
+  "id": "reference-singita-opening-hierarchy-and-first-scroll",
+  "title": "Singita · opening hierarchy and first scroll",
+  "source_url": "https://singita.com/",
+  "source_site_category": "hospitality-booking",
+  "applicable_site_categories": {
+    "hospitality-booking": "Connect the place or experience to an actionable next step. Keep the route to availability consistent across widths."
+  },
+  "chapter": "appearance",
+  "feature": "opening hierarchy and first scroll",
+  "task": "Understand the stay and find a route to availability",
+  "tags": [
+    "safari",
+    "Singita",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "mobile",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        390,
+        844
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 50px in a 358 CSS-pixel box. A different section heading was in view after scrolling 760 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "50px",
+        "heading_width_css_px": 358,
+        "heading_top_css_px": 372,
+        "scroll_css_px": 760,
+        "next_heading_font_size": "32px"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "android",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        412,
+        839
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 50px in a 372 CSS-pixel box. A different section heading was in view after scrolling 755 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "50px",
+        "heading_width_css_px": 372,
+        "heading_top_css_px": 395,
+        "scroll_css_px": 755,
+        "next_heading_font_size": "32px"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "tablet",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        820,
+        1180
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 100px in a 745 CSS-pixel box. A different section heading was in view after scrolling 1062 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "100px",
+        "heading_width_css_px": 745,
+        "heading_top_css_px": 540,
+        "scroll_css_px": 1062,
+        "next_heading_font_size": "40px"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 100px in a 745 CSS-pixel box. A different section heading was in view after scrolling 900 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "100px",
+        "heading_width_css_px": 745,
+        "heading_top_css_px": 450,
+        "scroll_css_px": 900,
+        "next_heading_font_size": "40px"
+      }
+    }
+  ],
+  "transfer": "Connect the place or experience to an actionable next step. Keep the route to availability consistent across widths.",
+  "acceptance": "Given the opening page is visible at the target width, when the visitor scans and scrolls once, then the opening hierarchy remains clear and the next major section has a recognizable heading.",
+  "applications": []
+}

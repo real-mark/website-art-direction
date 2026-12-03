@@ -1,0 +1,29 @@
+{
+  "id": "reference-warby-parker-browse-or-guided-style-choice",
+  "title": "Warby Parker · browse or guided style choice",
+  "source_url": "https://www.warbyparker.com/",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Offer a guided path for uncertain shoppers and immediate catalog access for visitors who already know what they want."
+  },
+  "chapter": "journeys",
+  "feature": "browse or guided style choice",
+  "task": "Find a relevant product or collection",
+  "tags": [
+    "fashion",
+    "Warby Parker",
+    "reference-collection",
+    "journeys"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "page-text",
+      "result": "The published homepage offers both an eyewear catalog path and a style quiz near its featured collection. Shipping, returns and benefits appear as practical purchase information nearby.",
+      "limits": "Published page text and structure only. The browser did not provide verified component behavior for this finding. Visual states, interaction and device coverage remain unverified."
+    }
+  ],
+  "transfer": "Offer a guided path for uncertain shoppers and immediate catalog access for visitors who already know what they want.",
+  "acceptance": "Given visitors with different levels of product confidence, when they reach the first product offer, then they can choose guided help or browse independently.",
+  "applications": []
+}

@@ -1,0 +1,46 @@
+{
+  "id": "reference-foster-partners-opening-hierarchy-and-first-scroll",
+  "title": "Foster + Partners · opening hierarchy and first scroll",
+  "source_url": "https://www.fosterandpartners.com/",
+  "source_site_category": "corporate-business",
+  "applicable_site_categories": {
+    "corporate-business": "Keep the organization’s offer clear while carrying the visitor into its next service or proof section."
+  },
+  "chapter": "appearance",
+  "feature": "opening hierarchy and first scroll",
+  "task": "Understand what the organization offers",
+  "tags": [
+    "architecture",
+    "Foster + Partners",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "android",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        412,
+        839
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 20.409px in a 364 CSS-pixel box. The sample confirms the opening hierarchy only.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "20.409px",
+        "heading_width_css_px": 364,
+        "heading_top_css_px": 667,
+        "scroll_css_px": 755
+      }
+    }
+  ],
+  "transfer": "Keep the organization’s offer clear while carrying the visitor into its next service or proof section.",
+  "acceptance": "Given the opening page is visible at the target width, when the visitor scans and scrolls once, then the opening hierarchy remains clear and the next major section has a recognizable heading.",
+  "applications": []
+}

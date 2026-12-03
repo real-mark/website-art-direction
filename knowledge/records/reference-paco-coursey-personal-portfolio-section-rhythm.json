@@ -1,0 +1,43 @@
+{
+  "id": "reference-paco-coursey-personal-portfolio-section-rhythm",
+  "title": "Paco Coursey · personal portfolio section rhythm",
+  "source_url": "https://paco.me/",
+  "source_site_category": "portfolio-personal-brand",
+  "applicable_site_categories": {
+    "portfolio-personal-brand": "Use direct labels for work, current activity and contact. Keep them in the same quiet hierarchy so the work remains the focal point."
+  },
+  "chapter": "appearance",
+  "feature": "personal portfolio section rhythm",
+  "task": "Understand the work and find a deeper example",
+  "tags": [
+    "design",
+    "Paco Coursey",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening combines the person’s name with a work section. At the first scroll the sampled view shows current activity and contact sections.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified. This is an inspected layout sequence. The linked actions were not activated during this sample.",
+      "measurements": {
+        "scroll_css_px": 424
+      }
+    }
+  ],
+  "transfer": "Use direct labels for work, current activity and contact. Keep them in the same quiet hierarchy so the work remains the focal point.",
+  "acceptance": "Given a visitor wants to see work or make contact, when they scan the page, then both sections have clear labels and destinations.",
+  "applications": []
+}

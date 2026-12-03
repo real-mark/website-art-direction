@@ -1,0 +1,43 @@
+{
+  "id": "reference-dev-community-community-identity-alongside-the-feed",
+  "title": "DEV Community · community identity alongside the feed",
+  "source_url": "https://dev.to/",
+  "source_site_category": "community-social",
+  "applicable_site_categories": {
+    "community-social": "Communicate who the space is for and let visitors reach example contributions before asking them to join."
+  },
+  "chapter": "appearance",
+  "feature": "community identity alongside the feed",
+  "task": "Find a place to read or participate",
+  "tags": [
+    "software",
+    "DEV Community",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening shows community identity and navigation. The next sampled scroll brings individual articles into view.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified. This is an inspected layout sequence. The linked actions were not activated during this sample.",
+      "measurements": {
+        "scroll_css_px": 900
+      }
+    }
+  ],
+  "transfer": "Communicate who the space is for and let visitors reach example contributions before asking them to join.",
+  "acceptance": "Given an unauthenticated visitor, when the public community page opens and they scroll once, then they can see what people discuss without creating an account.",
+  "applications": []
+}

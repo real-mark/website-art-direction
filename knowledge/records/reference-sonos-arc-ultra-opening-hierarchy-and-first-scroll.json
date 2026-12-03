@@ -1,0 +1,46 @@
+{
+  "id": "reference-sonos-arc-ultra-opening-hierarchy-and-first-scroll",
+  "title": "Sonos Arc Ultra · opening hierarchy and first scroll",
+  "source_url": "https://www.sonos.com/en-us/shop/arc-ultra",
+  "source_site_category": "landing-page",
+  "applicable_site_categories": {
+    "landing-page": "Use a clear offer at the opening. Follow it with one reason to act rather than introducing several competing offers at once."
+  },
+  "chapter": "appearance",
+  "feature": "opening hierarchy and first scroll",
+  "task": "Identify the offer and next step",
+  "tags": [
+    "consumer-audio",
+    "Sonos Arc Ultra",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "android",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        412,
+        839
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 32px in a 351 CSS-pixel box. The sample confirms the opening hierarchy only.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "32px",
+        "heading_width_css_px": 351,
+        "heading_top_css_px": 601,
+        "scroll_css_px": 909
+      }
+    }
+  ],
+  "transfer": "Use a clear offer at the opening. Follow it with one reason to act rather than introducing several competing offers at once.",
+  "acceptance": "Given the opening page is visible at the target width, when the visitor scans and scrolls once, then the opening hierarchy remains clear and the next major section has a recognizable heading.",
+  "applications": []
+}

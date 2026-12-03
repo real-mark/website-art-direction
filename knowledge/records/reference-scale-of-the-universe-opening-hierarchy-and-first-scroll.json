@@ -1,0 +1,115 @@
+{
+  "id": "reference-scale-of-the-universe-opening-hierarchy-and-first-scroll",
+  "title": "Scale of the Universe · opening hierarchy and first scroll",
+  "source_url": "https://scaleofuniverse.com/",
+  "source_site_category": "experiential-artistic",
+  "applicable_site_categories": {
+    "experiential-artistic": "Give the experience an obvious starting cue. Keep a reliable orientation point as content changes."
+  },
+  "chapter": "appearance",
+  "feature": "opening hierarchy and first scroll",
+  "task": "Enter the experience and stay oriented",
+  "tags": [
+    "science",
+    "Scale of the Universe",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "mobile",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        390,
+        844
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 52px in a 374 CSS-pixel box. The sample confirms the opening hierarchy only.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "52px",
+        "heading_width_css_px": 374,
+        "heading_top_css_px": 148,
+        "scroll_css_px": 164
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "android",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        412,
+        839
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 52px in a 396 CSS-pixel box. The sample confirms the opening hierarchy only.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "52px",
+        "heading_width_css_px": 396,
+        "heading_top_css_px": 148,
+        "scroll_css_px": 150
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "tablet",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        820,
+        1180
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 52px in a 552 CSS-pixel box. The sample confirms the opening hierarchy only.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "52px",
+        "heading_width_css_px": 552,
+        "heading_top_css_px": 148,
+        "scroll_css_px": 0
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 52px in a 617 CSS-pixel box. The sample confirms the opening hierarchy only.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "52px",
+        "heading_width_css_px": 617,
+        "heading_top_css_px": 148,
+        "scroll_css_px": 0
+      }
+    }
+  ],
+  "transfer": "Give the experience an obvious starting cue. Keep a reliable orientation point as content changes.",
+  "acceptance": "Given the opening page is visible at the target width, when the visitor scans and scrolls once, then the opening hierarchy remains clear and the next major section has a recognizable heading.",
+  "applications": []
+}

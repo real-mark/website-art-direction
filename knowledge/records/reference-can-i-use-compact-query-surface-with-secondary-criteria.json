@@ -1,0 +1,43 @@
+{
+  "id": "reference-can-i-use-compact-query-surface-with-secondary-criteria",
+  "title": "Can I use · compact query surface with secondary criteria",
+  "source_url": "https://caniuse.com/",
+  "source_site_category": "web-app-saas",
+  "applicable_site_categories": {
+    "web-app-saas": "Prioritize the lookup task. Expose secondary criteria through a compact control at narrow widths."
+  },
+  "chapter": "appearance",
+  "feature": "compact query surface with secondary criteria",
+  "task": "Locate the primary task surface",
+  "tags": [
+    "web-development",
+    "Can I use",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The captured desktop view shows a feature index and settings. The phone view exposes a dedicated feature-filter control in a compact shell.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified. This is an inspected layout sequence. The linked actions were not activated during this sample.",
+      "measurements": {
+        "scroll_css_px": 661
+      }
+    }
+  ],
+  "transfer": "Prioritize the lookup task. Expose secondary criteria through a compact control at narrow widths.",
+  "acceptance": "Given a visitor needs to check a feature on a phone, when the tool opens, then the lookup and filter remain available without desktop-width navigation.",
+  "applications": []
+}

@@ -1,0 +1,43 @@
+{
+  "id": "reference-mit-opencourseware-collection-discovery-beneath-the-introduction",
+  "title": "MIT OpenCourseWare · collection discovery beneath the introduction",
+  "source_url": "https://ocw.mit.edu/",
+  "source_site_category": "education",
+  "applicable_site_categories": {
+    "education": "Give learners a collection route and a recent-content route once the introductory promise is clear."
+  },
+  "chapter": "appearance",
+  "feature": "collection discovery beneath the introduction",
+  "task": "Identify the subject and next learning action",
+  "tags": [
+    "education",
+    "MIT OpenCourseWare",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening frames the learning resource and includes a path to MIT Learn. The first scroll shows collections and new courses as separate discovery groups.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified. This is an inspected layout sequence. The linked actions were not activated during this sample.",
+      "measurements": {
+        "scroll_css_px": 900
+      }
+    }
+  ],
+  "transfer": "Give learners a collection route and a recent-content route once the introductory promise is clear.",
+  "acceptance": "Given a learner has a goal and may be new to the site, when they scroll past the introduction, then they can browse a curated collection or find newly added courses.",
+  "applications": []
+}

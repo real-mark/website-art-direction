@@ -1,0 +1,29 @@
+{
+  "id": "reference-louis-vuitton-campaign-to-heritage-product-sequence",
+  "title": "Louis Vuitton · campaign-to-heritage product sequence",
+  "source_url": "https://us.louisvuitton.com/eng-us/homepage",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Open a luxury storefront with one strong seasonal story. Follow it with practical category paths and keep brand history available as a distinct layer."
+  },
+  "chapter": "appearance",
+  "feature": "campaign-to-heritage product sequence",
+  "task": "Find a relevant product or collection",
+  "tags": [
+    "fashion",
+    "Louis Vuitton",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "page-text",
+      "result": "The published homepage places a seasonal gifting campaign ahead of product-category links, named handbag examples and a separate section on the fashion house and its history.",
+      "limits": "Published page text and structure only. The browser did not provide verified component behavior for this finding. Visual states, interaction and device coverage remain unverified."
+    }
+  ],
+  "transfer": "Open a luxury storefront with one strong seasonal story. Follow it with practical category paths and keep brand history available as a distinct layer.",
+  "acceptance": "Given a visitor enters through a seasonal campaign, when they continue down the page, then they can reach a product category directly and explore the brand history separately.",
+  "applications": []
+}

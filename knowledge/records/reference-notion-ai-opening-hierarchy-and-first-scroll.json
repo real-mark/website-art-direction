@@ -1,0 +1,119 @@
+{
+  "id": "reference-notion-ai-opening-hierarchy-and-first-scroll",
+  "title": "Notion AI · opening hierarchy and first scroll",
+  "source_url": "https://www.notion.com/product/ai",
+  "source_site_category": "landing-page",
+  "applicable_site_categories": {
+    "landing-page": "Use a clear offer at the opening. Follow it with one reason to act rather than introducing several competing offers at once."
+  },
+  "chapter": "appearance",
+  "feature": "opening hierarchy and first scroll",
+  "task": "Identify the offer and next step",
+  "tags": [
+    "productivity",
+    "Notion AI",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "mobile",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        390,
+        844
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 42px in a 358 CSS-pixel box. A different section heading was in view after scrolling 760 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "42px",
+        "heading_width_css_px": 358,
+        "heading_top_css_px": 504,
+        "scroll_css_px": 760,
+        "next_heading_font_size": "32px"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "android",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        412,
+        839
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 42px in a 348 CSS-pixel box. A different section heading was in view after scrolling 755 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "42px",
+        "heading_width_css_px": 348,
+        "heading_top_css_px": 404,
+        "scroll_css_px": 755,
+        "next_heading_font_size": "32px"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "tablet",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        820,
+        1180
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 54px in a 575 CSS-pixel box. A different section heading was in view after scrolling 1062 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "54px",
+        "heading_width_css_px": 575,
+        "heading_top_css_px": 527,
+        "scroll_css_px": 1062,
+        "next_heading_font_size": "32px"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 64px in a 500 CSS-pixel box. A different section heading was in view after scrolling 900 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "64px",
+        "heading_width_css_px": 500,
+        "heading_top_css_px": 156,
+        "scroll_css_px": 900,
+        "next_heading_font_size": "42px"
+      }
+    }
+  ],
+  "transfer": "Use a clear offer at the opening. Follow it with one reason to act rather than introducing several competing offers at once.",
+  "acceptance": "Given the opening page is visible at the target width, when the visitor scans and scrolls once, then the opening hierarchy remains clear and the next major section has a recognizable heading.",
+  "applications": []
+}

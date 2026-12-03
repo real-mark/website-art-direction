@@ -1,0 +1,46 @@
+{
+  "id": "reference-google-fonts-opening-hierarchy-and-first-scroll",
+  "title": "Google Fonts · opening hierarchy and first scroll",
+  "source_url": "https://fonts.google.com/",
+  "source_site_category": "web-app-saas",
+  "applicable_site_categories": {
+    "web-app-saas": "Give the task surface a clear title and keep the controls that start work distinct from general navigation."
+  },
+  "chapter": "appearance",
+  "feature": "opening hierarchy and first scroll",
+  "task": "Locate the primary task surface",
+  "tags": [
+    "typography",
+    "Google Fonts",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "tablet",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        820,
+        1180
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 16px in a 1 CSS-pixel box. The sample confirms the opening hierarchy only.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "16px",
+        "heading_width_css_px": 1,
+        "heading_top_css_px": 311,
+        "scroll_css_px": 1062
+      }
+    }
+  ],
+  "transfer": "Give the task surface a clear title and keep the controls that start work distinct from general navigation.",
+  "acceptance": "Given the opening page is visible at the target width, when the visitor scans and scrolls once, then the opening hierarchy remains clear and the next major section has a recognizable heading.",
+  "applications": []
+}

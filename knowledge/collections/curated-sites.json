@@ -1,0 +1,1896 @@
+[
+  {
+    "id": "corporate-business-01",
+    "category": "corporate-business",
+    "name": "Tesla",
+    "url": "https://www.tesla.com/",
+    "industry": "mobility",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": [
+      "reference-tesla-starting-price-and-exclusions-disclosure",
+      "reference-tesla-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "corporate-business-02",
+    "category": "corporate-business",
+    "name": "VanMoof",
+    "url": "https://www.vanmoof.com/en-NL",
+    "industry": "mobility",
+    "profiles": {
+      "mobile": "incomplete-render",
+      "android": "incomplete-render",
+      "tablet": "incomplete-render",
+      "desktop": "incomplete-render"
+    },
+    "records": [
+      "reference-vanmoof-oversized-model-identifier-on-a-mobile-feature-card"
+    ]
+  },
+  {
+    "id": "corporate-business-03",
+    "category": "corporate-business",
+    "name": "Nothing",
+    "url": "https://nothing.tech/",
+    "industry": "electronics",
+    "profiles": {
+      "mobile": "overlay-present",
+      "android": "overlay-present",
+      "tablet": "overlay-present",
+      "desktop": "overlay-present"
+    },
+    "records": [
+      "reference-nothing-regional-choice-without-forced-redirection"
+    ]
+  },
+  {
+    "id": "corporate-business-04",
+    "category": "corporate-business",
+    "name": "Stripe",
+    "url": "https://stripe.com/",
+    "industry": "finance",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-stripe-promise-to-business-model-sequence",
+      "reference-stripe-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "corporate-business-05",
+    "category": "corporate-business",
+    "name": "IBM",
+    "url": "https://www.ibm.com/",
+    "industry": "enterprise",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-ibm-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "corporate-business-06",
+    "category": "corporate-business",
+    "name": "Adobe",
+    "url": "https://www.adobe.com/",
+    "industry": "creative-tools",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "incomplete-render",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": []
+  },
+  {
+    "id": "corporate-business-07",
+    "category": "corporate-business",
+    "name": "Foster + Partners",
+    "url": "https://www.fosterandpartners.com/",
+    "industry": "architecture",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": [
+      "reference-foster-partners-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "corporate-business-08",
+    "category": "corporate-business",
+    "name": "IDEO",
+    "url": "https://www.ideo.com/",
+    "industry": "design",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-ideo-compact-promise-with-persistent-contact-route"
+    ]
+  },
+  {
+    "id": "corporate-business-09",
+    "category": "corporate-business",
+    "name": "Miele",
+    "url": "https://www.miele.com/",
+    "industry": "appliances",
+    "profiles": {
+      "mobile": "viewport-mismatch",
+      "android": "rendered",
+      "tablet": "viewport-mismatch",
+      "desktop": "rendered"
+    },
+    "records": []
+  },
+  {
+    "id": "corporate-business-10",
+    "category": "corporate-business",
+    "name": "Maersk",
+    "url": "https://www.maersk.com/",
+    "industry": "logistics",
+    "profiles": {
+      "mobile": "error",
+      "android": "rendered",
+      "tablet": "error",
+      "desktop": "error"
+    },
+    "records": [
+      "reference-maersk-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "landing-page-01",
+    "category": "landing-page",
+    "name": "Oura",
+    "url": "https://ouraring.com/",
+    "industry": "wearables",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-oura-progressive-benefits-disclosure",
+      "reference-oura-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "landing-page-02",
+    "category": "landing-page",
+    "name": "Peloton",
+    "url": "https://www.onepeloton.com/",
+    "industry": "fitness",
+    "profiles": {
+      "mobile": "overlay-present",
+      "android": "overlay-present",
+      "tablet": "overlay-present",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-peloton-consistent-equipment-family-tiles"
+    ]
+  },
+  {
+    "id": "landing-page-03",
+    "category": "landing-page",
+    "name": "Hims",
+    "url": "https://www.hims.com/",
+    "industry": "telehealth",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "blocked",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": [
+      "reference-hims-goal-led-intake-routing"
+    ]
+  },
+  {
+    "id": "landing-page-04",
+    "category": "landing-page",
+    "name": "Hers",
+    "url": "https://www.forhers.com/",
+    "industry": "telehealth",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "blocked",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": [
+      "reference-hers-clinical-team-evidence-structure"
+    ]
+  },
+  {
+    "id": "landing-page-05",
+    "category": "landing-page",
+    "name": "Apple iPhone",
+    "url": "https://www.apple.com/iphone/",
+    "industry": "electronics",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-apple-iphone-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "landing-page-06",
+    "category": "landing-page",
+    "name": "Sonos Arc Ultra",
+    "url": "https://www.sonos.com/en-us/shop/arc-ultra",
+    "industry": "consumer-audio",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": [
+      "reference-sonos-arc-ultra-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "landing-page-07",
+    "category": "landing-page",
+    "name": "Notion AI",
+    "url": "https://www.notion.com/product/ai",
+    "industry": "productivity",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-notion-ai-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "landing-page-08",
+    "category": "landing-page",
+    "name": "Figma Design",
+    "url": "https://www.figma.com/design/",
+    "industry": "design",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-figma-design-feature-index-at-the-hero",
+      "reference-figma-design-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "landing-page-09",
+    "category": "landing-page",
+    "name": "Arc",
+    "url": "https://arc.net/",
+    "industry": "browsers",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-arc-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "landing-page-10",
+    "category": "landing-page",
+    "name": "Superhuman Mail",
+    "url": "https://superhuman.com/mail",
+    "industry": "productivity",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-superhuman-mail-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "e-commerce-01",
+    "category": "e-commerce",
+    "name": "Gucci",
+    "url": "https://www.gucci.com/",
+    "industry": "fashion",
+    "profiles": {
+      "mobile": "error",
+      "android": "locale-entry",
+      "tablet": "error",
+      "desktop": "error"
+    },
+    "records": [
+      "reference-gucci-dual-handbag-taxonomy"
+    ]
+  },
+  {
+    "id": "e-commerce-02",
+    "category": "e-commerce",
+    "name": "Louis Vuitton",
+    "url": "https://www.louisvuitton.com/",
+    "industry": "fashion",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "locale-entry",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": [
+      "reference-louis-vuitton-campaign-to-heritage-product-sequence"
+    ]
+  },
+  {
+    "id": "e-commerce-03",
+    "category": "e-commerce",
+    "name": "ASOS",
+    "url": "https://www.asos.com/",
+    "industry": "fashion",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": [
+      "reference-asos-department-and-search-discovery-routes"
+    ]
+  },
+  {
+    "id": "e-commerce-04",
+    "category": "e-commerce",
+    "name": "Warby Parker",
+    "url": "https://www.warbyparker.com/",
+    "industry": "fashion",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": [
+      "reference-warby-parker-browse-or-guided-style-choice",
+      "reference-warby-parker-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "e-commerce-05",
+    "category": "e-commerce",
+    "name": "Allbirds UK",
+    "url": "https://www.allbirds.co.uk/",
+    "industry": "fashion",
+    "profiles": {
+      "mobile": "overlay-present",
+      "android": "overlay-present",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-allbirds-uk-image-led-collection-choice-beside-a-locale-interruption",
+      "reference-allbirds-uk-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "e-commerce-06",
+    "category": "e-commerce",
+    "name": "Dyson",
+    "url": "https://www.dyson.com/en",
+    "industry": "appliances",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": [
+      "reference-dyson-separate-shopping-and-ownership-paths",
+      "reference-dyson-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "e-commerce-07",
+    "category": "e-commerce",
+    "name": "Patagonia",
+    "url": "https://www.patagonia.com/",
+    "industry": "fashion",
+    "profiles": {
+      "mobile": "interstitial",
+      "android": "rendered",
+      "tablet": "interstitial",
+      "desktop": "interstitial"
+    },
+    "records": [
+      "reference-patagonia-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "e-commerce-08",
+    "category": "e-commerce",
+    "name": "COS",
+    "url": "https://www.cos.com/",
+    "industry": "fashion",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "locale-entry",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": []
+  },
+  {
+    "id": "e-commerce-09",
+    "category": "e-commerce",
+    "name": "UNIQLO",
+    "url": "https://www.uniqlo.com/us/en/",
+    "industry": "fashion",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": [
+      "reference-uniqlo-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "e-commerce-10",
+    "category": "e-commerce",
+    "name": "SSENSE",
+    "url": "https://www.ssense.com/",
+    "industry": "fashion",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": [
+      "reference-ssense-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "marketplace-directory-01",
+    "category": "marketplace-directory",
+    "name": "Etsy",
+    "url": "https://www.etsy.com/",
+    "industry": "craft",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "blocked",
+      "tablet": "blocked",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-etsy-interest-led-entry-before-seasonal-merchandising",
+      "reference-etsy-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "marketplace-directory-02",
+    "category": "marketplace-directory",
+    "name": "eBay",
+    "url": "https://www.ebay.com/",
+    "industry": "retail",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": [
+      "reference-ebay-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "marketplace-directory-03",
+    "category": "marketplace-directory",
+    "name": "Zillow",
+    "url": "https://www.zillow.com/",
+    "industry": "property",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "blocked",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": []
+  },
+  {
+    "id": "marketplace-directory-04",
+    "category": "marketplace-directory",
+    "name": "Rightmove",
+    "url": "https://www.rightmove.co.uk/",
+    "industry": "property",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-rightmove-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "marketplace-directory-05",
+    "category": "marketplace-directory",
+    "name": "Auto Trader",
+    "url": "https://www.autotrader.co.uk/",
+    "industry": "mobility",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "blocked",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": []
+  },
+  {
+    "id": "marketplace-directory-06",
+    "category": "marketplace-directory",
+    "name": "Reverb",
+    "url": "https://reverb.com/",
+    "industry": "music",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "overlay-present",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": []
+  },
+  {
+    "id": "marketplace-directory-07",
+    "category": "marketplace-directory",
+    "name": "Upwork",
+    "url": "https://www.upwork.com/",
+    "industry": "work",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": [
+      "reference-upwork-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "marketplace-directory-08",
+    "category": "marketplace-directory",
+    "name": "Yelp",
+    "url": "https://www.yelp.com/",
+    "industry": "local-services",
+    "profiles": {
+      "mobile": "viewport-mismatch",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-yelp-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "marketplace-directory-09",
+    "category": "marketplace-directory",
+    "name": "Product Hunt",
+    "url": "https://www.producthunt.com/",
+    "industry": "technology",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": [
+      "reference-product-hunt-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "marketplace-directory-10",
+    "category": "marketplace-directory",
+    "name": "OpenTable",
+    "url": "https://www.opentable.com/",
+    "industry": "dining",
+    "profiles": {
+      "mobile": "error",
+      "android": "rendered",
+      "tablet": "error",
+      "desktop": "error"
+    },
+    "records": []
+  },
+  {
+    "id": "portfolio-personal-brand-01",
+    "category": "portfolio-personal-brand",
+    "name": "Bruno Simon",
+    "url": "https://bruno-simon.com/",
+    "industry": "creative-development",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-bruno-simon-canvas-first-portfolio-entry"
+    ]
+  },
+  {
+    "id": "portfolio-personal-brand-02",
+    "category": "portfolio-personal-brand",
+    "name": "Tobias van Schneider",
+    "url": "https://vanschneider.com/",
+    "industry": "design",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-tobias-van-schneider-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "portfolio-personal-brand-03",
+    "category": "portfolio-personal-brand",
+    "name": "Jessica Hische",
+    "url": "https://jessicahische.is/",
+    "industry": "lettering",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-jessica-hische-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "portfolio-personal-brand-04",
+    "category": "portfolio-personal-brand",
+    "name": "Dan Mall",
+    "url": "https://danmall.com/",
+    "industry": "design",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-dan-mall-work-and-publishing-routes-side-by-side"
+    ]
+  },
+  {
+    "id": "portfolio-personal-brand-05",
+    "category": "portfolio-personal-brand",
+    "name": "Paco Coursey",
+    "url": "https://paco.me/",
+    "industry": "design",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-paco-coursey-personal-portfolio-section-rhythm",
+      "reference-paco-coursey-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "portfolio-personal-brand-06",
+    "category": "portfolio-personal-brand",
+    "name": "Lynn Fisher",
+    "url": "https://lynnandtonic.com/",
+    "industry": "creative-development",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-lynn-fisher-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "portfolio-personal-brand-07",
+    "category": "portfolio-personal-brand",
+    "name": "Rauno Freiberg",
+    "url": "https://rauno.me/",
+    "industry": "design",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-rauno-freiberg-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "portfolio-personal-brand-08",
+    "category": "portfolio-personal-brand",
+    "name": "Josh Comeau",
+    "url": "https://www.joshwcomeau.com/",
+    "industry": "education",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-josh-comeau-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "portfolio-personal-brand-09",
+    "category": "portfolio-personal-brand",
+    "name": "Maggie Appleton",
+    "url": "https://maggieappleton.com/",
+    "industry": "illustration",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-maggie-appleton-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "portfolio-personal-brand-10",
+    "category": "portfolio-personal-brand",
+    "name": "Khoi Vinh",
+    "url": "https://www.subtraction.com/",
+    "industry": "design",
+    "profiles": {
+      "mobile": "error",
+      "android": "error",
+      "tablet": "error",
+      "desktop": "error"
+    },
+    "records": []
+  },
+  {
+    "id": "hospitality-booking-01",
+    "category": "hospitality-booking",
+    "name": "Airbnb",
+    "url": "https://www.airbnb.com/",
+    "industry": "lodging",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "viewport-mismatch",
+      "tablet": "viewport-mismatch",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-airbnb-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "hospitality-booking-02",
+    "category": "hospitality-booking",
+    "name": "Booking.com",
+    "url": "https://www.booking.com/",
+    "industry": "lodging",
+    "profiles": {
+      "mobile": "incomplete-render",
+      "android": "incomplete-render",
+      "tablet": "error",
+      "desktop": "incomplete-render"
+    },
+    "records": []
+  },
+  {
+    "id": "hospitality-booking-03",
+    "category": "hospitality-booking",
+    "name": "Aman",
+    "url": "https://www.aman.com/",
+    "industry": "luxury-hospitality",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-aman-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "hospitality-booking-04",
+    "category": "hospitality-booking",
+    "name": "Six Senses",
+    "url": "https://www.sixsenses.com/en/",
+    "industry": "luxury-hospitality",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": [
+      "reference-six-senses-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "hospitality-booking-05",
+    "category": "hospitality-booking",
+    "name": "Four Seasons",
+    "url": "https://www.fourseasons.com/",
+    "industry": "luxury-hospitality",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": [
+      "reference-four-seasons-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "hospitality-booking-06",
+    "category": "hospitality-booking",
+    "name": "The Hoxton",
+    "url": "https://thehoxton.com/",
+    "industry": "boutique-hotels",
+    "profiles": {
+      "mobile": "overlay-present",
+      "android": "overlay-present",
+      "tablet": "overlay-present",
+      "desktop": "overlay-present"
+    },
+    "records": [
+      "reference-the-hoxton-room-finding-action-in-the-mobile-shell"
+    ]
+  },
+  {
+    "id": "hospitality-booking-07",
+    "category": "hospitality-booking",
+    "name": "Design Hotels",
+    "url": "https://www.designhotels.com/",
+    "industry": "boutique-hotels",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": [
+      "reference-design-hotels-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "hospitality-booking-08",
+    "category": "hospitality-booking",
+    "name": "Mr & Mrs Smith",
+    "url": "https://www.mrandmrssmith.com/",
+    "industry": "boutique-hotels",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "viewport-mismatch",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": []
+  },
+  {
+    "id": "hospitality-booking-09",
+    "category": "hospitality-booking",
+    "name": "Singita",
+    "url": "https://singita.com/",
+    "industry": "safari",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-singita-destination-story-with-a-separate-trip-path",
+      "reference-singita-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "hospitality-booking-10",
+    "category": "hospitality-booking",
+    "name": "Explora",
+    "url": "https://www.explora.com/",
+    "industry": "adventure-travel",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-explora-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "editorial-publishing-01",
+    "category": "editorial-publishing",
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/international",
+    "industry": "news",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-the-guardian-persistent-editorial-section-vocabulary"
+    ]
+  },
+  {
+    "id": "editorial-publishing-02",
+    "category": "editorial-publishing",
+    "name": "BBC",
+    "url": "https://www.bbc.com/",
+    "industry": "news",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-bbc-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "editorial-publishing-03",
+    "category": "editorial-publishing",
+    "name": "The New York Times",
+    "url": "https://www.nytimes.com/",
+    "industry": "news",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": []
+  },
+  {
+    "id": "editorial-publishing-04",
+    "category": "editorial-publishing",
+    "name": "Financial Times",
+    "url": "https://www.ft.com/",
+    "industry": "finance",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": [
+      "reference-financial-times-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "editorial-publishing-05",
+    "category": "editorial-publishing",
+    "name": "Reuters",
+    "url": "https://www.reuters.com/",
+    "industry": "news",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": []
+  },
+  {
+    "id": "editorial-publishing-06",
+    "category": "editorial-publishing",
+    "name": "WIRED",
+    "url": "https://www.wired.com/",
+    "industry": "technology",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-wired-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "editorial-publishing-07",
+    "category": "editorial-publishing",
+    "name": "National Geographic",
+    "url": "https://www.nationalgeographic.com/",
+    "industry": "science",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-national-geographic-latest-story-hierarchy",
+      "reference-national-geographic-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "editorial-publishing-08",
+    "category": "editorial-publishing",
+    "name": "It's Nice That",
+    "url": "https://www.itsnicethat.com/",
+    "industry": "design",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-it-s-nice-that-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "editorial-publishing-09",
+    "category": "editorial-publishing",
+    "name": "Dezeen",
+    "url": "https://www.dezeen.com/",
+    "industry": "architecture",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": []
+  },
+  {
+    "id": "editorial-publishing-10",
+    "category": "editorial-publishing",
+    "name": "Smashing Magazine",
+    "url": "https://www.smashingmagazine.com/",
+    "industry": "web-design",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-smashing-magazine-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "web-app-saas-01",
+    "category": "web-app-saas",
+    "name": "OpenRouter",
+    "url": "https://openrouter.ai/models",
+    "industry": "AI",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-openrouter-model-filter-panel-and-compact-listings"
+    ]
+  },
+  {
+    "id": "web-app-saas-02",
+    "category": "web-app-saas",
+    "name": "GitHub",
+    "url": "https://github.com/explore",
+    "industry": "software",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-github-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "web-app-saas-03",
+    "category": "web-app-saas",
+    "name": "CodePen",
+    "url": "https://codepen.io/",
+    "industry": "creative-development",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": [
+      "reference-codepen-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "web-app-saas-04",
+    "category": "web-app-saas",
+    "name": "npm",
+    "url": "https://www.npmjs.com/",
+    "industry": "software",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": [
+      "reference-npm-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "web-app-saas-05",
+    "category": "web-app-saas",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/",
+    "industry": "maps",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-openstreetmap-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "web-app-saas-06",
+    "category": "web-app-saas",
+    "name": "Google Fonts",
+    "url": "https://fonts.google.com/",
+    "industry": "typography",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "overlay-present"
+    },
+    "records": [
+      "reference-google-fonts-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "web-app-saas-07",
+    "category": "web-app-saas",
+    "name": "Can I use",
+    "url": "https://caniuse.com/",
+    "industry": "web-development",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-can-i-use-compact-query-surface-with-secondary-criteria"
+    ]
+  },
+  {
+    "id": "web-app-saas-08",
+    "category": "web-app-saas",
+    "name": "Regex101",
+    "url": "https://regex101.com/",
+    "industry": "software",
+    "profiles": {
+      "mobile": "overlay-present",
+      "android": "overlay-present",
+      "tablet": "overlay-present",
+      "desktop": "overlay-present"
+    },
+    "records": []
+  },
+  {
+    "id": "web-app-saas-09",
+    "category": "web-app-saas",
+    "name": "Squoosh",
+    "url": "https://squoosh.app/",
+    "industry": "image-tools",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-squoosh-sample-first-tool-onboarding"
+    ]
+  },
+  {
+    "id": "web-app-saas-10",
+    "category": "web-app-saas",
+    "name": "Excalidraw",
+    "url": "https://excalidraw.com/",
+    "industry": "diagramming",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-excalidraw-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "education-01",
+    "category": "education",
+    "name": "Khan Academy",
+    "url": "https://www.khanacademy.org/",
+    "industry": "education",
+    "profiles": {
+      "mobile": "error",
+      "android": "overlay-present",
+      "tablet": "incomplete-render",
+      "desktop": "incomplete-render"
+    },
+    "records": []
+  },
+  {
+    "id": "education-02",
+    "category": "education",
+    "name": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/",
+    "industry": "education",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-mit-opencourseware-collection-discovery-beneath-the-introduction",
+      "reference-mit-opencourseware-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "education-03",
+    "category": "education",
+    "name": "OpenLearn",
+    "url": "https://www.open.edu/openlearn/",
+    "industry": "education",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "overlay-present",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": []
+  },
+  {
+    "id": "education-04",
+    "category": "education",
+    "name": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/learn/",
+    "industry": "software",
+    "profiles": {
+      "mobile": "incomplete-render",
+      "android": "incomplete-render",
+      "tablet": "incomplete-render",
+      "desktop": "incomplete-render"
+    },
+    "records": []
+  },
+  {
+    "id": "education-05",
+    "category": "education",
+    "name": "Duolingo",
+    "url": "https://www.duolingo.com/",
+    "industry": "languages",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-duolingo-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "education-06",
+    "category": "education",
+    "name": "Brilliant",
+    "url": "https://brilliant.org/",
+    "industry": "STEM",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-brilliant-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "education-07",
+    "category": "education",
+    "name": "Coursera",
+    "url": "https://www.coursera.org/",
+    "industry": "education",
+    "profiles": {
+      "mobile": "viewport-mismatch",
+      "android": "viewport-mismatch",
+      "tablet": "viewport-mismatch",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-coursera-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "education-08",
+    "category": "education",
+    "name": "edX",
+    "url": "https://www.edx.org/",
+    "industry": "education",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-edx-mobile-discovery-shortcut"
+    ]
+  },
+  {
+    "id": "education-09",
+    "category": "education",
+    "name": "Codecademy",
+    "url": "https://www.codecademy.com/",
+    "industry": "software",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-codecademy-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "education-10",
+    "category": "education",
+    "name": "Scrimba",
+    "url": "https://scrimba.com/",
+    "industry": "software",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "incomplete-render",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-scrimba-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "community-social-01",
+    "category": "community-social",
+    "name": "Reddit",
+    "url": "https://www.reddit.com/",
+    "industry": "community",
+    "profiles": {
+      "mobile": "interstitial",
+      "android": "interstitial",
+      "tablet": "interstitial",
+      "desktop": "interstitial"
+    },
+    "records": []
+  },
+  {
+    "id": "community-social-02",
+    "category": "community-social",
+    "name": "Stack Overflow",
+    "url": "https://stackoverflow.com/questions",
+    "industry": "software",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "blocked",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": []
+  },
+  {
+    "id": "community-social-03",
+    "category": "community-social",
+    "name": "Hacker News",
+    "url": "https://news.ycombinator.com/",
+    "industry": "technology",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-hacker-news-plain-public-listing-with-discussion-metadata"
+    ]
+  },
+  {
+    "id": "community-social-04",
+    "category": "community-social",
+    "name": "Lobsters",
+    "url": "https://lobste.rs/",
+    "industry": "technology",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-lobsters-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "community-social-05",
+    "category": "community-social",
+    "name": "DEV Community",
+    "url": "https://dev.to/",
+    "industry": "software",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-dev-community-community-identity-alongside-the-feed",
+      "reference-dev-community-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "community-social-06",
+    "category": "community-social",
+    "name": "Bluesky",
+    "url": "https://bsky.app/",
+    "industry": "social",
+    "profiles": {
+      "mobile": "incomplete-render",
+      "android": "incomplete-render",
+      "tablet": "incomplete-render",
+      "desktop": "incomplete-render"
+    },
+    "records": []
+  },
+  {
+    "id": "community-social-07",
+    "category": "community-social",
+    "name": "Mastodon Social",
+    "url": "https://mastodon.social/explore",
+    "industry": "social",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "incomplete-render",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-mastodon-social-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "community-social-08",
+    "category": "community-social",
+    "name": "Letterboxd",
+    "url": "https://letterboxd.com/",
+    "industry": "film",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": [
+      "reference-letterboxd-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "community-social-09",
+    "category": "community-social",
+    "name": "Goodreads",
+    "url": "https://www.goodreads.com/",
+    "industry": "books",
+    "profiles": {
+      "mobile": "incomplete-render",
+      "android": "rendered",
+      "tablet": "incomplete-render",
+      "desktop": "error"
+    },
+    "records": [
+      "reference-goodreads-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "community-social-10",
+    "category": "community-social",
+    "name": "Behance",
+    "url": "https://www.behance.net/",
+    "industry": "creative",
+    "profiles": {
+      "mobile": "error",
+      "android": "blocked",
+      "tablet": "error",
+      "desktop": "error"
+    },
+    "records": []
+  },
+  {
+    "id": "institutional-nonprofit-01",
+    "category": "institutional-nonprofit",
+    "name": "GOV.UK",
+    "url": "https://www.gov.uk/",
+    "industry": "government",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-gov-uk-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "institutional-nonprofit-02",
+    "category": "institutional-nonprofit",
+    "name": "USAGov",
+    "url": "https://www.usa.gov/",
+    "industry": "government",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-usagov-task-first-gateway",
+      "reference-usagov-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "institutional-nonprofit-03",
+    "category": "institutional-nonprofit",
+    "name": "NHS",
+    "url": "https://www.nhs.uk/",
+    "industry": "health",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-nhs-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "institutional-nonprofit-04",
+    "category": "institutional-nonprofit",
+    "name": "NASA",
+    "url": "https://www.nasa.gov/",
+    "industry": "science",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-nasa-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "institutional-nonprofit-05",
+    "category": "institutional-nonprofit",
+    "name": "UNICEF",
+    "url": "https://www.unicef.org/",
+    "industry": "humanitarian",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-unicef-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "institutional-nonprofit-06",
+    "category": "institutional-nonprofit",
+    "name": "WHO",
+    "url": "https://www.who.int/",
+    "industry": "health",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "overlay-present"
+    },
+    "records": [
+      "reference-who-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "institutional-nonprofit-07",
+    "category": "institutional-nonprofit",
+    "name": "Internet Archive",
+    "url": "https://archive.org/",
+    "industry": "libraries",
+    "profiles": {
+      "mobile": "incomplete-render",
+      "android": "incomplete-render",
+      "tablet": "incomplete-render",
+      "desktop": "incomplete-render"
+    },
+    "records": []
+  },
+  {
+    "id": "institutional-nonprofit-08",
+    "category": "institutional-nonprofit",
+    "name": "charity: water",
+    "url": "https://www.charitywater.org/",
+    "industry": "nonprofit",
+    "profiles": {
+      "mobile": "error",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "error"
+    },
+    "records": [
+      "reference-charity-water-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "institutional-nonprofit-09",
+    "category": "institutional-nonprofit",
+    "name": "World Wildlife Fund",
+    "url": "https://www.worldwildlife.org/",
+    "industry": "conservation",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": []
+  },
+  {
+    "id": "institutional-nonprofit-10",
+    "category": "institutional-nonprofit",
+    "name": "The Met",
+    "url": "https://www.metmuseum.org/",
+    "industry": "museums",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-the-met-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "experiential-artistic-01",
+    "category": "experiential-artistic",
+    "name": "Radio Garden",
+    "url": "https://radio.garden/",
+    "industry": "music",
+    "profiles": {
+      "mobile": "overlay-present",
+      "android": "overlay-present",
+      "tablet": "overlay-present",
+      "desktop": "overlay-present"
+    },
+    "records": []
+  },
+  {
+    "id": "experiential-artistic-02",
+    "category": "experiential-artistic",
+    "name": "Chrome Music Lab",
+    "url": "https://musiclab.chromeexperiments.com/",
+    "industry": "music",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": []
+  },
+  {
+    "id": "experiential-artistic-03",
+    "category": "experiential-artistic",
+    "name": "The Deep Sea",
+    "url": "https://neal.fun/deep-sea/",
+    "industry": "science",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "rendered",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": []
+  },
+  {
+    "id": "experiential-artistic-04",
+    "category": "experiential-artistic",
+    "name": "The Pudding",
+    "url": "https://pudding.cool/",
+    "industry": "visual-storytelling",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-the-pudding-story-collections-with-compact-mobile-navigation"
+    ]
+  },
+  {
+    "id": "experiential-artistic-05",
+    "category": "experiential-artistic",
+    "name": "Scale of the Universe",
+    "url": "https://scaleofuniverse.com/",
+    "industry": "science",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-scale-of-the-universe-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "experiential-artistic-06",
+    "category": "experiential-artistic",
+    "name": "Earth Nullschool",
+    "url": "https://earth.nullschool.net/",
+    "industry": "science",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": []
+  },
+  {
+    "id": "experiential-artistic-07",
+    "category": "experiential-artistic",
+    "name": "Slow Roads",
+    "url": "https://slowroads.io/",
+    "industry": "interactive-art",
+    "profiles": {
+      "mobile": "blocked",
+      "android": "incomplete-render",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": []
+  },
+  {
+    "id": "experiential-artistic-08",
+    "category": "experiential-artistic",
+    "name": "WindowSwap",
+    "url": "https://www.window-swap.com/",
+    "industry": "interactive-art",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-windowswap-one-clear-entry-into-an-interactive-experience"
+    ]
+  },
+  {
+    "id": "experiential-artistic-09",
+    "category": "experiential-artistic",
+    "name": "Google Arts & Culture",
+    "url": "https://artsandculture.google.com/",
+    "industry": "museums",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-google-arts-culture-experience-discovery-by-curiosity",
+      "reference-google-arts-culture-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "experiential-artistic-10",
+    "category": "experiential-artistic",
+    "name": "A Soft Murmur",
+    "url": "https://asoftmurmur.com/",
+    "industry": "sound",
+    "profiles": {
+      "mobile": "rendered",
+      "android": "rendered",
+      "tablet": "rendered",
+      "desktop": "rendered"
+    },
+    "records": [
+      "reference-a-soft-murmur-opening-hierarchy-and-first-scroll"
+    ]
+  },
+  {
+    "id": "fashion-10",
+    "category": "e-commerce",
+    "name": "NET-A-PORTER",
+    "url": "https://www.net-a-porter.com/",
+    "industry": "fashion",
+    "supplement": true,
+    "profiles": {
+      "mobile": "blocked",
+      "android": "error",
+      "tablet": "blocked",
+      "desktop": "blocked"
+    },
+    "records": []
+  }
+]

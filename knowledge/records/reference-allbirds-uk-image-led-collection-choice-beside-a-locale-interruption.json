@@ -1,0 +1,43 @@
+{
+  "id": "reference-allbirds-uk-image-led-collection-choice-beside-a-locale-interruption",
+  "title": "Allbirds UK · image-led collection choice beside a locale interruption",
+  "source_url": "https://www.allbirds.co.uk/",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Use differentiated imagery to make major collections recognizable. Verify that the region prompt has a clear dismissal and that shopping choices recover after it closes."
+  },
+  "chapter": "appearance",
+  "feature": "image-led collection choice beside a locale interruption",
+  "task": "Find a relevant product or collection",
+  "tags": [
+    "fashion",
+    "Allbirds UK",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The desktop capture showed three adjacent collection choices built around product-in-context imagery. A shipping-region prompt covered the center of the page.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified. A regional prompt or incomplete media limited inspection. No dismissal or product selection was verified.",
+      "measurements": {
+        "scroll_css_px": 900
+      }
+    }
+  ],
+  "transfer": "Use differentiated imagery to make major collections recognizable. Verify that the region prompt has a clear dismissal and that shopping choices recover after it closes.",
+  "acceptance": "Given a prompt overlays the collection choices, when it is dismissed, then all collection links are visible and reachable.",
+  "applications": []
+}

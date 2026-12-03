@@ -1,0 +1,43 @@
+{
+  "id": "reference-usagov-task-first-gateway",
+  "title": "USAGov · task-first gateway",
+  "source_url": "https://www.usa.gov/",
+  "source_site_category": "institutional-nonprofit",
+  "applicable_site_categories": {
+    "institutional-nonprofit": "Put frequent user goals in plain language before the full topic taxonomy."
+  },
+  "chapter": "appearance",
+  "feature": "task-first gateway",
+  "task": "Find an appropriate service or resource",
+  "tags": [
+    "government",
+    "USAGov",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening frames government services as tasks and lists common actions such as renewing a passport. The first scroll exposes broader topic groups.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified. This is an inspected layout sequence. The linked actions were not activated during this sample.",
+      "measurements": {
+        "scroll_css_px": 900
+      }
+    }
+  ],
+  "transfer": "Put frequent user goals in plain language before the full topic taxonomy.",
+  "acceptance": "Given a visitor knows what they need to do but cannot name the responsible agency, when they scan the opening, then they can choose a task or browse the broader catalog.",
+  "applications": []
+}

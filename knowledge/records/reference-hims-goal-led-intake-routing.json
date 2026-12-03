@@ -1,0 +1,29 @@
+{
+  "id": "reference-hims-goal-led-intake-routing",
+  "title": "Hims · goal-led intake routing",
+  "source_url": "https://www.hims.com/",
+  "source_site_category": "landing-page",
+  "applicable_site_categories": {
+    "landing-page": "Label pathways by the visitor’s reason for seeking help. Explain what the next step asks for before starting any intake."
+  },
+  "chapter": "journeys",
+  "feature": "goal-led intake routing",
+  "task": "Identify the offer and next step",
+  "tags": [
+    "telehealth",
+    "Hims",
+    "reference-collection",
+    "journeys"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "page-text",
+      "result": "The published homepage opens with a lead service and offers other service paths grouped by customer goal. This is evidence about information architecture only.",
+      "limits": "Published page text and structure only. The browser did not provide verified component behavior for this finding. Visual states, interaction and device coverage remain unverified."
+    }
+  ],
+  "transfer": "Label pathways by the visitor’s reason for seeking help. Explain what the next step asks for before starting any intake.",
+  "acceptance": "Given a visitor knows their goal, when they scan the service choices, then they can find the relevant entry and understand the next step before sharing information.",
+  "applications": []
+}

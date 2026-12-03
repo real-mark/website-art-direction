@@ -1,5 +1,12 @@
 # Change history
 
+## curated-reference-collection
+
+- Add ten curated reference sites for each website type and a fashion shortlist.
+- File rendered, live interaction, and public page-text findings separately.
+- Record missing browser evidence in the [collection](knowledge/collections/README.md).
+- See [the change record](changes/curated-reference-collection.json).
+
 ## benchmark-site-categories
 
 - Classify source evidence, transfer candidates and project applications by website category.

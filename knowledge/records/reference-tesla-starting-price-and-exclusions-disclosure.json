@@ -1,0 +1,29 @@
+{
+  "id": "reference-tesla-starting-price-and-exclusions-disclosure",
+  "title": "Tesla · starting price and exclusions disclosure",
+  "source_url": "https://www.tesla.com/",
+  "source_site_category": "corporate-business",
+  "applicable_site_categories": {
+    "corporate-business": "When a product advertises a starting price, put the material exclusions and configuration scope near the amount. Show the full price before commitment."
+  },
+  "chapter": "journeys",
+  "feature": "starting price and exclusions disclosure",
+  "task": "Understand what the organization offers",
+  "tags": [
+    "mobility",
+    "Tesla",
+    "reference-collection",
+    "journeys"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "page-text",
+      "result": "The published homepage footnote distinguishes a model's starting price from destination and order fees, taxes, and other fees. The browser session returned an access-denied page.",
+      "limits": "Published page text and structure only. The browser did not provide verified component behavior for this finding. Visual states, interaction and device coverage remain unverified."
+    }
+  ],
+  "transfer": "When a product advertises a starting price, put the material exclusions and configuration scope near the amount. Show the full price before commitment.",
+  "acceptance": "Given a visitor considers a starting price, when they inspect the offer and continue to the configurator, then they can see what the starting amount excludes and where the total is calculated.",
+  "applications": []
+}

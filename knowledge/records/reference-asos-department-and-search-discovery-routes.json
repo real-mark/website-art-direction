@@ -1,0 +1,29 @@
+{
+  "id": "reference-asos-department-and-search-discovery-routes",
+  "title": "ASOS · department and search discovery routes",
+  "source_url": "https://www.asos.com/",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Provide a direct search path alongside department browsing in a large assortment. Keep suggestion navigation usable by keyboard."
+  },
+  "chapter": "navigation",
+  "feature": "department and search discovery routes",
+  "task": "Find a relevant product or collection",
+  "tags": [
+    "fashion",
+    "ASOS",
+    "reference-collection",
+    "navigation"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "page-text",
+      "result": "The published homepage exposes two primary clothing departments and a separate item-and-brand search with keyboard guidance for suggestions.",
+      "limits": "Published page text and structure only. The browser did not provide verified component behavior for this finding. Visual states, interaction and device coverage remain unverified."
+    }
+  ],
+  "transfer": "Provide a direct search path alongside department browsing in a large assortment. Keep suggestion navigation usable by keyboard.",
+  "acceptance": "Given a shopper knows a brand or item name, when they use search by keyboard, then they can select a relevant suggestion without opening a department menu.",
+  "applications": []
+}

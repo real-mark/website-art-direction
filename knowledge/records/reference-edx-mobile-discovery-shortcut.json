@@ -1,0 +1,43 @@
+{
+  "id": "reference-edx-mobile-discovery-shortcut",
+  "title": "edX · mobile discovery shortcut",
+  "source_url": "https://www.edx.org/",
+  "source_site_category": "education",
+  "applicable_site_categories": {
+    "education": "Keep course search directly available on phones even when the global navigation collapses."
+  },
+  "chapter": "appearance",
+  "feature": "mobile discovery shortcut",
+  "task": "Identify the subject and next learning action",
+  "tags": [
+    "education",
+    "edX",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "mobile",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        390,
+        844
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The desktop opening exposes learn and business routes. The sampled phone presents a navigation control and a dedicated course-search entry.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified. This is an inspected layout sequence. The linked actions were not activated during this sample.",
+      "measurements": {
+        "scroll_css_px": 760
+      }
+    }
+  ],
+  "transfer": "Keep course search directly available on phones even when the global navigation collapses.",
+  "acceptance": "Given a visitor knows their intended subject, when the mobile opening appears, then they can enter course search without opening several menus.",
+  "applications": []
+}

@@ -1,0 +1,45 @@
+{
+  "id": "reference-oura-progressive-benefits-disclosure",
+  "title": "Oura · progressive benefits disclosure",
+  "source_url": "https://ouraring.com/",
+  "source_site_category": "landing-page",
+  "applicable_site_categories": {
+    "landing-page": "Keep high-level benefits scannable and open supporting detail on demand. Add a clear close control and test focus recovery."
+  },
+  "chapter": "components",
+  "feature": "progressive benefits disclosure",
+  "task": "Identify the offer and next step",
+  "tags": [
+    "wearables",
+    "Oura",
+    "reference-collection",
+    "components"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "live-interaction",
+      "profile": "mobile",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        390,
+        844
+      ],
+      "actions": [
+        "Inspect the opening state.",
+        "Tap the matching public control.",
+        "Inspect the resulting state."
+      ],
+      "result": "At mobile width, tapping the sleep benefit card opened a separate details overlay with an explicit close control. The opening campaign remained concise in the captured first view.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified. The target action was checked only on mobile. Keyboard dismissal and focus recovery were not verified.",
+      "measurements": {
+        "interaction": "tap",
+        "device_width_css_px": 390
+      }
+    }
+  ],
+  "transfer": "Keep high-level benefits scannable and open supporting detail on demand. Add a clear close control and test focus recovery.",
+  "acceptance": "Given a visitor taps a benefit card, when the panel opens, then the matching details and a visible close control appear.",
+  "applications": []
+}

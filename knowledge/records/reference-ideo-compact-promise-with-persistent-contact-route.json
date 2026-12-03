@@ -1,0 +1,43 @@
+{
+  "id": "reference-ideo-compact-promise-with-persistent-contact-route",
+  "title": "IDEO · compact promise with persistent contact route",
+  "source_url": "https://www.ideo.com/",
+  "source_site_category": "corporate-business",
+  "applicable_site_categories": {
+    "corporate-business": "Use a short promise with one direct contact path. Follow it with evidence of the firm?s point of view."
+  },
+  "chapter": "appearance",
+  "feature": "compact promise with persistent contact route",
+  "task": "Understand what the organization offers",
+  "tags": [
+    "design",
+    "IDEO",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The desktop sample showed a concise opening positioning line, a contact action, and an editorial report in the next view. The mobile opening retained a contact route.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified. This is an inspected layout sequence. The linked actions were not activated during this sample.",
+      "measurements": {
+        "scroll_css_px": 870
+      }
+    }
+  ],
+  "transfer": "Use a short promise with one direct contact path. Follow it with evidence of the firm?s point of view.",
+  "acceptance": "Given a visitor opens the firm homepage, when they scan the first two views, then they can find a contact route and an example of the firm?s thinking.",
+  "applications": []
+}

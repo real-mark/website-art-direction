@@ -1,0 +1,29 @@
+{
+  "id": "reference-hers-clinical-team-evidence-structure",
+  "title": "Hers · clinical team evidence structure",
+  "source_url": "https://www.forhers.com/",
+  "source_site_category": "landing-page",
+  "applicable_site_categories": {
+    "landing-page": "Give visitors concrete provenance for expertise claims. Provide role, relevant credentials and links to standards close to the applicable content."
+  },
+  "chapter": "appearance",
+  "feature": "clinical team evidence structure",
+  "task": "Identify the offer and next step",
+  "tags": [
+    "telehealth",
+    "Hers",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "page-text",
+      "result": "The published page groups clinician profiles by role and specialty. Separate footer links lead to quality and safety information and editorial standards.",
+      "limits": "Published page text and structure only. The browser did not provide verified component behavior for this finding. Visual states, interaction and device coverage remain unverified."
+    }
+  ],
+  "transfer": "Give visitors concrete provenance for expertise claims. Provide role, relevant credentials and links to standards close to the applicable content.",
+  "acceptance": "Given a visitor wants to understand who supports a service, when they inspect the trust section, then they can find named roles and relevant policies.",
+  "applications": []
+}

@@ -1,0 +1,119 @@
+{
+  "id": "reference-lobsters-opening-hierarchy-and-first-scroll",
+  "title": "Lobsters · opening hierarchy and first scroll",
+  "source_url": "https://lobste.rs/",
+  "source_site_category": "community-social",
+  "applicable_site_categories": {
+    "community-social": "Make the purpose of the feed or discussion area apparent before asking for participation."
+  },
+  "chapter": "appearance",
+  "feature": "opening hierarchy and first scroll",
+  "task": "Find a place to read or participate",
+  "tags": [
+    "technology",
+    "Lobsters",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "mobile",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        390,
+        844
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 16px in a 306 CSS-pixel box. A different section heading was in view after scrolling 760 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "16px",
+        "heading_width_css_px": 306,
+        "heading_top_css_px": 63,
+        "scroll_css_px": 760,
+        "next_heading_font_size": "16px"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "android",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        412,
+        839
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 16px in a 328 CSS-pixel box. A different section heading was in view after scrolling 755 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "16px",
+        "heading_width_css_px": 328,
+        "heading_top_css_px": 63,
+        "scroll_css_px": 755,
+        "next_heading_font_size": "16px"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "tablet",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        820,
+        1180
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 16px in a 721 CSS-pixel box. A different section heading was in view after scrolling 650 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "16px",
+        "heading_width_css_px": 721,
+        "heading_top_css_px": 70,
+        "scroll_css_px": 650,
+        "next_heading_font_size": "16px"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 16px in a 721 CSS-pixel box. A different section heading was in view after scrolling 782 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "16px",
+        "heading_width_css_px": 721,
+        "heading_top_css_px": 70,
+        "scroll_css_px": 782,
+        "next_heading_font_size": "16px"
+      }
+    }
+  ],
+  "transfer": "Make the purpose of the feed or discussion area apparent before asking for participation.",
+  "acceptance": "Given the opening page is visible at the target width, when the visitor scans and scrolls once, then the opening hierarchy remains clear and the next major section has a recognizable heading.",
+  "applications": []
+}

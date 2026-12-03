@@ -1,0 +1,47 @@
+{
+  "id": "reference-codepen-opening-hierarchy-and-first-scroll",
+  "title": "CodePen · opening hierarchy and first scroll",
+  "source_url": "https://codepen.io/",
+  "source_site_category": "web-app-saas",
+  "applicable_site_categories": {
+    "web-app-saas": "Give the task surface a clear title and keep the controls that start work distinct from general navigation."
+  },
+  "chapter": "appearance",
+  "feature": "opening hierarchy and first scroll",
+  "task": "Locate the primary task surface",
+  "tags": [
+    "creative-development",
+    "CodePen",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "android",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        412,
+        839
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 41.2px in a 360 CSS-pixel box. A different section heading was in view after scrolling 755 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "41.2px",
+        "heading_width_css_px": 360,
+        "heading_top_css_px": 234,
+        "scroll_css_px": 755,
+        "next_heading_font_size": "39px"
+      }
+    }
+  ],
+  "transfer": "Give the task surface a clear title and keep the controls that start work distinct from general navigation.",
+  "acceptance": "Given the opening page is visible at the target width, when the visitor scans and scrolls once, then the opening hierarchy remains clear and the next major section has a recognizable heading.",
+  "applications": []
+}

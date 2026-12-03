@@ -1,0 +1,69 @@
+{
+  "id": "reference-mastodon-social-opening-hierarchy-and-first-scroll",
+  "title": "Mastodon Social · opening hierarchy and first scroll",
+  "source_url": "https://mastodon.social/explore",
+  "source_site_category": "community-social",
+  "applicable_site_categories": {
+    "community-social": "Make the purpose of the feed or discussion area apparent before asking for participation."
+  },
+  "chapter": "appearance",
+  "feature": "opening hierarchy and first scroll",
+  "task": "Find a place to read or participate",
+  "tags": [
+    "social",
+    "Mastodon Social",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "tablet",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        820,
+        1180
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 12px in a 224 CSS-pixel box. The sample confirms the opening hierarchy only.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "12px",
+        "heading_width_css_px": 224,
+        "heading_top_css_px": 1123,
+        "scroll_css_px": 0
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 12px in a 224 CSS-pixel box. The sample confirms the opening hierarchy only.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "12px",
+        "heading_width_css_px": 224,
+        "heading_top_css_px": 943,
+        "scroll_css_px": 0
+      }
+    }
+  ],
+  "transfer": "Make the purpose of the feed or discussion area apparent before asking for participation.",
+  "acceptance": "Given the opening page is visible at the target width, when the visitor scans and scrolls once, then the opening hierarchy remains clear and the next major section has a recognizable heading.",
+  "applications": []
+}

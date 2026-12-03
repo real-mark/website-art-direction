@@ -1,0 +1,29 @@
+{
+  "id": "reference-gucci-dual-handbag-taxonomy",
+  "title": "Gucci · dual handbag taxonomy",
+  "source_url": "https://www.gucci.com/us/en/",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Support shoppers who know a collection name and those who only know the type of bag they need. Give both paths equal clarity in the catalog."
+  },
+  "chapter": "navigation",
+  "feature": "dual handbag taxonomy",
+  "task": "Find a relevant product or collection",
+  "tags": [
+    "fashion",
+    "Gucci",
+    "reference-collection",
+    "navigation"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "page-text",
+      "result": "The published handbag menu groups named product lines separately from bag shapes and uses. Gifting is a separate entry point with recipient and product groupings.",
+      "limits": "Published page text and structure only. The browser did not provide verified component behavior for this finding. Visual states, interaction and device coverage remain unverified."
+    }
+  ],
+  "transfer": "Support shoppers who know a collection name and those who only know the type of bag they need. Give both paths equal clarity in the catalog.",
+  "acceptance": "Given a shopper knows only a bag shape or only a product line, when they open the catalog menu, then either route reaches the relevant listing.",
+  "applications": []
+}

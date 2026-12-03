@@ -1,0 +1,43 @@
+{
+  "id": "reference-hacker-news-plain-public-listing-with-discussion-metadata",
+  "title": "Hacker News · plain public listing with discussion metadata",
+  "source_url": "https://news.ycombinator.com/",
+  "source_site_category": "community-social",
+  "applicable_site_categories": {
+    "community-social": "Keep community browsing fast to scan by presenting repeated, predictable metadata near each item."
+  },
+  "chapter": "appearance",
+  "feature": "plain public listing with discussion metadata",
+  "task": "Find a place to read or participate",
+  "tags": [
+    "technology",
+    "Hacker News",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening is a public list with short browsing routes and story-related details. The first scroll continues the list without a change in its basic composition.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified. This is an inspected layout sequence. The linked actions were not activated during this sample.",
+      "measurements": {
+        "scroll_css_px": 214
+      }
+    }
+  ],
+  "transfer": "Keep community browsing fast to scan by presenting repeated, predictable metadata near each item.",
+  "acceptance": "Given a visitor scans multiple discussions, when they move down the list, then titles and their key metadata follow a consistent order.",
+  "applications": []
+}

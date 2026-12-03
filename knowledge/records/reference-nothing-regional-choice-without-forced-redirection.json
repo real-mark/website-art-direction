@@ -1,0 +1,45 @@
+{
+  "id": "reference-nothing-regional-choice-without-forced-redirection",
+  "title": "Nothing · regional choice without forced redirection",
+  "source_url": "https://nothing.tech/",
+  "source_site_category": "corporate-business",
+  "applicable_site_categories": {
+    "corporate-business": "Offer an explicit stay action when recommending a different store. Preserve the current page when the visitor chooses to stay."
+  },
+  "chapter": "components",
+  "feature": "regional choice without forced redirection",
+  "task": "Understand what the organization offers",
+  "tags": [
+    "electronics",
+    "Nothing",
+    "reference-collection",
+    "components"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "live-interaction",
+      "profile": "mobile",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        390,
+        844
+      ],
+      "actions": [
+        "Inspect the opening state.",
+        "Tap the matching public control.",
+        "Inspect the resulting state."
+      ],
+      "result": "The public UK storefront showed a region prompt. Selecting the option to stay on the UK site dismissed the prompt and exposed the current page controls.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified. The target action was checked only on mobile. Keyboard dismissal and focus recovery were not verified.",
+      "measurements": {
+        "interaction": "tap",
+        "device_width_css_px": 390
+      }
+    }
+  ],
+  "transfer": "Offer an explicit stay action when recommending a different store. Preserve the current page when the visitor chooses to stay.",
+  "acceptance": "Given a regional prompt is shown, when the visitor chooses to stay, then dismiss the prompt and keep the current store view.",
+  "applications": []
+}

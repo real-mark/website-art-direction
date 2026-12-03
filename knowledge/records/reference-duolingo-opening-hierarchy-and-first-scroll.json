@@ -1,0 +1,119 @@
+{
+  "id": "reference-duolingo-opening-hierarchy-and-first-scroll",
+  "title": "Duolingo · opening hierarchy and first scroll",
+  "source_url": "https://www.duolingo.com/",
+  "source_site_category": "education",
+  "applicable_site_categories": {
+    "education": "Pair the opening outcome with a clearly labeled next step into a course, lesson, or subject."
+  },
+  "chapter": "appearance",
+  "feature": "opening hierarchy and first scroll",
+  "task": "Identify the subject and next learning action",
+  "tags": [
+    "languages",
+    "Duolingo",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "mobile",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        390,
+        844
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 32px in a 345 CSS-pixel box. A different section heading was in view after scrolling 760 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "32px",
+        "heading_width_css_px": 345,
+        "heading_top_css_px": 462,
+        "scroll_css_px": 760,
+        "next_heading_font_size": "36px"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "android",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        412,
+        839
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 32px in a 345 CSS-pixel box. A different section heading was in view after scrolling 755 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "32px",
+        "heading_width_css_px": 345,
+        "heading_top_css_px": 406,
+        "scroll_css_px": 755,
+        "next_heading_font_size": "36px"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "tablet",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        820,
+        1180
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 32px in a 480 CSS-pixel box. A different section heading was in view after scrolling 1062 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "32px",
+        "heading_width_css_px": 480,
+        "heading_top_css_px": 669,
+        "scroll_css_px": 1062,
+        "next_heading_font_size": "48px"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 32px in a 480 CSS-pixel box. A different section heading was in view after scrolling 900 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "32px",
+        "heading_width_css_px": 480,
+        "heading_top_css_px": 375,
+        "scroll_css_px": 900,
+        "next_heading_font_size": "48px"
+      }
+    }
+  ],
+  "transfer": "Pair the opening outcome with a clearly labeled next step into a course, lesson, or subject.",
+  "acceptance": "Given the opening page is visible at the target width, when the visitor scans and scrolls once, then the opening hierarchy remains clear and the next major section has a recognizable heading.",
+  "applications": []
+}

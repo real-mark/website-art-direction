@@ -1,0 +1,43 @@
+{
+  "id": "reference-the-guardian-persistent-editorial-section-vocabulary",
+  "title": "The Guardian · persistent editorial section vocabulary",
+  "source_url": "https://www.theguardian.com/international",
+  "source_site_category": "editorial-publishing",
+  "applicable_site_categories": {
+    "editorial-publishing": "Keep editorial section names consistent across widths. Move them into a compact presentation before changing the vocabulary."
+  },
+  "chapter": "appearance",
+  "feature": "persistent editorial section vocabulary",
+  "task": "Recognize the publication and select a story",
+  "tags": [
+    "news",
+    "The Guardian",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The first desktop controls include a global set of publication sections. A sampled mobile opening retains the same familiar topics in a narrower layout.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified. This is an inspected layout sequence. The linked actions were not activated during this sample.",
+      "measurements": {
+        "scroll_css_px": 900
+      }
+    }
+  ],
+  "transfer": "Keep editorial section names consistent across widths. Move them into a compact presentation before changing the vocabulary.",
+  "acceptance": "Given a reader switches from phone to desktop, when they look for a section, then its name and purpose remain recognizable.",
+  "applications": []
+}

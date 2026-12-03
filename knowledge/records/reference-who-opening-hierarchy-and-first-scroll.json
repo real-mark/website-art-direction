@@ -1,0 +1,93 @@
+{
+  "id": "reference-who-opening-hierarchy-and-first-scroll",
+  "title": "WHO · opening hierarchy and first scroll",
+  "source_url": "https://www.who.int/",
+  "source_site_category": "institutional-nonprofit",
+  "applicable_site_categories": {
+    "institutional-nonprofit": "Use plain section headings to help visitors move from the institution’s identity to the resource they need."
+  },
+  "chapter": "appearance",
+  "feature": "opening hierarchy and first scroll",
+  "task": "Find an appropriate service or resource",
+  "tags": [
+    "health",
+    "WHO",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "mobile",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        390,
+        844
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 25px in a 370 CSS-pixel box. The sample confirms the opening hierarchy only.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "25px",
+        "heading_width_css_px": 370,
+        "heading_top_css_px": 176,
+        "scroll_css_px": 766
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "android",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        412,
+        839
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 25px in a 392 CSS-pixel box. The sample confirms the opening hierarchy only.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "25px",
+        "heading_width_css_px": 392,
+        "heading_top_css_px": 182,
+        "scroll_css_px": 761
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "tablet",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        820,
+        1180
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 35px in a 800 CSS-pixel box. A different section heading was in view after scrolling 1068 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "35px",
+        "heading_width_css_px": 800,
+        "heading_top_css_px": 351,
+        "scroll_css_px": 1068,
+        "next_heading_font_size": "26px"
+      }
+    }
+  ],
+  "transfer": "Use plain section headings to help visitors move from the institution’s identity to the resource they need.",
+  "acceptance": "Given the opening page is visible at the target width, when the visitor scans and scrolls once, then the opening hierarchy remains clear and the next major section has a recognizable heading.",
+  "applications": []
+}

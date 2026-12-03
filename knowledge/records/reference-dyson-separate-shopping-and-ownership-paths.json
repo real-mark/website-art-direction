@@ -1,0 +1,29 @@
+{
+  "id": "reference-dyson-separate-shopping-and-ownership-paths",
+  "title": "Dyson · separate shopping and ownership paths",
+  "source_url": "https://www.dyson.com/en",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Keep service and ownership tasks findable without forcing existing customers through a shopping category."
+  },
+  "chapter": "navigation",
+  "feature": "separate shopping and ownership paths",
+  "task": "Find a relevant product or collection",
+  "tags": [
+    "appliances",
+    "Dyson",
+    "reference-collection",
+    "navigation"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "page-text",
+      "result": "The published navigation provides distinct links for refurbished products, store finding, business customers, product registration and contact.",
+      "limits": "Published page text and structure only. The browser did not provide verified component behavior for this finding. Visual states, interaction and device coverage remain unverified."
+    }
+  ],
+  "transfer": "Keep service and ownership tasks findable without forcing existing customers through a shopping category.",
+  "acceptance": "Given a customer already owns the product, when they open the main navigation, then they can find registration or support separately from product shopping.",
+  "applications": []
+}

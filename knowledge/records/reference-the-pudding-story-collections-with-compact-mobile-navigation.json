@@ -1,0 +1,43 @@
+{
+  "id": "reference-the-pudding-story-collections-with-compact-mobile-navigation",
+  "title": "The Pudding · story collections with compact mobile navigation",
+  "source_url": "https://pudding.cool/",
+  "source_site_category": "experiential-artistic",
+  "applicable_site_categories": {
+    "experiential-artistic": "Use curated groups when there is depth to explore. Keep the mobile story entry legible when the navigation compresses."
+  },
+  "chapter": "appearance",
+  "feature": "story collections with compact mobile navigation",
+  "task": "Enter the experience and stay oriented",
+  "tags": [
+    "visual-storytelling",
+    "The Pudding",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The desktop opening exposes multiple curated story groups. The phone opening has a compact menu and surfaces a story entry in the sampled view.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified. This is an inspected layout sequence. The linked actions were not activated during this sample.",
+      "measurements": {
+        "scroll_css_px": 900
+      }
+    }
+  ],
+  "transfer": "Use curated groups when there is depth to explore. Keep the mobile story entry legible when the navigation compresses.",
+  "acceptance": "Given a visitor opens the collection on a narrow screen, when they scan the opening, then they can enter a story and find the compact menu.",
+  "applications": []
+}

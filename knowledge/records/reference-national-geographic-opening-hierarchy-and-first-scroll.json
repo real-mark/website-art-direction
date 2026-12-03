@@ -1,0 +1,69 @@
+{
+  "id": "reference-national-geographic-opening-hierarchy-and-first-scroll",
+  "title": "National Geographic · opening hierarchy and first scroll",
+  "source_url": "https://www.nationalgeographic.com/",
+  "source_site_category": "editorial-publishing",
+  "applicable_site_categories": {
+    "editorial-publishing": "Use heading hierarchy to distinguish the lead story or topic from what follows."
+  },
+  "chapter": "appearance",
+  "feature": "opening hierarchy and first scroll",
+  "task": "Recognize the publication and select a story",
+  "tags": [
+    "science",
+    "National Geographic",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "tablet",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        820,
+        1180
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 32px in a 295 CSS-pixel box. The sample confirms the opening hierarchy only.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "32px",
+        "heading_width_css_px": 295,
+        "heading_top_css_px": 1070,
+        "scroll_css_px": 1062
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 32px in a 288 CSS-pixel box. The sample confirms the opening hierarchy only.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "32px",
+        "heading_width_css_px": 288,
+        "heading_top_css_px": 132,
+        "scroll_css_px": 900
+      }
+    }
+  ],
+  "transfer": "Use heading hierarchy to distinguish the lead story or topic from what follows.",
+  "acceptance": "Given the opening page is visible at the target width, when the visitor scans and scrolls once, then the opening hierarchy remains clear and the next major section has a recognizable heading.",
+  "applications": []
+}

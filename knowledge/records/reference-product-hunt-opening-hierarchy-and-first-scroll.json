@@ -1,0 +1,46 @@
+{
+  "id": "reference-product-hunt-opening-hierarchy-and-first-scroll",
+  "title": "Product Hunt · opening hierarchy and first scroll",
+  "source_url": "https://www.producthunt.com/",
+  "source_site_category": "marketplace-directory",
+  "applicable_site_categories": {
+    "marketplace-directory": "Give visitors a clear entry into search or categories. Use the next section to make the listing scope legible."
+  },
+  "chapter": "appearance",
+  "feature": "opening hierarchy and first scroll",
+  "task": "Find a discovery route",
+  "tags": [
+    "technology",
+    "Product Hunt",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "android",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        412,
+        839
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 20px in a 380 CSS-pixel box. The sample confirms the opening hierarchy only.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "20px",
+        "heading_width_css_px": 380,
+        "heading_top_css_px": 200,
+        "scroll_css_px": 755
+      }
+    }
+  ],
+  "transfer": "Give visitors a clear entry into search or categories. Use the next section to make the listing scope legible.",
+  "acceptance": "Given the opening page is visible at the target width, when the visitor scans and scrolls once, then the opening hierarchy remains clear and the next major section has a recognizable heading.",
+  "applications": []
+}

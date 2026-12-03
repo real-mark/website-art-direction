@@ -1,0 +1,43 @@
+{
+  "id": "reference-national-geographic-latest-story-hierarchy",
+  "title": "National Geographic · latest story hierarchy",
+  "source_url": "https://www.nationalgeographic.com/",
+  "source_site_category": "editorial-publishing",
+  "applicable_site_categories": {
+    "editorial-publishing": "Use a named group for the primary story feed and a plainly labeled continuation action once the feed ends."
+  },
+  "chapter": "appearance",
+  "feature": "latest story hierarchy",
+  "task": "Recognize the publication and select a story",
+  "tags": [
+    "science",
+    "National Geographic",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The sampled opening identifies the latest-stories group. The first scroll exposes story headlines and an explicit onward discovery route.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified. This is an inspected layout sequence. The linked actions were not activated during this sample.",
+      "measurements": {
+        "scroll_css_px": 900
+      }
+    }
+  ],
+  "transfer": "Use a named group for the primary story feed and a plainly labeled continuation action once the feed ends.",
+  "acceptance": "Given a reader scans the opening story group, when they reach the next section, then the story choices and route to further coverage are clear.",
+  "applications": []
+}

@@ -1,0 +1,43 @@
+{
+  "id": "reference-singita-destination-story-with-a-separate-trip-path",
+  "title": "Singita · destination story with a separate trip path",
+  "source_url": "https://singita.com/",
+  "source_site_category": "hospitality-booking",
+  "applicable_site_categories": {
+    "hospitality-booking": "Pair atmospheric imagery and copy with a clear trip-planning route. Carry the story into the next section without hiding the practical action."
+  },
+  "chapter": "appearance",
+  "feature": "destination story with a separate trip path",
+  "task": "Understand the stay and find a route to availability",
+  "tags": [
+    "safari",
+    "Singita",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The first screen couples an evocative place headline with a trip-planning action. The next sampled view continues the place story with a distinct section heading.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified. This is an inspected layout sequence. The linked actions were not activated during this sample.",
+      "measurements": {
+        "scroll_css_px": 900
+      }
+    }
+  ],
+  "transfer": "Pair atmospheric imagery and copy with a clear trip-planning route. Carry the story into the next section without hiding the practical action.",
+  "acceptance": "Given a guest arrives to explore the destination, when the first screen renders, then they can continue reading or go to trip planning.",
+  "applications": []
+}

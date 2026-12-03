@@ -1,0 +1,47 @@
+{
+  "id": "reference-six-senses-opening-hierarchy-and-first-scroll",
+  "title": "Six Senses · opening hierarchy and first scroll",
+  "source_url": "https://www.sixsenses.com/en/",
+  "source_site_category": "hospitality-booking",
+  "applicable_site_categories": {
+    "hospitality-booking": "Connect the place or experience to an actionable next step. Keep the route to availability consistent across widths."
+  },
+  "chapter": "appearance",
+  "feature": "opening hierarchy and first scroll",
+  "task": "Understand the stay and find a route to availability",
+  "tags": [
+    "luxury-hospitality",
+    "Six Senses",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "android",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        412,
+        839
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 42px in a 372 CSS-pixel box. A different section heading was in view after scrolling 755 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "42px",
+        "heading_width_css_px": 372,
+        "heading_top_css_px": 517,
+        "scroll_css_px": 755,
+        "next_heading_font_size": "27px"
+      }
+    }
+  ],
+  "transfer": "Connect the place or experience to an actionable next step. Keep the route to availability consistent across widths.",
+  "acceptance": "Given the opening page is visible at the target width, when the visitor scans and scrolls once, then the opening hierarchy remains clear and the next major section has a recognizable heading.",
+  "applications": []
+}

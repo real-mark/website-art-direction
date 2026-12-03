@@ -1,0 +1,43 @@
+{
+  "id": "reference-vanmoof-oversized-model-identifier-on-a-mobile-feature-card",
+  "title": "VanMoof · oversized model identifier on a mobile feature card",
+  "source_url": "https://www.vanmoof.com/en-NL",
+  "source_site_category": "corporate-business",
+  "applicable_site_categories": {
+    "corporate-business": "Use one short model identifier as the typographic anchor. Keep the explore action legible over a stable fallback when product media has not loaded."
+  },
+  "chapter": "appearance",
+  "feature": "oversized model identifier on a mobile feature card",
+  "task": "Understand what the organization offers",
+  "tags": [
+    "mobility",
+    "VanMoof",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "mobile",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        390,
+        844
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The mobile scroll capture used an oversized model identifier and a quieter explore action. The product media was incomplete in the capture, so the visual finish remains unverified.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified. A regional prompt or incomplete media limited inspection. No dismissal or product selection was verified.",
+      "measurements": {
+        "scroll_css_px": 0
+      }
+    }
+  ],
+  "transfer": "Use one short model identifier as the typographic anchor. Keep the explore action legible over a stable fallback when product media has not loaded.",
+  "acceptance": "Given slow product media, when a model card renders, then the model name and explore action remain legible and usable.",
+  "applications": []
+}

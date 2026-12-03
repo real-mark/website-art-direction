@@ -1,0 +1,119 @@
+{
+  "id": "reference-smashing-magazine-opening-hierarchy-and-first-scroll",
+  "title": "Smashing Magazine · opening hierarchy and first scroll",
+  "source_url": "https://www.smashingmagazine.com/",
+  "source_site_category": "editorial-publishing",
+  "applicable_site_categories": {
+    "editorial-publishing": "Use heading hierarchy to distinguish the lead story or topic from what follows."
+  },
+  "chapter": "appearance",
+  "feature": "opening hierarchy and first scroll",
+  "task": "Recognize the publication and select a story",
+  "tags": [
+    "web-design",
+    "Smashing Magazine",
+    "reference-collection",
+    "appearance"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "mobile",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        390,
+        844
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 31.07px in a 349 CSS-pixel box. A different section heading was in view after scrolling 760 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "31.07px",
+        "heading_width_css_px": 349,
+        "heading_top_css_px": 442,
+        "scroll_css_px": 760,
+        "next_heading_font_size": "22.29px"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "android",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        412,
+        839
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 31.356px in a 371 CSS-pixel box. A different section heading was in view after scrolling 755 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "31.356px",
+        "heading_width_css_px": 371,
+        "heading_top_css_px": 443,
+        "scroll_css_px": 755,
+        "next_heading_font_size": "22.532px"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "tablet",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        820,
+        1180
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 36.66px in a 453 CSS-pixel box. A different section heading was in view after scrolling 1062 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "36.66px",
+        "heading_width_css_px": 453,
+        "heading_top_css_px": 239,
+        "scroll_css_px": 1062,
+        "next_heading_font_size": "27.02px"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "actions": [
+        "Inspect the opening viewport.",
+        "Scroll about one viewport and inspect what is visible."
+      ],
+      "result": "The opening heading measured 44.72px in a 489 CSS-pixel box. A different section heading was in view after scrolling 900 CSS pixels.",
+      "limits": "Emulated Chrome. The sample covers the opening and first scroll. Real devices, conversion and untested interactions remain unverified.",
+      "measurements": {
+        "opening_font_size": "44.72px",
+        "heading_width_css_px": 489,
+        "heading_top_css_px": 257,
+        "scroll_css_px": 900,
+        "next_heading_font_size": "33.84px"
+      }
+    }
+  ],
+  "transfer": "Use heading hierarchy to distinguish the lead story or topic from what follows.",
+  "acceptance": "Given the opening page is visible at the target width, when the visitor scans and scrolls once, then the opening hierarchy remains clear and the next major section has a recognizable heading.",
+  "applications": []
+}
