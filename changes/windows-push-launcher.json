@@ -1,0 +1,16 @@
+{
+  "id": "windows-push-launcher",
+  "kind": "maintenance",
+  "summary": "Add a double-click Windows launcher for a checked Git push.",
+  "reason": "Run the release check before publishing local commits without opening a terminal first.",
+  "requirements": [
+    "OPS-01"
+  ],
+  "files": [
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "changes/windows-push-launcher.json",
+    "scripts/push-to-github.cmd"
+  ],
+  "verification": "Test in an isolated clone with a local upstream. Check that a clean commit reaches the upstream and a dirty tree prevents the next push."
+}

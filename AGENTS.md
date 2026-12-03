@@ -10,3 +10,5 @@ Use the [blueprint](BLUEPRINT.md) and [controlled English](references/communicat
 6. Preserve the history. To restore an earlier release, package its tag to a different output filename, verify the receipt, and install the selected package. To share a recoverable copy of the Git history, run `git bundle create <backup.bundle> --all`. Restore it with `git clone <backup.bundle> <new-directory>`. Re-run the release check after restoration.
 
 Keep work files and generated archives outside this repository. Keep private eval prompts outside the reconstruction input. Report any release check that you cannot run.
+
+On Windows, double-click [push-to-github.cmd](scripts/push-to-github.cmd) after you configure the GitHub upstream. The launcher checks the committed change history before it pushes. Push release tags separately.

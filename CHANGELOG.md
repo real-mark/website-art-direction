@@ -1,5 +1,10 @@
 # Change history
 
+## windows-push-launcher
+
+- Add a Windows launcher. Run the release check before you push.
+- See [the change record](changes/windows-push-launcher.json).
+
 ## blueprint-initial
 
 - Install the versioned blueprint and controlled English maintenance workflow.
