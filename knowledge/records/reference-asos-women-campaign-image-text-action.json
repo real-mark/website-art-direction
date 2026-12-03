@@ -1,0 +1,48 @@
+{
+  "id": "reference-asos-women-campaign-image-text-action",
+  "title": "ASOS Women ? text action on campaign imagery",
+  "chapter": "appearance",
+  "feature": "text action over campaign image",
+  "task": "Recognize the next action on a campaign image",
+  "tags": [
+    "ASOS",
+    "fashion",
+    "hero",
+    "text-action",
+    "benchmarking-pro"
+  ],
+  "transfer": "Pair a campaign image with one plain-language action. Give it enough visual contrast and an obvious focus state so people can discover it without hovering.",
+  "acceptance": "Given the campaign uses a text action over imagery, when a visitor sees any supported crop or tabs to the action, then the action remains readable and clearly interactive.",
+  "source_url": "https://www.asos.com/women/",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Apply the pattern to fashion storefronts with the same browsing goal.",
+    "landing-page": "A single image-led primary action can support a campaign when contrast and affordance are preserved."
+  },
+  "user_opinions": [
+    {
+      "date": "2026-12-03",
+      "note": "I like the campaign photograph with a text action on top. I noticed it was clickable when I approached it."
+    }
+  ],
+  "observations": [
+    {
+      "basis": "rendered",
+      "actions": [
+        "Inspect the preserved handoff viewport."
+      ],
+      "result": "The rendered campaign has a large photograph with a white campaign label to the left and white action text to the right. The action overlays the image rather than using a filled pill.",
+      "limits": "The screenshot establishes placement and treatment. The clickable area, hover effect, focus style, contrast on other crops and mobile behavior remain unverified.",
+      "measurements": {},
+      "date": "2026-12-03",
+      "profile": "desktop",
+      "environment": "real-device",
+      "viewport": [
+        1036,
+        558
+      ],
+      "browser": "Chrome 157, visible Benchmarking Pro tour on Windows"
+    }
+  ],
+  "applications": []
+}

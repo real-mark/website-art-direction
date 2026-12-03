@@ -1,0 +1,54 @@
+{
+  "id": "reference-asos-women-image-led-mega-menu",
+  "title": "ASOS Women ? image-led mega menu",
+  "chapter": "navigation",
+  "feature": "image-led mega menu and dismissal",
+  "task": "Choose a clothing route without losing the open menu",
+  "tags": [
+    "ASOS",
+    "fashion",
+    "mega menu",
+    "hover",
+    "keyboard",
+    "benchmarking-pro"
+  ],
+  "transfer": "Use text-led groups for dense lists and titled image-led groups for visual choices. Compare click-to-toggle with hover preview plus click-to-pin. Keep dismissal explicit and support Escape.",
+  "acceptance": "Given a hover preview is open, when a visitor clicks the trigger and moves the pointer away, then the pinned menu stays open until click-away, a second trigger click, or Escape. On Escape, return focus to the trigger.",
+  "source_url": "https://www.asos.com/women/",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Apply the pattern to fashion storefronts with the same browsing goal.",
+    "marketplace-directory": "Deep filters and listing categories can use separate image-led and text-led entry groups."
+  },
+  "user_opinions": [
+    {
+      "date": "2026-12-03",
+      "note": "I like the image-led mega menu and hover feedback, especially in Shop by Basics. The menu felt too quick to close. I would prefer click-to-toggle, or hover to preview and click to keep the menu open until I dismiss it."
+    }
+  ],
+  "observations": [
+    {
+      "basis": "live-interaction",
+      "actions": [
+        "Hover Clothing to open the panel.",
+        "Press Escape and inspect panel visibility and focus."
+      ],
+      "result": "Hovering Clothing opened a panel with 34 links. The screenshot shows separate product, body-fit and edit groups. Product links are text-led. Body-fit and edit links pair text with circular thumbnails. Escape closed the panel and focus was on Clothing afterward.",
+      "limits": "One desktop viewport. The handoff arrived with the original menu closed. The capture reopened Clothing, a different panel from the reported Shop by Basics. Image hover and pointer-exit timing were not verified. No persistent click-to-pin behavior was established.",
+      "measurements": {
+        "links": 34,
+        "escape_closed": true,
+        "focus_on_clothing_after_escape": true
+      },
+      "date": "2026-12-03",
+      "profile": "desktop",
+      "environment": "real-device",
+      "viewport": [
+        1036,
+        558
+      ],
+      "browser": "Chrome 157, visible Benchmarking Pro tour on Windows"
+    }
+  ],
+  "applications": []
+}

@@ -25,6 +25,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | [Aman · opening hierarchy and first scroll](records/reference-aman-opening-hierarchy-and-first-scroll.json) | Mobile phone, Android phone, Tablet portrait, Desktop |
 | [Apple iPhone · opening hierarchy and first scroll](records/reference-apple-iphone-opening-hierarchy-and-first-scroll.json) | Mobile phone, Android phone |
 | [Arc · opening hierarchy and first scroll](records/reference-arc-opening-hierarchy-and-first-scroll.json) | Mobile phone, Android phone, Tablet portrait, Desktop |
+| [ASOS Women ? text action on campaign imagery](records/reference-asos-women-campaign-image-text-action.json) | Desktop |
 | [Astro homepage responsive hero type](records/astro-responsive-hero-type.json) | Mobile phone, Android phone, Tablet portrait, Desktop |
 | [BBC · opening hierarchy and first scroll](records/reference-bbc-opening-hierarchy-and-first-scroll.json) | Mobile phone, Android phone, Tablet portrait, Desktop |
 | [Brilliant · opening hierarchy and first scroll](records/reference-brilliant-opening-hierarchy-and-first-scroll.json) | Mobile phone, Android phone, Tablet portrait, Desktop |
@@ -122,6 +123,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 
 | Record | Profiles with evidence |
 | --- | --- |
+| [ASOS Women ? horizontal discovery rails](records/reference-asos-women-horizontal-discovery-rails.json) | Desktop |
 | [GOV.UK accordion with explicit Show and Hide text](records/govuk-accordion-explicit-action.json) | Mobile phone |
 | [Nothing · regional choice without forced redirection](records/reference-nothing-regional-choice-without-forced-redirection.json) | Mobile phone |
 | [Oura · progressive benefits disclosure](records/reference-oura-progressive-benefits-disclosure.json) | Mobile phone |
@@ -131,7 +133,8 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 
 | Record | Profiles with evidence |
 | --- | --- |
-| [ASOS · department and search discovery routes](records/reference-asos-department-and-search-discovery-routes.json) | No browser profile |
+| [ASOS Women ? image-led mega menu](records/reference-asos-women-image-led-mega-menu.json) | Desktop |
+| [ASOS · department and search discovery routes](records/reference-asos-department-and-search-discovery-routes.json) | Desktop |
 | [Dyson · separate shopping and ownership paths](records/reference-dyson-separate-shopping-and-ownership-paths.json) | No browser profile |
 | [Gucci · dual handbag taxonomy](records/reference-gucci-dual-handbag-taxonomy.json) | No browser profile |
 | [OpenRouter · model filter panel and compact listings](records/reference-openrouter-model-filter-panel-and-compact-listings.json) | Mobile phone |
@@ -185,11 +188,15 @@ Direct source means the observation came from that site type. Transfer candidate
 - [Peloton · consistent equipment family tiles](records/reference-peloton-consistent-equipment-family-tiles.json) (Direct source)
 - [Sonos Arc Ultra · opening hierarchy and first scroll](records/reference-sonos-arc-ultra-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [Superhuman Mail · opening hierarchy and first scroll](records/reference-superhuman-mail-opening-hierarchy-and-first-scroll.json) (Direct source)
+- [ASOS Women ? text action on campaign imagery](records/reference-asos-women-campaign-image-text-action.json) (Transfer candidate)
 
 ### E-commerce
 
 - [Allbirds UK · image-led collection choice beside a locale interruption](records/reference-allbirds-uk-image-led-collection-choice-beside-a-locale-interruption.json) (Direct source)
 - [Allbirds UK · opening hierarchy and first scroll](records/reference-allbirds-uk-opening-hierarchy-and-first-scroll.json) (Direct source)
+- [ASOS Women ? horizontal discovery rails](records/reference-asos-women-horizontal-discovery-rails.json) (Direct source)
+- [ASOS Women ? image-led mega menu](records/reference-asos-women-image-led-mega-menu.json) (Direct source)
+- [ASOS Women ? text action on campaign imagery](records/reference-asos-women-campaign-image-text-action.json) (Direct source)
 - [ASOS · department and search discovery routes](records/reference-asos-department-and-search-discovery-routes.json) (Direct source)
 - [Dyson · opening hierarchy and first scroll](records/reference-dyson-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [Dyson · separate shopping and ownership paths](records/reference-dyson-separate-shopping-and-ownership-paths.json) (Direct source)
@@ -211,6 +218,8 @@ Direct source means the observation came from that site type. Transfer candidate
 - [Rightmove · opening hierarchy and first scroll](records/reference-rightmove-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [Upwork · opening hierarchy and first scroll](records/reference-upwork-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [Yelp · opening hierarchy and first scroll](records/reference-yelp-opening-hierarchy-and-first-scroll.json) (Direct source)
+- [ASOS Women ? horizontal discovery rails](records/reference-asos-women-horizontal-discovery-rails.json) (Transfer candidate)
+- [ASOS Women ? image-led mega menu](records/reference-asos-women-image-led-mega-menu.json) (Transfer candidate)
 - [USWDS extended mega menu and touch drawer](records/uswds-responsive-mega-menu.json) (Transfer candidate)
 
 ### Portfolio and personal brand

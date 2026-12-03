@@ -1,0 +1,22 @@
+{
+  "id": "asos-guided-tour",
+  "kind": "maintenance",
+  "summary": "File ASOS guided tour findings and user preferences.",
+  "reason": "Preserve verified desktop behavior and explicit interaction proposals for later reuse.",
+  "requirements": [
+    "REF-02",
+    "REF-04",
+    "REF-05",
+    "OPS-01"
+  ],
+  "files": [
+    "CHANGELOG.md",
+    "changes/asos-guided-tour.json",
+    "knowledge/CATALOG.md",
+    "knowledge/records/reference-asos-department-and-search-discovery-routes.json",
+    "knowledge/records/reference-asos-women-campaign-image-text-action.json",
+    "knowledge/records/reference-asos-women-horizontal-discovery-rails.json",
+    "knowledge/records/reference-asos-women-image-led-mega-menu.json"
+  ],
+  "verification": "Capture the handoff and Clothing view, verify Escape and focus, measure horizontal overflow, and check category and desktop retrieval."
+}

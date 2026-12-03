@@ -1,5 +1,11 @@
 # Change history
 
+## asos-guided-tour
+
+- Record the ASOS Women mega menu, campaign treatment, scroll rails, and header observations.
+- Store the user's menu and search preferences separately from verified behavior.
+- See [the change record](changes/asos-guided-tour.json).
+
 ## shared-benchmark-tour
 
 - Open a dedicated browser and preserve the designated tab across turns.

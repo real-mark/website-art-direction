@@ -21,9 +21,37 @@
       "basis": "page-text",
       "result": "The published homepage exposes two primary clothing departments and a separate item-and-brand search with keyboard guidance for suggestions.",
       "limits": "Published page text and structure only. The browser did not provide verified component behavior for this finding. Visual states, interaction and device coverage remain unverified."
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "real-device",
+      "viewport": [
+        1036,
+        558
+      ],
+      "browser": "Chrome 157, visible Benchmarking Pro tour on Windows",
+      "actions": [
+        "Inspect the preserved viewport and measure the header controls."
+      ],
+      "result": "The live header places Women and Men beside the logo. The department links used white text on black. The always-visible search field measured 419 by 38 CSS pixels.",
+      "limits": "One desktop window. Search submission, focus behavior, compact search and mobile were not exercised.",
+      "measurements": {
+        "search_width_css_px": 419,
+        "search_height_css_px": 38,
+        "department_link_foreground": "rgb(255, 255, 255)",
+        "department_link_background": "rgb(0, 0, 0)"
+      }
     }
   ],
   "transfer": "Provide a direct search path alongside department browsing in a large assortment. Keep suggestion navigation usable by keyboard.",
   "acceptance": "Given a shopper knows a brand or item name, when they use search by keyboard, then they can select a relevant suggestion without opening a department menu.",
-  "applications": []
+  "applications": [],
+  "user_opinions": [
+    {
+      "date": "2026-12-03",
+      "note": "I like the strong black, white and grey contrast. Women and Men are easy to see beside the logo. I would prefer a smaller search control that expands when I want to search."
+    }
+  ]
 }

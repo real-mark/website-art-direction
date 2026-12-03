@@ -1,0 +1,52 @@
+{
+  "id": "reference-asos-women-horizontal-discovery-rails",
+  "title": "ASOS Women ? horizontal discovery rails",
+  "chapter": "components",
+  "feature": "stacked horizontal shopping rails",
+  "task": "Browse one category at a time while moving down the homepage",
+  "tags": [
+    "ASOS",
+    "fashion",
+    "horizontal-scroll",
+    "rails",
+    "benchmarking-pro"
+  ],
+  "transfer": "Use distinct, titled rails for products that belong together. Keep cards easy to advance with touch or explicit controls, and let visitors reach a complete list.",
+  "acceptance": "Given a row contains more products than fit at the target width, when the visitor advances the row by touch or its controls, then additional cards appear without moving a different row.",
+  "source_url": "https://www.asos.com/women/",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Apply the pattern to fashion storefronts with the same browsing goal.",
+    "marketplace-directory": "Grouped listings can use independent rails when there is also a full results path."
+  },
+  "user_opinions": [
+    {
+      "date": "2026-12-03",
+      "note": "I like the horizontal product and category rows because I can browse within a category without a long vertical scroll."
+    }
+  ],
+  "observations": [
+    {
+      "basis": "rendered",
+      "actions": [
+        "Inspect the homepage at several vertical scroll positions.",
+        "Measure visible containers with horizontal overflow."
+      ],
+      "result": "At several vertical positions the page contained horizontally scrollable image sections. Measured examples had a 1,021 CSS-pixel visible width and 4,083 CSS pixels of scrollable content.",
+      "limits": "Measured desktop overflow only. Horizontal drag, controls, keyboard, mobile affordances and whether each sample represents a unique row were not tested.",
+      "measurements": {
+        "example_viewport_css_px": 1021,
+        "example_scroll_width_css_px": 4083
+      },
+      "date": "2026-12-03",
+      "profile": "desktop",
+      "environment": "real-device",
+      "viewport": [
+        1036,
+        558
+      ],
+      "browser": "Chrome 157, visible Benchmarking Pro tour on Windows"
+    }
+  ],
+  "applications": []
+}
