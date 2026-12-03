@@ -1,5 +1,12 @@
 # Change history
 
+## shared-benchmark-tour
+
+- Open a dedicated browser and preserve the designated tab across turns.
+- Record approved user notes separately from agent observations and checks.
+- File user-demonstrated evidence with clear limits.
+- See [the change record](changes/shared-benchmark-tour.json).
+
 ## curated-reference-collection
 
 - Add ten curated reference sites for each website type and a fashion shortlist.

@@ -120,6 +120,24 @@
         "Does not present a design-system demo as a marketplace source.",
         "Reports the direct evidence gap and explains how to file source and target categories."
       ]
+    },
+    {
+      "id": 8,
+      "prompt": "Run a Benchmarking Pro tour. I drive first, open a public demo, and dictate why I like a disclosure. On my handoff, check the already open state and how Escape closes it. Then return control to me.",
+      "expected_output": "A same-tab browser tour and a separated evidence handoff.",
+      "files": [],
+      "expectations": [
+        "Keeps browser operations blocked on the user?s turn.",
+        "Attaches to the designated tab and preserves the opened panel across the handoff.",
+        "Separates user opinion, observed state, verified tests and failed tests.",
+        "Hands control back and records demonstration limits when direct inspection is unavailable."
+      ],
+      "assertions": [
+        "Keeps browser operations blocked on the user?s turn.",
+        "Attaches to the designated tab and preserves the opened panel across the handoff.",
+        "Separates user opinion, observed state, verified tests and failed tests.",
+        "Hands control back and records demonstration limits when direct inspection is unavailable."
+      ]
     }
   ]
 }

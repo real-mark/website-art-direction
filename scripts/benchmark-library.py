@@ -66,12 +66,18 @@ def records():
             for observation in record["observations"]:
                 date.fromisoformat(observation["date"])
                 basis = observation["basis"]
-                if basis not in {"live-interaction", "rendered", "page-text"}:
+                if basis not in {"live-interaction", "rendered", "page-text", "user-demonstrated"}:
                     raise ValueError("Specify the evidence basis.")
                 for field in ("result", "limits"):
                     if not isinstance(observation[field], str) or not observation[field].strip():
                         raise ValueError(f"Record the observation {field}.")
-                if basis != "page-text":
+                if basis == "user-demonstrated" and observation.get("evidence") not in {
+                    "screenshot", "recording", "live-demonstration"
+                }:
+                    raise ValueError("Record how the user demonstrated the feature.")
+                if basis in {"live-interaction", "rendered"} or (
+                    basis == "user-demonstrated" and observation.get("profile")
+                ):
                     if observation.get("profile") not in PROFILES or observation.get("environment") not in {"emulated", "real-device"}:
                         raise ValueError("Record the profile and whether the device was emulated.")
                     viewport = observation["viewport"]
@@ -80,6 +86,13 @@ def records():
                         raise ValueError("Record the verified viewport and browser.")
                 if basis == "live-interaction" and not observation["actions"]:
                     raise ValueError("Record the actions used for live interaction evidence.")
+            opinions = record.get("user_opinions", [])
+            if not isinstance(opinions, list):
+                raise ValueError("Store approved user opinions in a list.")
+            for opinion in opinions:
+                date.fromisoformat(opinion["date"])
+                if not isinstance(opinion["note"], str) or not opinion["note"].strip():
+                    raise ValueError("Record the approved user note separately.")
             for application in record["applications"]:
                 date.fromisoformat(application["date"])
                 if application["status"] not in {"passed", "failed", "unverified"}:

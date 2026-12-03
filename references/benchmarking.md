@@ -14,6 +14,8 @@ Use this procedure for a benchmark brief or a substantial design task. Start wit
 - **Navigation.** Capture closed, open, pointer inside the panel, keyboard dismissal, and resulting focus where applicable. Compare the mobile and Android touch paths with tablet and desktop behavior. Record unsupported or unreachable states.
 - **Motion.** Record the trigger, changed properties and end state. For hover, capture before, pointer inside, and pointer exit. Check keyboard and touch alternatives where applicable. For scroll effects, record actual scroll position and element geometry at the start, change and end. For timed motion, sample a few useful frames and record the timing and capture settings. Check reduced motion when the feature moves or animates.
 
+For a same-tab tour with the user, use [Benchmarking Pro](benchmark-tour.md).
+
 ## Device profiles
 
 Use [the profile definitions](../knowledge/profiles.json). Mobile is a representative touch viewport. Android uses a Playwright Pixel profile in Chromium. Tablet is a portrait touch viewport. Desktop uses pointer and keyboard. Record emulation separately from physical-device tests. A mobile width does not establish Safari support. Add landscape or another browser when the decision depends on it.

@@ -24,3 +24,5 @@ Choose the website category from the main visitor task. Use the [12 category IDs
 - Set `source_site_category` to the category of the page or journey observed. Use `design-system` for a component demo. Set `applicable_site_categories` to category IDs with a reason for each, or use `cross-category` with one reason for a general pattern.
 - Record the target site's `site_category` when adding a project application. A project application does not change the original source category.
 - If direct evidence for the selected category and profile is missing, record the gap. Benchmark that gap when it can change the design. Keep one source record and regenerate the catalog after editing it.
+
+For a [Benchmarking Pro tour](../references/benchmark-tour.md), file approved opinions separately from observations. Use user-demonstrated evidence for a shared view that the agent did not independently test.

@@ -32,7 +32,7 @@
     },
     {
       "id": "TXN-02",
-      "weight": 13,
+      "weight": 8,
       "critical": true,
       "observable": "Verify the staff and customer outcome or mark it pending, and cover relevant retry, capacity and payment failures."
     },
@@ -65,6 +65,12 @@
       "weight": 5,
       "critical": true,
       "observable": "Retrieve direct and transferable evidence by website category and profile, report a direct-evidence gap, and preserve provenance when filing an application."
+    },
+    {
+      "id": "REF-05",
+      "weight": 5,
+      "critical": true,
+      "observable": "Keep one driver, preserve the designated browser state, verify only performed checks and retain user opinion separately."
     }
   ]
 }

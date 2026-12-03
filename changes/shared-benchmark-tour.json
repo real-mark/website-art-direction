@@ -1,0 +1,29 @@
+{
+  "id": "shared-benchmark-tour",
+  "kind": "behavior",
+  "summary": "Add Benchmarking Pro for shared user and agent browser tours.",
+  "reason": "Preserve the same browser state, turn ownership and evidence provenance while documenting user preferences and verified behavior.",
+  "requirements": [
+    "REF-01",
+    "REF-02",
+    "REF-03",
+    "REF-04",
+    "REF-05",
+    "OPS-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "SKILL.md",
+    "changes/shared-benchmark-tour.json",
+    "evals/evals.json",
+    "evals/reconstruction.json",
+    "evals/tour-browser-smoke.mjs",
+    "knowledge/README.md",
+    "references/benchmark-tour.md",
+    "references/benchmarking.md",
+    "scripts/benchmark-library.py",
+    "scripts/benchmark-tour.mjs"
+  ],
+  "verification": "Run the visible Chrome same-tab test, the live GOV.UK disclosure check, an independent handoff simulation, and library validation for separate user opinions and demonstrated evidence."
+}

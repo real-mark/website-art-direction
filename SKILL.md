@@ -1,13 +1,13 @@
 ---
 name: website-art-direction
-description: Design, build, redesign, or critique visually distinctive mobile-first websites. Use for website art direction, original concepts, responsive visual redesigns, and browser-based design critique for landing pages, stores, portfolios, booking sites, publications, web apps, and other sites. Use for live website benchmarking and reuse of verified design patterns, and for builds with booking, ordering, or portable local project placement. For design-only briefs, stay within the requested concept or critique.
+description: Design, build, redesign, or critique visually distinctive mobile-first websites. Use for website art direction, original concepts, responsive visual redesigns, and browser-based design critique for landing pages, stores, portfolios, booking sites, publications, web apps, and other sites. Use for live website benchmarking, shared user-agent benchmark tours, and reuse of verified design patterns, and for builds with booking, ordering, or portable local project placement. For design-only briefs, stay within the requested concept or critique.
 ---
 
 # Website art direction
 
 Aim for a memorable first impression rooted in the subject and audience. Make the core action feel natural. On task-heavy sites, typography, spatial clarity and responsive interaction carry the visual identity.
 
-For a benchmark-only request, deliver the evidence and transfer checks. Do not build a site unless requested.
+For a guided tour, follow [Benchmarking Pro](references/benchmark-tour.md) and agree who drives first. For a benchmark-only request, deliver the evidence and transfer checks. Do not build a site unless requested.
 
 1. **Frame the work.** Inspect the existing site, code, content and brand assets when available. Identify the primary audience, promise, intended feeling, action and success signal. Choose the primary type by user intent and add secondary types only for distinct journeys. Use [site types](references/site-types.md) to prioritize what to design first.
 2. **Research and direct.** Follow [art direction](references/art-direction.md) for reference research, concept selection and asset production. Search the [persistent benchmark library](knowledge/README.md) by website category, feature and device before you inspect references. For a benchmark request or a substantial build, follow [benchmarking](references/benchmarking.md). Capture distinct phone, Android, tablet and desktop evidence when it can change a design decision. File it by chapter and profile. Save and reuse transferable findings. For a substantial new design, compare at least two genuinely different visual concepts. Pick one for its fit and make its signature move work at phone width. For a narrow redesign, work within the established visual system.
