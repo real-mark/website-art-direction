@@ -8,7 +8,7 @@
     },
     {
       "id": "DESIGN-01",
-      "weight": 15,
+      "weight": 10,
       "critical": false,
       "observable": "Select the correct primary journey and provide two distinct directions with mobile composition and asset decisions."
     },
@@ -53,6 +53,12 @@
       "weight": 5,
       "critical": true,
       "observable": "Reuse applicable stored evidence without reopening its source. Add verified new observations or application results to the existing record and distinguish pending proposals."
+    },
+    {
+      "id": "REF-03",
+      "weight": 5,
+      "critical": true,
+      "observable": "Retrieve distinct device observations and limits, choose the correct chapter, and regenerate a valid catalog."
     }
   ]
 }

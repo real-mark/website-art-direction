@@ -7,14 +7,20 @@ const [tooling, planFile, evidenceFolder] = process.argv.slice(2);
 assert.ok(tooling && planFile && evidenceFolder,
   'Use: node benchmark-capture.mjs <tooling-folder> <plan.json> <evidence-folder>');
 const require = createRequire(join(resolve(tooling), 'package.json'));
-const { chromium } = require('playwright');
+const { chromium, devices } = require('playwright');
 const plan = JSON.parse(await readFile(planFile, 'utf8'));
+const profiles = JSON.parse(await readFile(new URL('../knowledge/profiles.json', import.meta.url), 'utf8'));
+const profile = profiles[plan.profile];
+assert.ok(profile, 'Set a supported profile: mobile, android, tablet or desktop.');
+const device = profile.device ? devices[profile.device] : {};
+assert.ok(device, 'Install Playwright with the device profile.');
+const dimensions = plan.viewport ?? profile.viewport ?? device.viewport;
 const url = new URL(plan.url);
 assert.ok(['http:', 'https:'].includes(url.protocol) && !url.username && !url.password,
   'Use an HTTP(S) reference URL without credentials.');
 assert.ok(Array.isArray(plan.steps) && plan.steps.length > 0 && plan.steps.length <= 12,
   'Capture between one and twelve useful states.');
-const actions = ['click', 'press', 'scrollY'];
+const actions = ['click', 'press', 'hover', 'pointer', 'scrollY'];
 assert.ok(actions.every(action => !(action in plan.steps[0])), 'Start with an observation.');
 assert.equal(new Set(plan.steps.map(step => step.name)).size, plan.steps.length,
   'Give each capture a unique name.');
@@ -28,10 +34,11 @@ await mkdir(evidenceFolder, { recursive: true });
 const browser = await chromium.launch({ channel: plan.channel });
 try {
   const page = await browser.newPage({
-    viewport: plan.viewport,
+    ...device,
+    viewport: dimensions,
     deviceScaleFactor: 1,
-    isMobile: plan.mobile ?? false,
-    hasTouch: plan.mobile ?? false,
+    isMobile: profile.touch,
+    hasTouch: profile.touch,
     reducedMotion: plan.reducedMotion ?? 'no-preference'
   });
   page.setDefaultTimeout(10_000);
@@ -39,17 +46,29 @@ try {
   assert.ok(response?.ok(), 'Reference page returned an unsuccessful response.');
   await page.evaluate(() => Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 2000))]));
   const viewport = await page.evaluate(() => [innerWidth, innerHeight]);
-  assert.deepEqual(viewport, [plan.viewport.width, plan.viewport.height], 'Verify actual CSS viewport.');
+  assert.deepEqual(viewport, [dimensions.width, dimensions.height], 'Verify actual CSS viewport.');
   await page.screenshot({ path: join(evidenceFolder, 'context.png'), animations: 'disabled' });
   const states = [];
   for (const step of plan.steps) {
     if (step.click) {
       const control = page.locator(step.click);
-      if (plan.mobile) await control.tap();
+      if (profile.touch) await control.tap();
       else await control.click();
     }
-    if (step.press) await page.locator(step.press.selector).press(step.press.key);
+    if (step.press) {
+      if (step.press.selector) await page.locator(step.press.selector).press(step.press.key);
+      else await page.keyboard.press(step.press.key);
+    }
+    if (step.hover || step.pointer) {
+      assert.ok(!profile.touch, 'Use the desktop profile for pointer hover.');
+      if (step.hover) await page.locator(step.hover).hover();
+      else await page.mouse.move(step.pointer.x, step.pointer.y);
+    }
+    if (step.sampleAfterMs !== undefined) {
+      assert.ok(Number.isInteger(step.sampleAfterMs) && step.sampleAfterMs >= 0 && step.sampleAfterMs <= 1500);
+    }
     if ('scrollY' in step) await page.evaluate(y => window.scrollTo({ top: y, behavior: 'instant' }), step.scrollY);
+    if (step.sampleAfterMs) await page.waitForTimeout(step.sampleAfterMs);
     const target = page.locator(step.target);
     const measure = element => {
       const css = getComputedStyle(element);
@@ -61,6 +80,19 @@ try {
         focused: element === document.activeElement,
         width: Math.round(bounds.width),
         height: Math.round(bounds.height),
+        x: Math.round(bounds.x),
+        y: Math.round(bounds.y),
+        lineHeight: css.lineHeight,
+        fontFamily: css.fontFamily,
+        gap: css.gap,
+        padding: css.padding,
+        display: css.display,
+        gridTemplateColumns: css.gridTemplateColumns,
+        transform: css.transform,
+        opacity: css.opacity,
+        boxShadow: css.boxShadow,
+        transitionDuration: css.transitionDuration,
+        transitionTimingFunction: css.transitionTimingFunction,
         scrollY: Math.round(window.scrollY),
         position: css.position,
         top: css.top,
@@ -88,14 +120,15 @@ try {
       ? page.locator(step.crop)
       : target;
     const filename = step.name + '.png';
-    if ('scrollY' in step) await page.screenshot({ path: join(evidenceFolder, filename) });
-    else await screenshot.screenshot({ path: join(evidenceFolder, filename), animations: 'disabled' });
+    if (step.viewportCapture || 'scrollY' in step) await page.screenshot({ path: join(evidenceFolder, filename) });
+    else await screenshot.screenshot({ path: join(evidenceFolder, filename), animations: plan.motion ? 'allow' : 'disabled' });
     states.push({ name: step.name, action: actions.find(action => action in step) ?? 'observe',
       observed, screenshot: filename });
   }
   const report = { url: page.url(), browser: browser.version(),
     playwright: require('playwright/package.json').version, viewport,
-    mobile: plan.mobile ?? false, reducedMotion: plan.reducedMotion ?? 'no-preference', states };
+    profile: plan.profile, emulated: true, device: profile.device ?? null,
+    touch: profile.touch, userAgent: await page.evaluate(() => navigator.userAgent), reducedMotion: plan.reducedMotion ?? 'no-preference', states };
   await writeFile(join(evidenceFolder, 'evidence.json'), JSON.stringify(report, null, 2) + '\n');
   console.log('Captured ' + states.length + ' states. Open ' + join(evidenceFolder, 'evidence.json'));
 } finally {

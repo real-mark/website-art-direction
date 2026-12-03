@@ -46,10 +46,13 @@
         ],
         "focus_after_close": true
       },
-      "limits": "Tested the selected panel at one emulated phone width. Real devices, screen readers, other panels, and outcome metrics remain unverified."
+      "limits": "Tested the selected panel at one emulated phone width. Real devices, screen readers, other panels, and outcome metrics remain unverified.",
+      "profile": "mobile",
+      "environment": "emulated"
     }
   ],
   "transfer": "Use a full-width disclosure button and a visible Show or Hide cue for long help headings when the extra line improves clarity.",
   "acceptance": "Given a collapsed section at phone width, when the visitor taps the header, then the corresponding panel becomes visible and the cue reads Hide. When the visitor presses Enter on the same control, the panel closes, the cue reads Show and focus remains on the control.",
-  "applications": []
+  "applications": [],
+  "chapter": "components"
 }

@@ -1,0 +1,34 @@
+{
+  "id": "multi-device-benchmark-catalog",
+  "kind": "behavior",
+  "summary": "Organize benchmark evidence by feature and device profile. Capture and retrieve separate responsive states.",
+  "reason": "Let agents reuse precise appearance, navigation and motion evidence without treating all screens and input methods as equivalent.",
+  "requirements": [
+    "REF-01",
+    "REF-02",
+    "REF-03",
+    "OPS-01"
+  ],
+  "files": [
+    "AGENTS.md",
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "SKILL.md",
+    "changes/multi-device-benchmark-catalog.json",
+    "evals/evals.json",
+    "evals/reconstruction.json",
+    "knowledge/CATALOG.md",
+    "knowledge/README.md",
+    "knowledge/profiles.json",
+    "knowledge/records/astro-docs-fixed-header.json",
+    "knowledge/records/astro-responsive-hero-type.json",
+    "knowledge/records/govuk-accordion-explicit-action.json",
+    "knowledge/records/uswds-accordion-compact-row.json",
+    "knowledge/records/uswds-outline-button-hover.json",
+    "knowledge/records/uswds-responsive-mega-menu.json",
+    "references/benchmarking.md",
+    "scripts/benchmark-capture.mjs",
+    "scripts/benchmark-library.py"
+  ],
+  "verification": "Capture Astro appearance and fixed-header states and the USWDS mega menu across four browser profiles. Capture desktop hover. Check device filters, missing evidence, stale catalog rejection and catalog regeneration."
+}

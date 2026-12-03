@@ -46,10 +46,13 @@
         ],
         "focus_after_close": true
       },
-      "limits": "Tested the selected panel at one emulated phone width. Real devices, screen readers, other panels, and outcome metrics remain unverified."
+      "limits": "Tested the selected panel at one emulated phone width. Real devices, screen readers, other panels, and outcome metrics remain unverified.",
+      "profile": "mobile",
+      "environment": "emulated"
     }
   ],
   "transfer": "Use a compact full-width disclosure row for short, repeated help topics. Pair the plus or minus mark with a clear heading and expose expanded state on the button.",
   "acceptance": "Given a collapsed topic at phone width, when the visitor taps its row, then its panel opens and the plus sign changes to a minus. When the visitor presses Enter on the focused row, the panel closes and focus remains on that row.",
-  "applications": []
+  "applications": [],
+  "chapter": "components"
 }

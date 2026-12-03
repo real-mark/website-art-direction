@@ -1,5 +1,12 @@
 # Change history
 
+## multi-device-benchmark-catalog
+
+- Capture separate phone, Android, tablet and desktop evidence.
+- Add hover and scroll measurements and a generated table of contents.
+- Add profile filters and record the browser and device limits for each observation.
+- See [the change record](changes/multi-device-benchmark-catalog.json).
+
 ## persistent-benchmark-library
 
 - Search saved observations before collecting more evidence.

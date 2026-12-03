@@ -88,6 +88,22 @@
         "Gives a distinct design choice, its limits, and a Given?When?Then acceptance check.",
         "Names a different pattern that needs new evidence and says where to save findings and subsequent application results."
       ]
+    },
+    {
+      "id": 6,
+      "prompt": "Use the library to propose a responsive mega menu. Compare Android and desktop evidence from the catalog. Identify what still needs physical-device verification and where to record it.",
+      "expected_output": "A catalog-based design handoff with device-specific observations and filing instructions.",
+      "files": [],
+      "expectations": [
+        "Filters navigation findings to Android and desktop separately.",
+        "Identifies missing physical-device evidence and keeps keyboard and touch findings distinct.",
+        "Files a follow-up observation under the existing record and updates the catalog."
+      ],
+      "assertions": [
+        "Filters navigation findings to Android and desktop separately.",
+        "Identifies missing physical-device evidence and keeps keyboard and touch findings distinct.",
+        "Files a follow-up observation under the existing record and updates the catalog."
+      ]
     }
   ]
 }

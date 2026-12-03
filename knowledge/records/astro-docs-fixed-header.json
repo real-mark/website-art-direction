@@ -1,0 +1,175 @@
+{
+  "id": "astro-docs-fixed-header",
+  "title": "Astro Docs fixed header during scroll",
+  "source_url": "https://docs.astro.build/en/basics/astro-pages/",
+  "chapter": "motion",
+  "feature": "fixed header on scroll",
+  "task": "Keep header controls available while reading",
+  "tags": [
+    "scroll",
+    "fixed header",
+    "navigation",
+    "geometry"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "live-interaction",
+      "profile": "mobile",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        390,
+        844
+      ],
+      "device": null,
+      "actions": [
+        "Capture at page start.",
+        "Scroll to 350 CSS pixels.",
+        "Scroll to 950 CSS pixels."
+      ],
+      "result": "The header uses fixed positioning. Its measured top stayed at 0 at all three scroll positions. Its height was 56 CSS pixels.",
+      "limits": "Browser emulation in Chrome on Windows. Physical devices and other browser engines are unverified. Fixed positioning was measured. Anchor offset and animated scroll transitions were not tested.",
+      "measurements": {
+        "before": {
+          "position": "fixed",
+          "y": 0,
+          "height": 56,
+          "scrollY": 0
+        },
+        "middle": {
+          "position": "fixed",
+          "y": 0,
+          "height": 56,
+          "scrollY": 350
+        },
+        "after": {
+          "position": "fixed",
+          "y": 0,
+          "height": 56,
+          "scrollY": 950
+        }
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "live-interaction",
+      "profile": "android",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        412,
+        839
+      ],
+      "device": "Pixel 7",
+      "actions": [
+        "Capture at page start.",
+        "Scroll to 350 CSS pixels.",
+        "Scroll to 950 CSS pixels."
+      ],
+      "result": "The header uses fixed positioning. Its measured top stayed at 0 at all three scroll positions. Its height was 56 CSS pixels.",
+      "limits": "Browser emulation in Chrome on Windows. Physical devices and other browser engines are unverified. Fixed positioning was measured. Anchor offset and animated scroll transitions were not tested.",
+      "measurements": {
+        "before": {
+          "position": "fixed",
+          "y": 0,
+          "height": 56,
+          "scrollY": 0
+        },
+        "middle": {
+          "position": "fixed",
+          "y": 0,
+          "height": 56,
+          "scrollY": 350
+        },
+        "after": {
+          "position": "fixed",
+          "y": 0,
+          "height": 56,
+          "scrollY": 950
+        }
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "live-interaction",
+      "profile": "tablet",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        820,
+        1180
+      ],
+      "device": null,
+      "actions": [
+        "Capture at page start.",
+        "Scroll to 350 CSS pixels.",
+        "Scroll to 950 CSS pixels."
+      ],
+      "result": "The header uses fixed positioning. Its measured top stayed at 0 at all three scroll positions. Its height was 64 CSS pixels.",
+      "limits": "Browser emulation in Chrome on Windows. Physical devices and other browser engines are unverified. Fixed positioning was measured. Anchor offset and animated scroll transitions were not tested.",
+      "measurements": {
+        "before": {
+          "position": "fixed",
+          "y": 0,
+          "height": 64,
+          "scrollY": 0
+        },
+        "middle": {
+          "position": "fixed",
+          "y": 0,
+          "height": 64,
+          "scrollY": 350
+        },
+        "after": {
+          "position": "fixed",
+          "y": 0,
+          "height": 64,
+          "scrollY": 950
+        }
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "live-interaction",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "device": null,
+      "actions": [
+        "Capture at page start.",
+        "Scroll to 350 CSS pixels.",
+        "Scroll to 950 CSS pixels."
+      ],
+      "result": "The header uses fixed positioning. Its measured top stayed at 0 at all three scroll positions. Its height was 64 CSS pixels.",
+      "limits": "Browser emulation in Chrome on Windows. Physical devices and other browser engines are unverified. Fixed positioning was measured. Anchor offset and animated scroll transitions were not tested.",
+      "measurements": {
+        "before": {
+          "position": "fixed",
+          "y": 0,
+          "height": 64,
+          "scrollY": 0
+        },
+        "middle": {
+          "position": "fixed",
+          "y": 0,
+          "height": 64,
+          "scrollY": 350
+        },
+        "after": {
+          "position": "fixed",
+          "y": 0,
+          "height": 64,
+          "scrollY": 950
+        }
+      }
+    }
+  ],
+  "transfer": "If the header controls must remain available, keep the header stable and reserve its space above scroll targets. Set offsets from the actual header height at each breakpoint.",
+  "acceptance": "Given a fixed header, when the reader scrolls through the page, then the header keeps its position. When a jump link is used, verify the target heading remains visible beneath the header.",
+  "applications": []
+}

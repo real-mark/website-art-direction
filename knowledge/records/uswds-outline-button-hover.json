@@ -1,0 +1,65 @@
+{
+  "id": "uswds-outline-button-hover",
+  "title": "USWDS download button outline on hover",
+  "source_url": "https://designsystem.digital.gov/components/header/extended-mega/",
+  "chapter": "motion",
+  "feature": "button outline hover",
+  "task": "Recognize a hovered desktop action",
+  "tags": [
+    "hover",
+    "pointer",
+    "button",
+    "outline",
+    "state"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "live-interaction",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "device": null,
+      "actions": [
+        "Measure the resting button.",
+        "Move the pointer into the button.",
+        "Move the pointer away."
+      ],
+      "result": "The white label and 2 px inset outline changed from 70 percent opacity to opaque white on pointer enter, then returned to the resting treatment on exit.",
+      "limits": "Browser emulation in Chrome on Windows. Physical devices and other browser engines are unverified. Desktop hover only. A keyboard focus equivalent, touch behavior and transition timing were not verified.",
+      "measurements": {
+        "rest": {
+          "width": 170,
+          "height": 38,
+          "color": "rgba(255, 255, 255, 0.7)",
+          "boxShadow": "rgba(255, 255, 255, 0.7) 0px 0px 0px 2px inset",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "transitionDuration": "0s"
+        },
+        "pointer-enter": {
+          "width": 170,
+          "height": 38,
+          "color": "rgb(255, 255, 255)",
+          "boxShadow": "rgb(255, 255, 255) 0px 0px 0px 2px inset",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "transitionDuration": "0s"
+        },
+        "pointer-exit": {
+          "width": 170,
+          "height": 38,
+          "color": "rgba(255, 255, 255, 0.7)",
+          "boxShadow": "rgba(255, 255, 255, 0.7) 0px 0px 0px 2px inset",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "transitionDuration": "0s"
+        }
+      }
+    }
+  ],
+  "transfer": "Strengthen an outline and label together on pointer hover without moving the control. Give keyboard users their own visible focus indicator.",
+  "acceptance": "Given a pointer is outside the outlined button, when it enters the button, then the label and outline become stronger. When the pointer leaves, then the resting treatment returns.",
+  "applications": []
+}

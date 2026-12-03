@@ -1,0 +1,132 @@
+{
+  "id": "astro-responsive-hero-type",
+  "title": "Astro homepage responsive hero type",
+  "source_url": "https://astro.build/",
+  "chapter": "appearance",
+  "feature": "hero heading scale",
+  "task": "Read the opening statement on different screen sizes",
+  "tags": [
+    "typography",
+    "theme",
+    "headline",
+    "responsive",
+    "hero"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "mobile",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        390,
+        844
+      ],
+      "device": null,
+      "actions": [
+        "Inspect the opening viewport and measure the main heading."
+      ],
+      "result": "The opening heading renders at 30 px with a measured width of 358 CSS pixels. The opening composition uses a bright heading over a dark gradient.",
+      "limits": "Browser emulation in Chrome on Windows. Physical devices and other browser engines are unverified. One heading and opening state were measured. Full theme tokens and visual preference remain unverified.",
+      "measurements": {
+        "opening-headline": {
+          "width": 358,
+          "height": 99,
+          "fontSize": "30px",
+          "fontWeight": "700",
+          "lineHeight": "33px",
+          "color": "rgb(242, 246, 250)",
+          "y": 200
+        }
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "android",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        412,
+        839
+      ],
+      "device": "Pixel 7",
+      "actions": [
+        "Inspect the opening viewport and measure the main heading."
+      ],
+      "result": "The opening heading renders at 30 px with a measured width of 380 CSS pixels. The opening composition uses a bright heading over a dark gradient.",
+      "limits": "Browser emulation in Chrome on Windows. Physical devices and other browser engines are unverified. One heading and opening state were measured. Full theme tokens and visual preference remain unverified.",
+      "measurements": {
+        "opening-headline": {
+          "width": 380,
+          "height": 99,
+          "fontSize": "30px",
+          "fontWeight": "700",
+          "lineHeight": "33px",
+          "color": "rgb(242, 246, 250)",
+          "y": 200
+        }
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "tablet",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        820,
+        1180
+      ],
+      "device": null,
+      "actions": [
+        "Inspect the opening viewport and measure the main heading."
+      ],
+      "result": "The opening heading renders at 36 px with a measured width of 684 CSS pixels. The opening composition uses a bright heading over a dark gradient.",
+      "limits": "Browser emulation in Chrome on Windows. Physical devices and other browser engines are unverified. One heading and opening state were measured. Full theme tokens and visual preference remain unverified.",
+      "measurements": {
+        "opening-headline": {
+          "width": 684,
+          "height": 79,
+          "fontSize": "36px",
+          "fontWeight": "700",
+          "lineHeight": "39.6px",
+          "color": "rgb(242, 246, 250)",
+          "y": 220
+        }
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "browser": "Chrome 157.0.8103.79 via Playwright 1.65.2",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "device": null,
+      "actions": [
+        "Inspect the opening viewport and measure the main heading."
+      ],
+      "result": "The opening heading renders at 48 px with a measured width of 704 CSS pixels. The opening composition uses a bright heading over a dark gradient.",
+      "limits": "Browser emulation in Chrome on Windows. Physical devices and other browser engines are unverified. One heading and opening state were measured. Full theme tokens and visual preference remain unverified.",
+      "measurements": {
+        "opening-headline": {
+          "width": 704,
+          "height": 106,
+          "fontSize": "48px",
+          "fontWeight": "700",
+          "lineHeight": "52.8px",
+          "color": "rgb(242, 246, 250)",
+          "y": 244
+        }
+      }
+    }
+  ],
+  "transfer": "Scale the main headline independently of body text at layout breakpoints. Preserve the focal point, reading order, and a useful text measure.",
+  "acceptance": "Given the same headline is displayed on a phone, tablet and desktop, when each opening view renders, then the heading fits the viewport and stays visually dominant without hiding the primary action.",
+  "applications": []
+}

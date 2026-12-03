@@ -1,0 +1,6 @@
+{
+  "mobile": {"label":"Mobile phone","viewport":{"width":390,"height":844},"touch":true},
+  "android": {"label":"Android phone","device":"Pixel 7","touch":true},
+  "tablet": {"label":"Tablet portrait","viewport":{"width":820,"height":1180},"touch":true},
+  "desktop": {"label":"Desktop","viewport":{"width":1440,"height":1000},"touch":false}
+}
