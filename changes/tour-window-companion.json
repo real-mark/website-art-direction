@@ -1,0 +1,20 @@
+{
+  "id": "tour-window-companion",
+  "kind": "behavior",
+  "summary": "Reuse a tour window across public tabs and document user-led companion mode.",
+  "reason": "Let users open their own references and share only the evidence they choose when scripted browser access is unavailable.",
+  "requirements": [
+    "REF-05",
+    "OPS-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "changes/tour-window-companion.json",
+    "evals/evals.json",
+    "evals/tour-browser-smoke.mjs",
+    "references/benchmark-tour.md",
+    "scripts/benchmark-tour.mjs"
+  ],
+  "verification": "Test visible Chrome tab handoff, exclude a separate window and URL queries, block agent changes during the user turn, and verify same-tab state after selection."
+}

@@ -92,6 +92,53 @@ async function tourPage(browser, state) {
   throw Error('The designated tour tab was closed. Start a new tour in a new session folder.');
 }
 
+async function windowTabs(browser, state) {
+  const cdp = await browser.newBrowserCDPSession();
+  try {
+    const { targetInfos } = await cdp.send('Target.getTargets');
+    const known = targetInfos.find(tab => tab.targetId === state.target);
+    if (!state.window) {
+      assert.ok(known, 'The original tab was closed before window tracking started.');
+      state.window = (await cdp.send('Browser.getWindowForTarget', { targetId: known.targetId })).windowId;
+      await store(state);
+    }
+    const tabs = [];
+    for (const tab of targetInfos.filter(item => item.type === 'page')) {
+      const host = await cdp.send('Browser.getWindowForTarget', { targetId: tab.targetId }).catch(() => null);
+      if (host?.windowId !== state.window) continue;
+      const publicPage = /^https?:/.test(tab.url) &&
+        !/[/](account|login|signin|sign-in|checkout|orders|profile|billing|oauth)([/#?]|$)/i.test(tab.url);
+      tabs.push({ id: tab.targetId, source: publicPage ? sourceUrl(tab.url) : null,
+        selected: tab.targetId === state.target });
+    }
+    return tabs;
+  } finally {
+    await cdp.detach();
+  }
+}
+
+async function observeWindow(browser, state) {
+  if (command === 'tabs') {
+    console.log(JSON.stringify(await windowTabs(browser, state)));
+    return;
+  }
+  const seconds = Number(args[0] ?? 15);
+  assert.ok(Number.isInteger(seconds) && seconds >= 1 && seconds <= 30,
+    'Use a window watch of 1 to 30 seconds.');
+  const end = Date.now() + seconds * 1000;
+  let previous;
+  do {
+    const tabs = (await windowTabs(browser, state)).filter(tab => tab.source);
+    const current = JSON.stringify(tabs);
+    if (current !== previous) {
+      await event({ type: 'public-tab-list', tabs });
+      console.log(current);
+      previous = current;
+    }
+    await delay(Math.min(750, Math.max(0, end - Date.now())));
+  } while (Date.now() < end);
+}
+
 async function start() {
   assert.ok(!(await exists(stateFile)), 'Use a new session folder for a new tour.');
   const lead = driver(args[1] ?? 'user');
@@ -115,7 +162,9 @@ async function start() {
     const context = browser.contexts()[0];
     const page = context?.pages()[0] ?? await context?.waitForEvent('page', { timeout: 5000 });
     assert.ok(page, 'No tour tab was opened.');
-    await store({ owner: lead, status: 'active', port, target: await targetId(context, page) });
+    const state = { owner: lead, status: 'active', port, target: await targetId(context, page) };
+    await store(state);
+    await windowTabs(browser, state);
     await event({ type: 'start', driver: lead, source: sourceUrl(url.href) });
     console.log('Tour is ready. Driver: ' + lead);
   } catch (error) {
@@ -241,8 +290,13 @@ async function main() {
       console.log('Driver: ' + next);
       return;
     }
+    if (command === 'tabs' || command === 'watch') {
+      const browser = await attach(state.port);
+      try { await observeWindow(browser, state); } finally { await browser.close(); }
+      return;
+    }
     assert.equal(state.owner, 'agent', 'The user drives. Wait for an explicit handoff.');
-    assert.ok(['go','capture','check','end'].includes(command), 'Unknown tour command.');
+    assert.ok(['go','capture','check','select','end'].includes(command), 'Unknown tour command.');
     const browser = await attach(state.port);
     try {
       if (command === 'end') {
@@ -251,6 +305,14 @@ async function main() {
         await store({ ...state, status: 'ended', owner: 'user' });
         await event({ type: 'end' });
         console.log('Tour ended. Keep the local journal for review.');
+        return;
+      }
+      if (command === 'select') {
+        const tab = (await windowTabs(browser, state)).find(item => item.id === args[0] && item.source);
+        assert.ok(tab, 'Choose a public tab in the dedicated tour window.');
+        await store({ ...state, target: tab.id });
+        await event({ type: 'tab-selected', source: tab.source });
+        console.log('Selected ' + tab.source);
         return;
       }
       const page = await tourPage(browser, state);

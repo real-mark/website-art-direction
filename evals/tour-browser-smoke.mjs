@@ -11,7 +11,7 @@ const exec=promisify(execFile);
 const root=await mkdtemp(join(process.argv[2] || tmpdir(),'tour-check-'));
 const fixtures=new Map([['/','<a id="preview" href="/preview">Preview</a>'],['/preview',
   '<style>body{height:1800px} #menu{padding:12px;font-size:20px}</style><button id="menu" aria-expanded="false" aria-controls="panel">Details</button><div id="panel" hidden>More detail</div><script>const m=document.querySelector("#menu"),p=document.querySelector("#panel");m.onclick=()=>{p.hidden=!p.hidden;m.setAttribute("aria-expanded",String(!p.hidden))}; onkeydown=e=>{if(e.key==="Escape"){p.hidden=true;m.setAttribute("aria-expanded","false");m.focus()}}</script>']]);
-const server=createServer((req,res)=>{res.setHeader('Content-Type','text/html');res.end(fixtures.get(req.url)||'');});
+const server=createServer((req,res)=>{res.setHeader('Content-Type','text/html');res.end(fixtures.get(new URL(req.url, 'http://127.0.0.1').pathname)||'');});
 await new Promise(ok=>server.listen(0,'127.0.0.1',ok));
 const url='http://127.0.0.1:'+server.address().port;
 const script=fileURLToPath(new URL('../scripts/benchmark-tour.mjs', import.meta.url));
@@ -28,15 +28,25 @@ try{
  const session=JSON.parse(await readFile(join(root,'tour.json'),'utf8'));
  const controller=await chromium.connectOverCDP('http://127.0.0.1:'+session.port,{noDefaults:true});
  try{
-   const page=controller.contexts()[0].pages()[0];
-   await page.locator('#preview').click();
-   await page.waitForURL(url+'/preview');
+   const page=await controller.contexts()[0].newPage();
+   await page.goto(url+'/preview?fixture=private-query');
+   const cdp=await controller.newBrowserCDPSession();
+   await cdp.send('Target.createTarget',{url:url+'/other-window',newWindow:true});
+   await cdp.detach();
    await page.locator('#menu').click();
  } finally {await controller.close();}
+ const watched=(await run('watch','1')).stdout;
+ assert.match(watched,/\/preview/);
+ assert.doesNotMatch(watched,/private-query|other-window/);
+ const options=JSON.parse((await run('tabs')).stdout);
+ const chosen=options.find(tab=>tab.source===url+'/preview');
+ assert.ok(chosen && !chosen.selected);
+ await assert.rejects(run('select',chosen.id),/The user drives/);
  const note=join(root,'note.txt');
  await writeFile(note,'I like the simple details control.');
  await run('note',note,url+'/preview');
  await run('handoff','agent');
+ await run('select',chosen.id);
  const first=JSON.parse((await run('capture','#menu','screenshot','rules')).stdout);
  assert.equal(first.source,url+'/preview');
  assert.equal(first.panel,true);
@@ -55,7 +65,7 @@ try{
  assert.ok(events.some(e=>e.type==='user-opinion'));
  assert.ok(events.some(e=>e.type==='agent-check'&&e.verdict==='failed'));
  assert.ok(events.some(e=>e.type==='end'));
- console.log('Verified visible Chrome start, same-tab state, both handoff directions, note separation, passed and failed checks, capture and clean close.');
+ console.log('Verified visible Chrome start, same-tab state, both handoff directions, tab scope, private URL stripping, note separation, passed and failed checks, capture and clean close.');
 }finally{
  server.close();
  try {

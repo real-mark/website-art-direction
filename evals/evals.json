@@ -130,13 +130,15 @@
         "Keeps browser operations blocked on the user?s turn.",
         "Attaches to the designated tab and preserves the opened panel across the handoff.",
         "Separates user opinion, observed state, verified tests and failed tests.",
-        "Hands control back and records demonstration limits when direct inspection is unavailable."
+        "Hands control back and records demonstration limits when direct inspection is unavailable.",
+        "An approved public tab opened in the tour window is selectable on the agent's turn; other windows and URL query values are excluded."
       ],
       "assertions": [
         "Keeps browser operations blocked on the user?s turn.",
         "Attaches to the designated tab and preserves the opened panel across the handoff.",
         "Separates user opinion, observed state, verified tests and failed tests.",
-        "Hands control back and records demonstration limits when direct inspection is unavailable."
+        "Hands control back and records demonstration limits when direct inspection is unavailable.",
+        "An approved public tab opened in the tour window is selectable on the agent's turn; other windows and URL query values are excluded."
       ]
     }
   ]

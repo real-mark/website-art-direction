@@ -5,9 +5,15 @@ Use a tour when the user wants to show a website, compare opinions, and take tur
 ## Share control
 
 - **User drives.** Ask the user to open or navigate the designated tab in the dedicated Chrome window. Wait for an explicit handoff before any agent browser operation. Accept a typed note or a transcript the user submits through their client. Record only the part they approve and associate it with the public page they nominate. Do not start a microphone or continuous recording.
-- **Agent drives.** Confirm the handoff and the agreed action. Attach to the same tab. Inspect a selected element, take a focused screenshot, or run a short check. Leave the tab in a useful state. Report the result and return control when agreed. The user can request control at any time.
+- **Agent drives.** Confirm the handoff and the agreed action. Attach to the approved tab. Use tabs and select if the user opened a different tab. Inspect a selected element, take a focused screenshot, or run a short check. Leave the tab in a useful state. Report the result and return control when agreed. The user can request control at any time.
 - Use a public page and the site's normal browsing flow. If the site shows a challenge, waits for a login, or opens a personal page, stop agent capture. Give control to the user. Continue only on an agreed page that can be inspected. Do not submit forms, orders, bookings, payments, personal data, or consent choices during a reference tour.
-- Use the dedicated window for the tour. Keep everyday sessions and credentials separate. Keep the designated tab open. If browser sharing is unavailable, use an approved screenshot or short recording and mark it as user-demonstrated evidence.
+- Use the dedicated window for the tour. Keep everyday sessions and credentials separate. Open additional public websites in new tabs in the same dedicated window. If browser sharing is unavailable, use an approved screenshot or short recording and mark it as user-demonstrated evidence.
+
+## User-led companion mode
+
+If the dedicated browser is blocked, the user can open the public page in a regular browser and drive. Keep normal browser settings. Do not alter automation fingerprints or work around access controls. An access-denied page does not identify its cause. If the normal browser is also denied, record the limit and use another public reference.
+
+Use a public tab the user explicitly shares through supported browser controls, or use a screenshot or short recording the user sends. Inspect only the approved public view. Do not attach a debugger to the user's everyday Chrome profile. Record screenshots and narrated actions as user-demonstrated until the agent independently checks the behavior. Use this mode with voice or text notes.
 
 ## Use the tour tool
 
@@ -19,6 +25,9 @@ Run the commands below through `node scripts/benchmark-tour.mjs <session-folder>
 | --- | --- |
 | `start <public-url> user` or `start <public-url> agent` | Open a visible Chrome window with a new profile. Mark the first driver. |
 | `status` | Read the recorded driver without attaching to Chrome. |
+| `tabs` | With approval, list tabs in the dedicated window without inspecting page content. |
+| `watch [seconds]` | With approval, observe public tab URL changes for up to 30 seconds. Omit query strings and fragments. This does not record the pointer, screen, or keystrokes. |
+| `select <tab-id>` | On the agent's turn, select the approved public tab for inspection without reloading it. |
 | `note <approved-note.txt> <public-url>` | Save a typed note or approved speech transcript in the local journal. Available during either turn. |
 | `handoff agent` or `handoff user` | Change the driver after an explicit agreement. The tool serializes operations and blocks browser commands on the user's turn. |
 | `capture <css-selector> [screenshot] [rules]` | Inspect computed style, dimensions, expanded state, focus and linked panel visibility in the designated tab. Save a crop or inspect up to six matching page CSS selectors only when requested. |

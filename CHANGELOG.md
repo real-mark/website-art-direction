@@ -1,5 +1,12 @@
 # Change history
 
+## tour-window-companion
+
+- Keep one window and select user-opened public tabs after handoff.
+- Allow bounded, read-only tab URL observation with approval.
+- Document a user-led companion workflow for regular browser sessions.
+- See [the change record](changes/tour-window-companion.json).
+
 ## asos-guided-tour
 
 - Record the ASOS Women mega menu, campaign treatment, scroll rails, and header observations.
