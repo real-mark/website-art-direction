@@ -1,5 +1,9 @@
 # Change history
 
+## integrated-contact-submit
+
+- Integrate the submit arrow into the contact bar and simplify the consent label.
+
 ## single-contact-field
 
 - Use one phone-first contact field with an email mode and channel consent.

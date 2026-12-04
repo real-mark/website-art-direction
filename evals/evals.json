@@ -400,6 +400,22 @@
         "Starts consent unchecked, labels it by channel and resets it on switch.",
         "Validates according to the channel and keeps the reference demo offline."
       ]
+    },
+    {
+      "id": 25,
+      "prompt": "Simplify the single-field lead reference with an integrated submit arrow and an unframed consent label.",
+      "expected_output": "Compact contact bar with accessible submission and independent consent.",
+      "files": [],
+      "expectations": [
+        "Puts the submit arrow inside the visual contact field without overlaying text.",
+        "Provides an accessible button name and supports Enter and click.",
+        "Renders consent as an unchecked checkbox and plain label outside the input bar."
+      ],
+      "assertions": [
+        "Puts the submit arrow inside the visual contact field without overlaying text.",
+        "Provides an accessible button name and supports Enter and click.",
+        "Renders consent as an unchecked checkbox and plain label outside the input bar."
+      ]
     }
   ]
 }
