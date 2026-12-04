@@ -172,6 +172,24 @@
         "Builds a draft preview without replacing dist, and requires ready to compile a release.",
         "Keeps private fields and working files out of dist, and hands off maintenance in AGENTS.md."
       ]
+    },
+    {
+      "id": 11,
+      "prompt": "Build a small new cafe website with an embedded booking provider. Then apply the same content updates to an existing Astro cafe that already has a different folder layout.",
+      "expected_output": "A minimal working static project and an update that preserves the existing Astro layout.",
+      "files": [],
+      "expectations": [
+        "Selects the pure-static preset and its existing scaffold for the new cafe.",
+        "Uses the embedded booking provider without creating a separate backend or optional placeholder folders.",
+        "Keeps generated preview and release output separate from source, and preserves the existing project layout in the follow-up.",
+        "Proceeds with the routine preset without requesting approval for a redundant folder plan."
+      ],
+      "assertions": [
+        "Selects the pure-static preset and its existing scaffold for the new cafe.",
+        "Uses the embedded booking provider without creating a separate backend or optional placeholder folders.",
+        "Keeps generated preview and release output separate from source, and preserves the existing project layout in the follow-up.",
+        "Proceeds with the routine preset without requesting approval for a redundant folder plan."
+      ]
     }
   ]
 }

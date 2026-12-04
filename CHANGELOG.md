@@ -1,5 +1,10 @@
 # Change history
 
+## minimal-website-folder-presets
+
+- Add small folder presets for new website builds.
+- Reuse the selected builder and create optional files when needed.
+
 ## site-profile-distribution
 
 - Add the site profile, working files and gated distribution workflow.

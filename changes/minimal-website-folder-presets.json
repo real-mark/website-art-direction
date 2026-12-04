@@ -1,0 +1,22 @@
+{
+  "id": "minimal-website-folder-presets",
+  "kind": "behavior",
+  "summary": "Add minimal website folder presets.",
+  "reason": "Reuse layout decisions and avoid unnecessary project files.",
+  "requirements": [
+    "PRJ-01",
+    "PRJ-02",
+    "PRJ-03",
+    "OPS-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "SKILL.md",
+    "changes/minimal-website-folder-presets.json",
+    "evals/evals.json",
+    "references/folder-presets.md",
+    "references/project-placement.md"
+  ],
+  "verification": "Check preset coverage and links. Run Skill Creator validation and the release checks."
+}
