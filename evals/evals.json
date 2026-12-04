@@ -416,6 +416,22 @@
         "Provides an accessible button name and supports Enter and click.",
         "Renders consent as an unchecked checkbox and plain label outside the input bar."
       ]
+    },
+    {
+      "id": 26,
+      "prompt": "Compact the phone and email selector and consent row without changing the inline submit behavior.",
+      "expected_output": "A compact segmented control with short channel-specific consent and browser verification.",
+      "files": [],
+      "expectations": [
+        "Renders one two-option contact toggle with an independent unchecked checkbox on the same line at normal phone widths.",
+        "Uses native radio keyboard behavior, shows the selected channel and resets consent on a change.",
+        "Keeps the submit arrow inside the field and respects reduced motion."
+      ],
+      "assertions": [
+        "Renders one two-option contact toggle with an independent unchecked checkbox on the same line at normal phone widths.",
+        "Uses native radio keyboard behavior, shows the selected channel and resets consent on a change.",
+        "Keeps the submit arrow inside the field and respects reduced motion."
+      ]
     }
   ]
 }

@@ -1,5 +1,9 @@
 # Change history
 
+## compact-contact-toggle
+
+- Group the contact mode toggle and short consent label.
+
 ## integrated-contact-submit
 
 - Integrate the submit arrow into the contact bar and simplify the consent label.

@@ -1,0 +1,21 @@
+{
+  "id": "compact-contact-toggle",
+  "kind": "behavior",
+  "summary": "Compact the contact toggle and consent row.",
+  "reason": "Present channel choice and separate consent in less space.",
+  "requirements": [
+    "LEAD-01",
+    "QA-01",
+    "OPS-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "changes/compact-contact-toggle.json",
+    "evals/evals.json",
+    "knowledge/reference-template.html",
+    "knowledge/reference.html",
+    "references/transactions.md"
+  ],
+  "verification": "Check row fit, radio keyboard behavior, consent reset, reduced motion and release validation."
+}
