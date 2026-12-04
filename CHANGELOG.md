@@ -1,5 +1,9 @@
 # Change history
 
+## hero-fit-and-floating-dock
+
+- Fit the hero to viewport height and float the phone controls.
+
 ## reference-settings-theme-tokens
 
 - Replace the motion dropdown with direct choices.

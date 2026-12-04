@@ -272,6 +272,22 @@
         "Supports theme tap, horizontal swipe and keyboard across both reading directions.",
         "Uses the root palette for component and selected-state colors and honors device reduced motion."
       ]
+    },
+    {
+      "id": 17,
+      "prompt": "Fit the reference hero to a wide short desktop screen and make the phone utility rail float without covering the primary action.",
+      "expected_output": "Responsive hero fit and a floating phone rail with browser measurements and screenshots.",
+      "files": [],
+      "expectations": [
+        "A wide short desktop viewport fits the framed hero and its primary action.",
+        "A phone has one floating glass rail with 48 CSS pixel touch targets.",
+        "Open settings stay visible above the floating rail and text can reflow without clipping."
+      ],
+      "assertions": [
+        "A wide short desktop viewport fits the framed hero and its primary action.",
+        "A phone has one floating glass rail with 48 CSS pixel touch targets.",
+        "Open settings stay visible above the floating rail and text can reflow without clipping."
+      ]
     }
   ]
 }

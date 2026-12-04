@@ -1,0 +1,23 @@
+{
+  "id": "hero-fit-and-floating-dock",
+  "kind": "behavior",
+  "summary": "Fit the hero and float the phone navigation.",
+  "reason": "Keep the hero action in view and simplify the mobile control rail.",
+  "requirements": [
+    "REF-07",
+    "NAV-01",
+    "QA-01",
+    "OPS-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "changes/hero-fit-and-floating-dock.json",
+    "evals/evals.json",
+    "knowledge/reference-template.html",
+    "knowledge/reference.html",
+    "references/living-reference.md",
+    "references/mobile-navigation.md"
+  ],
+  "verification": "Measure first-screen fit and control clearance in Chrome. Review desktop and phone screenshots. Run skill validation and release checks."
+}
