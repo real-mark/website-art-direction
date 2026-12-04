@@ -432,6 +432,22 @@
         "Uses native radio keyboard behavior, shows the selected channel and resets consent on a change.",
         "Keeps the submit arrow inside the field and respects reduced motion."
       ]
+    },
+    {
+      "id": 27,
+      "prompt": "Simplify the hero copy and replace the contact segmented control with a slim switch.",
+      "expected_output": "Compact accessible contact switch, abbreviated hero copy and verified input and consent states.",
+      "files": [],
+      "expectations": [
+        "Shows a slim Phone and Email switch with a stable accessible name.",
+        "Space changes the active mode and resets independent contact consent.",
+        "Uses a one-word heading and offer in the reference and preserves the primary action on small screens."
+      ],
+      "assertions": [
+        "Shows a slim Phone and Email switch with a stable accessible name.",
+        "Space changes the active mode and resets independent contact consent.",
+        "Uses a one-word heading and offer in the reference and preserves the primary action on small screens."
+      ]
     }
   ]
 }

@@ -1,5 +1,9 @@
 # Change history
 
+## slim-contact-switch
+
+- Simplify the hero copy and use a narrow contact-mode switch.
+
 ## compact-contact-toggle
 
 - Group the contact mode toggle and short consent label.

@@ -1,0 +1,21 @@
+{
+  "id": "slim-contact-switch",
+  "kind": "behavior",
+  "summary": "Simplify hero copy and use a slim contact switch.",
+  "reason": "Reduce the form visual footprint while preserving explicit channel selection.",
+  "requirements": [
+    "LEAD-01",
+    "QA-01",
+    "OPS-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "changes/slim-contact-switch.json",
+    "evals/evals.json",
+    "knowledge/reference-template.html",
+    "knowledge/reference.html",
+    "references/transactions.md"
+  ],
+  "verification": "Check switch keyboard interaction, consent reset, compact layout and release validation."
+}
