@@ -1,0 +1,22 @@
+{
+  "id": "themed-inline-form-errors",
+  "kind": "behavior",
+  "summary": "Render themed inline validation errors.",
+  "reason": "Replace browser popup styling with clear feedback that follows the active theme.",
+  "requirements": [
+    "LEAD-01",
+    "PREF-03",
+    "QA-01",
+    "OPS-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "changes/themed-inline-form-errors.json",
+    "evals/evals.json",
+    "knowledge/reference-template.html",
+    "knowledge/reference.html",
+    "references/transactions.md"
+  ],
+  "verification": "Exercise required field, phone and email validation, theme changes and recovery in Chrome. Run release checks."
+}

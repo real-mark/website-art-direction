@@ -1,5 +1,9 @@
 # Change history
 
+## themed-inline-form-errors
+
+- Render contact validation errors inline with shared theme colors.
+
 ## menu-first-mobile-dock
 
 - Put Menu ahead of the preference controls on phones.

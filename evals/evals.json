@@ -480,6 +480,22 @@
         "Right-to-left order mirrors and visual order matches keyboard order.",
         "Changing viewport width restores desktop layout and keeps the focused control usable."
       ]
+    },
+    {
+      "id": 30,
+      "prompt": "Replace the reference form validation popup with an inline error that follows the active theme.",
+      "expected_output": "Themed validation feedback verified on phone and desktop.",
+      "files": [],
+      "expectations": [
+        "Renders required, phone and email errors inline and links them to the field.",
+        "Uses themed text, border and surface tokens for error states in both themes.",
+        "Clears errors on edits or channel changes and preserves valid offline submission."
+      ],
+      "assertions": [
+        "Renders required, phone and email errors inline and links them to the field.",
+        "Uses themed text, border and surface tokens for error states in both themes.",
+        "Clears errors on edits or channel changes and preserves valid offline submission."
+      ]
     }
   ]
 }
