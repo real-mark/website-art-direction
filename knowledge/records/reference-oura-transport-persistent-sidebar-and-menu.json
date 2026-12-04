@@ -21,11 +21,15 @@
     {
       "date": "2026-12-04",
       "note": "I like how the left navigation stays visible and the compact menu opens into a larger view. I want language choices to be easy to find on our sites. I noticed an underline extending on hover."
+    },
+    {
+      "date": "2026-12-04",
+      "note": "I did not know this site offered English. Keep the language control visible so visitors can switch even if they cannot read the current page."
     }
   ],
   "applications": [],
-  "transfer": "Keep frequent tools in a persistent shortcut rail and secondary links in an expandable menu. Make supported languages easy to find. If using an animated underline, expose an equivalent keyboard-focus cue.",
-  "acceptance": "Given a desktop visitor scrolls the planner and opens Menu, when they want an infrequent destination or a different language, then the grouped links and language control remain easy to find.",
+  "transfer": "Keep frequent tools in a persistent shortcut rail and secondary links in an expandable menu. When offering multiple languages, expose a visibly labeled language control in the primary interface so visitors can find it before opening secondary navigation. Show languages by their own names. If using an animated underline, expose an equivalent keyboard-focus cue.",
+  "acceptance": "Given a visitor cannot read the current interface language, when they view the opening page, then they can find the language control without opening a secondary menu and identify a supported language by its own name.",
   "observations": [
     {
       "date": "2026-12-04",

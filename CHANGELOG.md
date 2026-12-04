@@ -1,5 +1,9 @@
 # Change history
 
+## oura-visible-language-control
+
+- Record visible language switching as a design preference from the Oura tour.
+
 ## oura-transport-guided-tour
 
 - Record the Oura transport planner, sidebar, menu, and language selector.

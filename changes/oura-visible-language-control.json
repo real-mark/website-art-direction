@@ -1,0 +1,17 @@
+{
+  "id": "oura-visible-language-control",
+  "kind": "maintenance",
+  "summary": "Record a visible language control as a tour preference.",
+  "reason": "The user could not tell English was available before opening the menu.",
+  "requirements": [
+    "REF-02",
+    "REF-05",
+    "OPS-01"
+  ],
+  "files": [
+    "CHANGELOG.md",
+    "changes/oura-visible-language-control.json",
+    "knowledge/records/reference-oura-transport-persistent-sidebar-and-menu.json"
+  ],
+  "verification": "Keep current behavior separate from the proposed acceptance test and validate the library."
+}
