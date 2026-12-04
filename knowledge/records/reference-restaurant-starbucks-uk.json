@@ -1,0 +1,29 @@
+{
+  "id": "reference-restaurant-starbucks-uk",
+  "title": "Starbucks UK - restaurant menu and visit benchmark",
+  "source_url": "https://www.starbucks.co.uk/menu",
+  "source_site_category": "hospitality-booking",
+  "applicable_site_categories": {
+    "hospitality-booking": "Coffee and breakfast get explicit categories."
+  },
+  "chapter": "journeys",
+  "feature": "Menu separates drink types and food with clear labels.",
+  "task": "Find a relevant menu or visit action",
+  "tags": [
+    "restaurant",
+    "cafe",
+    "The Address Restaurant",
+    "Starbucks UK"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "page-text",
+      "result": "Menu separates drink types and food with clear labels.",
+      "limits": "Public page content. Browser network access was denied. Device layout and live interaction were not verified."
+    }
+  ],
+  "transfer": "Coffee and breakfast get explicit categories.",
+  "acceptance": "On the restaurant site, find the relevant menu or visit action on a phone and by keyboard. Verify that labels and service details match the actual offer.",
+  "applications": []
+}

@@ -1,0 +1,29 @@
+{
+  "id": "reference-restaurant-five-guys",
+  "title": "Five Guys - restaurant menu and visit benchmark",
+  "source_url": "https://www.fiveguys.com/menu/",
+  "source_site_category": "hospitality-booking",
+  "applicable_site_categories": {
+    "hospitality-booking": "Keep verified allergen guidance easy to reach when available."
+  },
+  "chapter": "journeys",
+  "feature": "Nutrition and allergen guidance has its own route.",
+  "task": "Find a relevant menu or visit action",
+  "tags": [
+    "restaurant",
+    "cafe",
+    "The Address Restaurant",
+    "Five Guys"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "page-text",
+      "result": "Nutrition and allergen guidance has its own route.",
+      "limits": "Public page content. Browser network access was denied. Device layout and live interaction were not verified."
+    }
+  ],
+  "transfer": "Keep verified allergen guidance easy to reach when available.",
+  "acceptance": "On the restaurant site, find the relevant menu or visit action on a phone and by keyboard. Verify that labels and service details match the actual offer.",
+  "applications": []
+}

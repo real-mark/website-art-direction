@@ -169,14 +169,24 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 
 | Record | Profiles with evidence |
 | --- | --- |
+| [Chipotle - restaurant menu and visit benchmark](records/reference-restaurant-chipotle.json) | No browser profile |
+| [Dishoom - restaurant menu and visit benchmark](records/reference-restaurant-dishoom.json) | No browser profile |
 | [Dyson - deals category icons and card actions](records/reference-dyson-deals-category-icons-and-card-actions.json) | No browser profile |
+| [Five Guys - restaurant menu and visit benchmark](records/reference-restaurant-five-guys.json) | No browser profile |
 | [Hims · goal-led intake routing](records/reference-hims-goal-led-intake-routing.json) | No browser profile |
+| [KFC UK - restaurant menu and visit benchmark](records/reference-restaurant-kfc-uk.json) | No browser profile |
+| [McDonald’s US - restaurant menu and visit benchmark](records/reference-restaurant-mcdonald-s-us.json) | No browser profile |
+| [Nando’s UK - restaurant menu and visit benchmark](records/reference-restaurant-nando-s-uk.json) | No browser profile |
 | [Nothing — category shopping and minimal newsletter](records/reference-nothing-category-shopping-and-newsletter.json) | No browser profile |
 | [Oura transport: task-first journey planner](records/reference-oura-transport-task-first-trip-form.json) | No browser profile |
 | [Peloton - class carousel and member proof](records/reference-peloton-class-carousel-and-member-proof.json) | No browser profile |
 | [Peloton - row purchase bar and faq](records/reference-peloton-row-purchase-bar-and-faq.json) | No browser profile |
+| [Pret - restaurant menu and visit benchmark](records/reference-restaurant-pret.json) | No browser profile |
+| [Starbucks UK - restaurant menu and visit benchmark](records/reference-restaurant-starbucks-uk.json) | No browser profile |
+| [Sweetgreen - restaurant menu and visit benchmark](records/reference-restaurant-sweetgreen.json) | No browser profile |
 | [Tesla · starting price and exclusions disclosure](records/reference-tesla-starting-price-and-exclusions-disclosure.json) | No browser profile |
 | [VanMoof S6 ? Purchase action below the hero](records/reference-vanmoof-s6-persistent-buy-action.json) | No browser profile |
+| [Wagamama - restaurant menu and visit benchmark](records/reference-restaurant-wagamama.json) | No browser profile |
 | [Warby Parker · browse or guided style choice](records/reference-warby-parker-browse-or-guided-style-choice.json) | No browser profile |
 
 ## Browse by website category
@@ -289,13 +299,23 @@ Direct source means the observation came from that site type. Transfer candidate
 
 - [Airbnb · opening hierarchy and first scroll](records/reference-airbnb-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [Aman · opening hierarchy and first scroll](records/reference-aman-opening-hierarchy-and-first-scroll.json) (Direct source)
+- [Chipotle - restaurant menu and visit benchmark](records/reference-restaurant-chipotle.json) (Direct source)
 - [Design Hotels · opening hierarchy and first scroll](records/reference-design-hotels-opening-hierarchy-and-first-scroll.json) (Direct source)
+- [Dishoom - restaurant menu and visit benchmark](records/reference-restaurant-dishoom.json) (Direct source)
 - [Explora · opening hierarchy and first scroll](records/reference-explora-opening-hierarchy-and-first-scroll.json) (Direct source)
+- [Five Guys - restaurant menu and visit benchmark](records/reference-restaurant-five-guys.json) (Direct source)
 - [Four Seasons · opening hierarchy and first scroll](records/reference-four-seasons-opening-hierarchy-and-first-scroll.json) (Direct source)
+- [KFC UK - restaurant menu and visit benchmark](records/reference-restaurant-kfc-uk.json) (Direct source)
+- [McDonald’s US - restaurant menu and visit benchmark](records/reference-restaurant-mcdonald-s-us.json) (Direct source)
+- [Nando’s UK - restaurant menu and visit benchmark](records/reference-restaurant-nando-s-uk.json) (Direct source)
+- [Pret - restaurant menu and visit benchmark](records/reference-restaurant-pret.json) (Direct source)
 - [Singita · destination story with a separate trip path](records/reference-singita-destination-story-with-a-separate-trip-path.json) (Direct source)
 - [Singita · opening hierarchy and first scroll](records/reference-singita-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [Six Senses · opening hierarchy and first scroll](records/reference-six-senses-opening-hierarchy-and-first-scroll.json) (Direct source)
+- [Starbucks UK - restaurant menu and visit benchmark](records/reference-restaurant-starbucks-uk.json) (Direct source)
+- [Sweetgreen - restaurant menu and visit benchmark](records/reference-restaurant-sweetgreen.json) (Direct source)
 - [The Hoxton · room-finding action in the mobile shell](records/reference-the-hoxton-room-finding-action-in-the-mobile-shell.json) (Direct source)
+- [Wagamama - restaurant menu and visit benchmark](records/reference-restaurant-wagamama.json) (Direct source)
 
 ### Editorial and publishing
 

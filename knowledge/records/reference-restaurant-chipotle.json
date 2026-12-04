@@ -1,0 +1,29 @@
+{
+  "id": "reference-restaurant-chipotle",
+  "title": "Chipotle - restaurant menu and visit benchmark",
+  "source_url": "https://www.chipotle.com/order/build/burrito-bowl?restaurant=894",
+  "source_site_category": "hospitality-booking",
+  "applicable_site_categories": {
+    "hospitality-booking": "Put date, time and party size together in the booking preview."
+  },
+  "chapter": "journeys",
+  "feature": "Required choices are grouped and labeled at the point of action.",
+  "task": "Find a relevant menu or visit action",
+  "tags": [
+    "restaurant",
+    "cafe",
+    "The Address Restaurant",
+    "Chipotle"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "page-text",
+      "result": "Required choices are grouped and labeled at the point of action.",
+      "limits": "Public page content. Browser network access was denied. Device layout and live interaction were not verified."
+    }
+  ],
+  "transfer": "Put date, time and party size together in the booking preview.",
+  "acceptance": "On the restaurant site, find the relevant menu or visit action on a phone and by keyboard. Verify that labels and service details match the actual offer.",
+  "applications": []
+}

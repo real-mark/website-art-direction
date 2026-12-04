@@ -1,0 +1,27 @@
+{
+  "id": "restaurant-reference-benchmark",
+  "kind": "maintenance",
+  "summary": "Add ten restaurant benchmark references.",
+  "reason": "Preserve menu and visit findings from The Address Restaurant project.",
+  "requirements": [
+    "REF-02",
+    "REF-03",
+    "OPS-01"
+  ],
+  "files": [
+    "CHANGELOG.md",
+    "changes/restaurant-reference-benchmark.json",
+    "knowledge/CATALOG.md",
+    "knowledge/records/reference-restaurant-chipotle.json",
+    "knowledge/records/reference-restaurant-dishoom.json",
+    "knowledge/records/reference-restaurant-five-guys.json",
+    "knowledge/records/reference-restaurant-kfc-uk.json",
+    "knowledge/records/reference-restaurant-mcdonald-s-us.json",
+    "knowledge/records/reference-restaurant-nando-s-uk.json",
+    "knowledge/records/reference-restaurant-pret.json",
+    "knowledge/records/reference-restaurant-starbucks-uk.json",
+    "knowledge/records/reference-restaurant-sweetgreen.json",
+    "knowledge/records/reference-restaurant-wagamama.json"
+  ],
+  "verification": "Check the public source pages, regenerate the catalog and validate the release history."
+}

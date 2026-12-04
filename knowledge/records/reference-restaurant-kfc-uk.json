@@ -1,0 +1,29 @@
+{
+  "id": "reference-restaurant-kfc-uk",
+  "title": "KFC UK - restaurant menu and visit benchmark",
+  "source_url": "https://www.kfc.co.uk/menu/for-one",
+  "source_site_category": "hospitality-booking",
+  "applicable_site_categories": {
+    "hospitality-booking": "Use descriptive labels and avoid promising availability until a store integration exists."
+  },
+  "chapter": "journeys",
+  "feature": "Meal group describes who it serves. Store selection qualifies availability.",
+  "task": "Find a relevant menu or visit action",
+  "tags": [
+    "restaurant",
+    "cafe",
+    "The Address Restaurant",
+    "KFC UK"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "page-text",
+      "result": "Meal group describes who it serves. Store selection qualifies availability.",
+      "limits": "Public page content. Browser network access was denied. Device layout and live interaction were not verified."
+    }
+  ],
+  "transfer": "Use descriptive labels and avoid promising availability until a store integration exists.",
+  "acceptance": "On the restaurant site, find the relevant menu or visit action on a phone and by keyboard. Verify that labels and service details match the actual offer.",
+  "applications": []
+}

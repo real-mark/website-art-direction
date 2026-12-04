@@ -1,0 +1,29 @@
+{
+  "id": "reference-restaurant-pret",
+  "title": "Pret - restaurant menu and visit benchmark",
+  "source_url": "https://www.pret.com/en-US",
+  "source_site_category": "hospitality-booking",
+  "applicable_site_categories": {
+    "hospitality-booking": "Use food and drink terms guests already know."
+  },
+  "chapter": "journeys",
+  "feature": "Café categories use everyday names including coffee, bakery and sandwiches.",
+  "task": "Find a relevant menu or visit action",
+  "tags": [
+    "restaurant",
+    "cafe",
+    "The Address Restaurant",
+    "Pret"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "page-text",
+      "result": "Café categories use everyday names including coffee, bakery and sandwiches.",
+      "limits": "Public page content. Browser network access was denied. Device layout and live interaction were not verified."
+    }
+  ],
+  "transfer": "Use food and drink terms guests already know.",
+  "acceptance": "On the restaurant site, find the relevant menu or visit action on a phone and by keyboard. Verify that labels and service details match the actual offer.",
+  "applications": []
+}

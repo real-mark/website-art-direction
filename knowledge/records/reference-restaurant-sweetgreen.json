@@ -1,0 +1,29 @@
+{
+  "id": "reference-restaurant-sweetgreen",
+  "title": "Sweetgreen - restaurant menu and visit benchmark",
+  "source_url": "https://www.sweetgreen.com/",
+  "source_site_category": "hospitality-booking",
+  "applicable_site_categories": {
+    "hospitality-booking": "Show a filterable image menu with a short description per dish."
+  },
+  "chapter": "journeys",
+  "feature": "Category controls and short ingredient descriptions help people scan dishes.",
+  "task": "Find a relevant menu or visit action",
+  "tags": [
+    "restaurant",
+    "cafe",
+    "The Address Restaurant",
+    "Sweetgreen"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "page-text",
+      "result": "Category controls and short ingredient descriptions help people scan dishes.",
+      "limits": "Public page content. Browser network access was denied. Device layout and live interaction were not verified."
+    }
+  ],
+  "transfer": "Show a filterable image menu with a short description per dish.",
+  "acceptance": "On the restaurant site, find the relevant menu or visit action on a phone and by keyboard. Verify that labels and service details match the actual offer.",
+  "applications": []
+}

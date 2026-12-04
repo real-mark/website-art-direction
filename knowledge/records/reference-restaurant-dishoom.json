@@ -1,0 +1,29 @@
+{
+  "id": "reference-restaurant-dishoom",
+  "title": "Dishoom - restaurant menu and visit benchmark",
+  "source_url": "https://www.dishoom.com/",
+  "source_site_category": "hospitality-booking",
+  "applicable_site_categories": {
+    "hospitality-booking": "Use café imagery and put booking alongside the menu action."
+  },
+  "chapter": "journeys",
+  "feature": "Restaurant atmosphere, menus and booking are given distinct space.",
+  "task": "Find a relevant menu or visit action",
+  "tags": [
+    "restaurant",
+    "cafe",
+    "The Address Restaurant",
+    "Dishoom"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "page-text",
+      "result": "Restaurant atmosphere, menus and booking are given distinct space.",
+      "limits": "Public page content. Browser network access was denied. Device layout and live interaction were not verified."
+    }
+  ],
+  "transfer": "Use café imagery and put booking alongside the menu action.",
+  "acceptance": "On the restaurant site, find the relevant menu or visit action on a phone and by keyboard. Verify that labels and service details match the actual offer.",
+  "applications": []
+}

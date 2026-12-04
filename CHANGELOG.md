@@ -1,5 +1,9 @@
 # Change history
 
+## restaurant-reference-benchmark
+
+- Add ten restaurant reference observations used for The Address Restaurant.
+
 ## hims-screenshot-evidence
 
 - Record Hims screenshot evidence and tour design preferences.
