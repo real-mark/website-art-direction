@@ -1,5 +1,9 @@
 # Change history
 
+## peloton-guided-tour
+
+- Record Peloton screenshot evidence and user design proposals.
+
 ## dyson-guided-tour
 
 - Record Dyson shopping patterns and the site settings design proposal.

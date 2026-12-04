@@ -1,0 +1,41 @@
+{
+  "id": "reference-peloton-click-menu-and-layered-product-reveal",
+  "title": "Peloton - click menu and layered product reveal",
+  "source_url": "https://www.onepeloton.com/",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Use click and keyboard as reliable entry points. Add hover preview only if useful. Offer a clear shopping action after required choices. Prototype the hero transition with a plain-flow reduced-motion version. Keep material purchase terms near the offer and group secondary footer links."
+  },
+  "chapter": "motion",
+  "feature": "click menu and layered product reveal",
+  "task": "Discover product families and reach the purchase path",
+  "tags": [
+    "Peloton",
+    "fitness",
+    "benchmarking-pro",
+    "click",
+    "menu",
+    "and",
+    "layered",
+    "product",
+    "reveal"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "screenshot",
+      "result": "The live homepage tree exposes category buttons. The screenshots show their closed state.",
+      "limits": "Desktop stills and notes from the live homepage inspection. Motion, mobile layout and transactions were not tested."
+    }
+  ],
+  "user_opinions": [
+    {
+      "date": "2026-12-04",
+      "note": "The visitor reports image-led menus that open on click. They propose a hover preview, click to hold, roughly four primary categories and up to three featured products. They propose product rows rising over a receding hero under a tint or blur. They prefer a compact footer with a More disclosure for secondary links."
+    }
+  ],
+  "transfer": "Use click and keyboard as reliable entry points. Add hover preview only if useful. Offer a clear shopping action after required choices. Prototype the hero transition with a plain-flow reduced-motion version. Keep material purchase terms near the offer and group secondary footer links.",
+  "acceptance": "Test pointer, touch, keyboard and reduced motion. Check the hero reveal maintains reading order and the footer keeps key links discoverable.",
+  "applications": []
+}

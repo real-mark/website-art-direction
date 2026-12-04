@@ -1,0 +1,38 @@
+{
+  "id": "reference-peloton-branded-chat-launcher",
+  "title": "Peloton - branded chat launcher",
+  "source_url": "https://www.onepeloton.com/",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Use a labeled launcher and clear panel controls. Reserve space so the launcher does not cover links, purchase actions or text."
+  },
+  "chapter": "components",
+  "feature": "branded chat launcher",
+  "task": "Find chat while shopping",
+  "tags": [
+    "Peloton",
+    "fitness",
+    "benchmarking-pro",
+    "branded",
+    "chat",
+    "launcher"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "screenshot",
+      "result": "All four screenshots show a red floating Chat button. The live homepage tree identified Ada and a dismissible offer invitation. Screenshot 3 shows the launcher overlapping part of the assembly details link.",
+      "limits": "Desktop stills and notes from the live homepage inspection. Motion, mobile layout and transactions were not tested."
+    }
+  ],
+  "user_opinions": [
+    {
+      "date": "2026-12-04",
+      "note": "The visitor reports that the open panel offers Privacy, Close and Minimize and matches the brand colors."
+    }
+  ],
+  "transfer": "Use a labeled launcher and clear panel controls. Reserve space so the launcher does not cover links, purchase actions or text.",
+  "acceptance": "Open, minimize and close chat by keyboard. Verify focus and check that the launcher covers no action at any width.",
+  "applications": []
+}

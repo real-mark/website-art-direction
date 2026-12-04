@@ -86,6 +86,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | [Paco Coursey · opening hierarchy and first scroll](records/reference-paco-coursey-opening-hierarchy-and-first-scroll.json) | Mobile phone, Android phone, Tablet portrait, Desktop |
 | [Paco Coursey · personal portfolio section rhythm](records/reference-paco-coursey-personal-portfolio-section-rhythm.json) | Desktop |
 | [Patagonia · opening hierarchy and first scroll](records/reference-patagonia-opening-hierarchy-and-first-scroll.json) | Android phone |
+| [Peloton - promotion and hero](records/reference-peloton-promotion-and-hero.json) | No browser profile |
 | [Peloton · consistent equipment family tiles](records/reference-peloton-consistent-equipment-family-tiles.json) | Desktop |
 | [Product Hunt · opening hierarchy and first scroll](records/reference-product-hunt-opening-hierarchy-and-first-scroll.json) | Android phone |
 | [Rauno Freiberg · opening hierarchy and first scroll](records/reference-rauno-freiberg-opening-hierarchy-and-first-scroll.json) | Mobile phone, Android phone, Tablet portrait, Desktop |
@@ -131,6 +132,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | [Nothing · regional choice without forced redirection](records/reference-nothing-regional-choice-without-forced-redirection.json) | Mobile phone |
 | [Nothing — clear cookie dismissal](records/reference-nothing-cookie-dismissal.json) | No browser profile |
 | [Oura · progressive benefits disclosure](records/reference-oura-progressive-benefits-disclosure.json) | Mobile phone |
+| [Peloton - branded chat launcher](records/reference-peloton-branded-chat-launcher.json) | No browser profile |
 | [USWDS accordion with a compact full-width row](records/uswds-accordion-compact-row.json) | Mobile phone |
 
 ## Navigation
@@ -155,6 +157,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | [Astro Docs fixed header during scroll](records/astro-docs-fixed-header.json) | Mobile phone, Android phone, Tablet portrait, Desktop |
 | [Dyson - assistant launcher and subtle hover](records/reference-dyson-assistant-launcher-and-subtle-hover.json) | No browser profile |
 | [Nothing — scroll direction header](records/reference-nothing-scroll-direction-header.json) | No browser profile |
+| [Peloton - click menu and layered product reveal](records/reference-peloton-click-menu-and-layered-product-reveal.json) | No browser profile |
 | [USWDS download button outline on hover](records/uswds-outline-button-hover.json) | Desktop |
 | [VanMoof S6 ? Rounded scroll-linked video](records/reference-vanmoof-s6-rounded-scroll-linked-video.json) | No browser profile |
 
@@ -166,6 +169,8 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | [Hims · goal-led intake routing](records/reference-hims-goal-led-intake-routing.json) | No browser profile |
 | [Nothing — category shopping and minimal newsletter](records/reference-nothing-category-shopping-and-newsletter.json) | No browser profile |
 | [Oura transport: task-first journey planner](records/reference-oura-transport-task-first-trip-form.json) | No browser profile |
+| [Peloton - class carousel and member proof](records/reference-peloton-class-carousel-and-member-proof.json) | No browser profile |
+| [Peloton - row purchase bar and faq](records/reference-peloton-row-purchase-bar-and-faq.json) | No browser profile |
 | [Tesla · starting price and exclusions disclosure](records/reference-tesla-starting-price-and-exclusions-disclosure.json) | No browser profile |
 | [VanMoof S6 ? Purchase action below the hero](records/reference-vanmoof-s6-persistent-buy-action.json) | No browser profile |
 | [Warby Parker · browse or guided style choice](records/reference-warby-parker-browse-or-guided-style-choice.json) | No browser profile |
@@ -231,6 +236,11 @@ Direct source means the observation came from that site type. Transfer candidate
 - [Nothing — scroll direction header](records/reference-nothing-scroll-direction-header.json) (Direct source)
 - [Nothing — viewport hero and dot grid](records/reference-nothing-viewport-hero-dot-grid.json) (Direct source)
 - [Patagonia · opening hierarchy and first scroll](records/reference-patagonia-opening-hierarchy-and-first-scroll.json) (Direct source)
+- [Peloton - branded chat launcher](records/reference-peloton-branded-chat-launcher.json) (Direct source)
+- [Peloton - class carousel and member proof](records/reference-peloton-class-carousel-and-member-proof.json) (Direct source)
+- [Peloton - click menu and layered product reveal](records/reference-peloton-click-menu-and-layered-product-reveal.json) (Direct source)
+- [Peloton - promotion and hero](records/reference-peloton-promotion-and-hero.json) (Direct source)
+- [Peloton - row purchase bar and faq](records/reference-peloton-row-purchase-bar-and-faq.json) (Direct source)
 - [SSENSE · opening hierarchy and first scroll](records/reference-ssense-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [UNIQLO · opening hierarchy and first scroll](records/reference-uniqlo-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [VanMoof S6 ? Floating product menu](records/reference-vanmoof-s6-floating-product-menu.json) (Direct source)

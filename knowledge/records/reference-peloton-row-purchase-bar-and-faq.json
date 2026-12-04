@@ -1,0 +1,40 @@
+{
+  "id": "reference-peloton-row-purchase-bar-and-faq",
+  "title": "Peloton - row purchase bar and faq",
+  "source_url": "https://www.onepeloton.com/shop/row",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Show the purchase action, one-time price and applicable recurring cost together. Use reviews and product-specific FAQ shortcuts. Treat three screens as a target and let content reflow."
+  },
+  "chapter": "journeys",
+  "feature": "row purchase bar and faq",
+  "task": "Review the Row+ and find the purchase action",
+  "tags": [
+    "Peloton",
+    "fitness",
+    "benchmarking-pro",
+    "row",
+    "purchase",
+    "bar",
+    "and",
+    "faq"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "screenshot",
+      "result": "Screenshots 3 and 4 show the same purchase bar in Overview and FAQ. It contains section shortcuts, equipment price, a separate membership note and Add to cart. The overview pairs a product still and rounded detail video. The FAQ includes space, compatibility and membership questions.",
+      "limits": "Desktop stills and notes from the live homepage inspection. Motion, mobile layout and transactions were not tested."
+    }
+  ],
+  "user_opinions": [
+    {
+      "date": "2026-12-04",
+      "note": "The visitor prefers three compact sections on mobile and desktop: product and buy action, reviews, then FAQs."
+    }
+  ],
+  "transfer": "Show the purchase action, one-time price and applicable recurring cost together. Use reviews and product-specific FAQ shortcuts. Treat three screens as a target and let content reflow.",
+  "acceptance": "Find the price, recurring cost, reviews, FAQ and purchase action at phone and desktop widths. Verify the chat launcher leaves each control clear.",
+  "applications": []
+}

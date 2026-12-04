@@ -1,0 +1,38 @@
+{
+  "id": "reference-peloton-promotion-and-hero",
+  "title": "Peloton - promotion and hero",
+  "source_url": "https://www.onepeloton.com/",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Use a concise offer and a primary action. Reserve the image focal point for the subject. Keep text legible and give motion a pause control."
+  },
+  "chapter": "appearance",
+  "feature": "promotion and hero",
+  "task": "See a promotion and start shopping",
+  "tags": [
+    "Peloton",
+    "fitness",
+    "benchmarking-pro",
+    "promotion",
+    "and",
+    "hero"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "screenshot",
+      "result": "Screenshot 1 shows the red timed offer bar, dark navigation, centered hero copy, pause control and first lineup heading.",
+      "limits": "Desktop stills and notes from the live homepage inspection. Motion, mobile layout and transactions were not tested."
+    }
+  ],
+  "user_opinions": [
+    {
+      "date": "2026-12-04",
+      "note": "The visitor reports a reveal on pulling down at the page top and prefers a still image, lower-left copy and a transparent header that gains a translucent surface on scroll."
+    }
+  ],
+  "transfer": "Use a concise offer and a primary action. Reserve the image focal point for the subject. Keep text legible and give motion a pause control.",
+  "acceptance": "Check the offer and action at phone and desktop widths. Test media pause and text contrast.",
+  "applications": []
+}

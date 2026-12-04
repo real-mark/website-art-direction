@@ -1,0 +1,22 @@
+{
+  "id": "peloton-guided-tour",
+  "kind": "maintenance",
+  "summary": "Record the Peloton tour and four desktop screenshot observations.",
+  "reason": "Capture purchase hierarchy, browsing, chat and the proposed layered reveal.",
+  "requirements": [
+    "REF-02",
+    "REF-05",
+    "OPS-01"
+  ],
+  "files": [
+    "CHANGELOG.md",
+    "changes/peloton-guided-tour.json",
+    "knowledge/CATALOG.md",
+    "knowledge/records/reference-peloton-branded-chat-launcher.json",
+    "knowledge/records/reference-peloton-class-carousel-and-member-proof.json",
+    "knowledge/records/reference-peloton-click-menu-and-layered-product-reveal.json",
+    "knowledge/records/reference-peloton-promotion-and-hero.json",
+    "knowledge/records/reference-peloton-row-purchase-bar-and-faq.json"
+  ],
+  "verification": "Review four supplied screenshots and live homepage notes. Regenerate the catalog and run release validation."
+}

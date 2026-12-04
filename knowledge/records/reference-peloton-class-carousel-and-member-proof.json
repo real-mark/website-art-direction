@@ -1,0 +1,40 @@
+{
+  "id": "reference-peloton-class-carousel-and-member-proof",
+  "title": "Peloton - class carousel and member proof",
+  "source_url": "https://www.onepeloton.com/",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Pair swipe with labeled buttons. Put relevant reviews near the purchase decision. Provide pause for automatic movement and honor reduced motion."
+  },
+  "chapter": "journeys",
+  "feature": "class carousel and member proof",
+  "task": "Browse classes and read member stories",
+  "tags": [
+    "Peloton",
+    "fitness",
+    "benchmarking-pro",
+    "class",
+    "carousel",
+    "and",
+    "member",
+    "proof"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "screenshot",
+      "result": "Screenshot 2 shows four class cards with activity icons, instructor names, preview links, previous and next arrows, and position indicators. The live homepage tree showed member stories labeled by equipment and chapter controls.",
+      "limits": "Desktop stills and notes from the live homepage inspection. Motion, mobile layout and transactions were not tested."
+    }
+  ],
+  "user_opinions": [
+    {
+      "date": "2026-12-04",
+      "note": "The visitor prefers horizontal product rows by category and reviews before the rounded demo video. They want manual control and optional assisted movement."
+    }
+  ],
+  "transfer": "Pair swipe with labeled buttons. Put relevant reviews near the purchase decision. Provide pause for automatic movement and honor reduced motion.",
+  "acceptance": "Reach every card by touch and keyboard. Verify previous, next, pause and stable focus.",
+  "applications": []
+}
