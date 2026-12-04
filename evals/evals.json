@@ -208,6 +208,22 @@
         "Exposes language selection without a secondary menu, labels fallback material and supports Arabic direction.",
         "Distinguishes Chrome emulation checks from real Samsung Internet behavior."
       ]
+    },
+    {
+      "id": 13,
+      "prompt": "Apply the reference hero to a responsive landing page. Use an edge-to-edge hero on phones and tablets and an inset frame on wide desktop screens.",
+      "expected_output": "Two responsive variants of one hero with consistent actions and browser evidence.",
+      "files": [],
+      "expectations": [
+        "Shows a full-bleed hero at phone and tablet sizes including a wide touch viewport.",
+        "Adds the inset frame on a wide pointer-first viewport.",
+        "Preserves the primary action and preference controls across the breakpoint."
+      ],
+      "assertions": [
+        "Shows a full-bleed hero at phone and tablet sizes including a wide touch viewport.",
+        "Adds the inset frame on a wide pointer-first viewport.",
+        "Preserves the primary action and preference controls across the breakpoint."
+      ]
     }
   ]
 }

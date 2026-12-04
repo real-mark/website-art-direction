@@ -1,5 +1,10 @@
 # Change history
 
+## reference-responsive-hero
+
+- Apply full-bleed and inset hero treatments by viewport and input.
+- Document screen-specific reference variants.
+
 ## reference-layout-and-preferences
 
 - Put the reference navigation inside the inset hero.

@@ -1,0 +1,22 @@
+{
+  "id": "reference-responsive-hero",
+  "kind": "behavior",
+  "summary": "Adapt the reference hero by viewport and input.",
+  "reason": "Use a full-bleed hero on compact and touch-first screens and retain the inset frame on wide desktop layouts.",
+  "requirements": [
+    "REF-06",
+    "REF-07",
+    "QA-01",
+    "OPS-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "changes/reference-responsive-hero.json",
+    "evals/evals.json",
+    "knowledge/reference-template.html",
+    "knowledge/reference.html",
+    "references/living-reference.md"
+  ],
+  "verification": "Check phone, tablet, desktop and breakpoint dimensions in Chrome. Validate the skill and repository release."
+}
