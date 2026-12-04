@@ -1,5 +1,9 @@
 # Change history
 
+## lower-corner-browse-cue
+
+- Move the Browse link and document the continuation cue.
+
 ## slim-contact-switch
 
 - Simplify the hero copy and use a narrow contact-mode switch.

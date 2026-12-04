@@ -1,0 +1,21 @@
+{
+  "id": "lower-corner-browse-cue",
+  "kind": "behavior",
+  "summary": "Place a minimal browse cue near the lower corner.",
+  "reason": "Signal content below without crowding the main hero action.",
+  "requirements": [
+    "REF-07",
+    "NAV-01",
+    "QA-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "changes/lower-corner-browse-cue.json",
+    "evals/evals.json",
+    "knowledge/reference-template.html",
+    "knowledge/reference.html",
+    "references/living-reference.md"
+  ],
+  "verification": "Check responsive placement, focus, activation, hover and reduced motion in Chrome. Run skill and release checks."
+}

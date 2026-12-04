@@ -448,6 +448,22 @@
         "Space changes the active mode and resets independent contact consent.",
         "Uses a one-word heading and offer in the reference and preserves the primary action on small screens."
       ]
+    },
+    {
+      "id": 28,
+      "prompt": "Move the reference Browse link to a discreet lower corner and keep it clear of the form and mobile navigation.",
+      "expected_output": "A simple continuation link with browser checks for position, focus and motion.",
+      "files": [],
+      "expectations": [
+        "Places the continuation cue near the lower corner without competing with the primary action.",
+        "Keeps the cue above the mobile dock and operable by keyboard.",
+        "Uses a downward icon and hover feedback that honors reduced motion."
+      ],
+      "assertions": [
+        "Places the continuation cue near the lower corner without competing with the primary action.",
+        "Keeps the cue above the mobile dock and operable by keyboard.",
+        "Uses a downward icon and hover feedback that honors reduced motion."
+      ]
     }
   ]
 }
