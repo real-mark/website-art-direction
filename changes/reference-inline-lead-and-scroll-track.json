@@ -1,0 +1,23 @@
+{
+  "id": "reference-inline-lead-and-scroll-track",
+  "kind": "behavior",
+  "summary": "Add an inline signup preview and synchronized scroll track.",
+  "reason": "Show the Netflix lead pattern directly and replace the bulky visible scrollbar.",
+  "requirements": [
+    "LEAD-01",
+    "NAV-02",
+    "QA-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "changes/reference-inline-lead-and-scroll-track.json",
+    "evals/evals.json",
+    "knowledge/reference-brief.md",
+    "knowledge/reference-template.html",
+    "knowledge/reference.html",
+    "references/living-reference.md",
+    "references/transactions.md"
+  ],
+  "verification": "Verify inline action fit, no data transmission, keyboard and pointer scroll track behavior, and release checks."
+}

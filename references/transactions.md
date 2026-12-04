@@ -2,7 +2,7 @@
 
 ## Inline lead capture
 
-When lead capture is the main visitor goal, put the offer and one clear action after the hero promise. Use an inline email field if email is the first step. Offer a direct WhatsApp chat or a separate optional WhatsApp follow-up choice where it serves the brief. Ask only for data the selected path needs. State what happens after submission. Do not treat a chat or inquiry as consent to marketing. Use the actual receiving system and verify receipt before launch. See the [Netflix reference record](../knowledge/records/reference-netflix-inline-hero-signup.json).
+When lead capture is the main visitor goal, put the offer and one clear action after the hero promise. Use an inline email field if email is the first step. Offer a direct WhatsApp chat or a separate optional WhatsApp follow-up choice where it serves the brief. Ask only for data the selected path needs. State what happens after submission. Do not treat a chat or inquiry as consent to marketing. Use the actual receiving system and verify receipt before launch. The living reference demonstrates the placement with a local checklist preview. It clears form values and sends nothing. See the [Netflix reference record](../knowledge/records/reference-netflix-inline-hero-signup.json).
 
 ## Choose who confirms the transaction
 

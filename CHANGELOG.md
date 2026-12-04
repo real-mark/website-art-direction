@@ -1,5 +1,9 @@
 # Change history
 
+## reference-inline-lead-and-scroll-track
+
+- Demonstrate inline lead capture and refine the collection scroll track.
+
 ## compact-reference-mobile-filters
 
 - Make mobile category browsing more compact.

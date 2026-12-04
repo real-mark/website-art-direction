@@ -366,6 +366,24 @@
         "Keeps the WhatsApp channel optional and separates marketing permission.",
         "Checks validation, failure and authoritative receipt."
       ]
+    },
+    {
+      "id": 23,
+      "prompt": "Show the Netflix-style inline lead pattern in the reference and replace the bulky carousel scrollbar while retaining native browsing.",
+      "expected_output": "A functional offline form preview and an accessible synchronized scroll track.",
+      "files": [],
+      "expectations": [
+        "Renders the label, email field and optional WhatsApp field under the hero offer.",
+        "Validates email, clears demo fields and offers the local checklist without a network request.",
+        "Synchronizes the draggable track with native scrolling and hides it for a row that fits.",
+        "Keeps the primary action in the first screen on supported phone and desktop layouts."
+      ],
+      "assertions": [
+        "Renders the label, email field and optional WhatsApp field under the hero offer.",
+        "Validates email, clears demo fields and offers the local checklist without a network request.",
+        "Synchronizes the draggable track with native scrolling and hides it for a row that fits.",
+        "Keeps the primary action in the first screen on supported phone and desktop layouts."
+      ]
     }
   ]
 }
