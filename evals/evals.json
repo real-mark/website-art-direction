@@ -464,6 +464,22 @@
         "Keeps the cue above the mobile dock and operable by keyboard.",
         "Uses a downward icon and hover feedback that honors reduced motion."
       ]
+    },
+    {
+      "id": 29,
+      "prompt": "Prioritize the common Menu action in the phone dock and move rare preferences after it. Verify order on phone and desktop.",
+      "expected_output": "A menu-first phone dock with matching visual and keyboard order.",
+      "files": [],
+      "expectations": [
+        "Phone dock starts with Menu and then shows Settings and Language.",
+        "Right-to-left order mirrors and visual order matches keyboard order.",
+        "Changing viewport width restores desktop layout and keeps the focused control usable."
+      ],
+      "assertions": [
+        "Phone dock starts with Menu and then shows Settings and Language.",
+        "Right-to-left order mirrors and visual order matches keyboard order.",
+        "Changing viewport width restores desktop layout and keeps the focused control usable."
+      ]
     }
   ]
 }

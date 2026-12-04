@@ -1,5 +1,9 @@
 # Change history
 
+## menu-first-mobile-dock
+
+- Put Menu ahead of the preference controls on phones.
+
 ## lower-corner-browse-cue
 
 - Move the Browse link and document the continuation cue.

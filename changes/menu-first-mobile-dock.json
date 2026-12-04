@@ -1,0 +1,21 @@
+{
+  "id": "menu-first-mobile-dock",
+  "kind": "behavior",
+  "summary": "Put Menu first in the phone dock.",
+  "reason": "Improve access to frequent navigation and group occasional preferences after it.",
+  "requirements": [
+    "NAV-01",
+    "QA-01",
+    "OPS-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "changes/menu-first-mobile-dock.json",
+    "evals/evals.json",
+    "knowledge/reference-template.html",
+    "knowledge/reference.html",
+    "references/mobile-navigation.md"
+  ],
+  "verification": "Check visual and tab order on phone and desktop, Arabic direction, focus and menu activation. Run release validation."
+}
