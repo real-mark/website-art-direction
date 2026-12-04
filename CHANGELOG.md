@@ -1,5 +1,9 @@
 # Change history
 
+## required-contact-consent
+
+- Require channel consent in the reference form preview.
+
 ## themed-inline-form-errors
 
 - Render contact validation errors inline with shared theme colors.

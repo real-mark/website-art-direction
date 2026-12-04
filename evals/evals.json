@@ -496,6 +496,22 @@
         "Uses themed text, border and surface tokens for error states in both themes.",
         "Clears errors on edits or channel changes and preserves valid offline submission."
       ]
+    },
+    {
+      "id": 31,
+      "prompt": "Require channel consent in the reference lead preview and show a themed inline error if it is missing.",
+      "expected_output": "A consent gate and accessible feedback verified in the browser.",
+      "files": [],
+      "expectations": [
+        "Requires explicit checkbox consent before a valid contact submission.",
+        "Shows a themed error associated with the consent control and focuses the checkbox.",
+        "Clears the error when consent is granted or the channel changes."
+      ],
+      "assertions": [
+        "Requires explicit checkbox consent before a valid contact submission.",
+        "Shows a themed error associated with the consent control and focuses the checkbox.",
+        "Clears the error when consent is granted or the channel changes."
+      ]
     }
   ]
 }

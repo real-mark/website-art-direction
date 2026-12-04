@@ -1,0 +1,21 @@
+{
+  "id": "required-contact-consent",
+  "kind": "behavior",
+  "summary": "Require contact consent in the reference form.",
+  "reason": "Make the requested contact permission explicit before the form succeeds.",
+  "requirements": [
+    "LEAD-01",
+    "QA-01",
+    "OPS-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "changes/required-contact-consent.json",
+    "evals/evals.json",
+    "knowledge/reference-template.html",
+    "knowledge/reference.html",
+    "references/transactions.md"
+  ],
+  "verification": "Exercise unchecked, checked and switched channel states in Chrome. Verify no contact data is sent and run release validation."
+}
