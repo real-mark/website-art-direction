@@ -1,5 +1,9 @@
 # Change history
 
+## thumb-first-mobile-navigation
+
+- Move reference phone navigation to a lower rail and document the standard.
+
 ## reference-disclosure-viewport
 
 - Add anchored disclosures and a direct light and dark control.

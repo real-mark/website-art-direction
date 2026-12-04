@@ -1,0 +1,24 @@
+{
+  "id": "thumb-first-mobile-navigation",
+  "kind": "behavior",
+  "summary": "Add thumb-first mobile navigation.",
+  "reason": "Keep frequent mobile controls within one-handed reach.",
+  "requirements": [
+    "REF-07",
+    "NAV-01",
+    "QA-01",
+    "OPS-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "SKILL.md",
+    "changes/thumb-first-mobile-navigation.json",
+    "evals/evals.json",
+    "knowledge/reference-template.html",
+    "knowledge/reference.html",
+    "references/living-reference.md",
+    "references/mobile-navigation.md"
+  ],
+  "verification": "Verify touch targets, panels, focus and desktop behavior in Chrome, and record physical grip verification as open."
+}

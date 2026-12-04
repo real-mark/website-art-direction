@@ -240,6 +240,22 @@
         "Language marks the current locale and restores focus after selection.",
         "Theme is a two-choice control. Escape dismisses and restores focus. Reduced motion suppresses the reveal animation."
       ]
+    },
+    {
+      "id": 15,
+      "prompt": "Adapt the website reference for one-handed phone navigation. Keep settings, menu and language reachable and verify compact, landscape, right-to-left and desktop states.",
+      "expected_output": "Thumb-first mobile navigation with measured targets, reachable actions and a desktop variant.",
+      "files": [],
+      "expectations": [
+        "Phone layout places language, settings and menu in the lower reach area.",
+        "Targets are at least 48 CSS pixels and overlays and focus are usable with the lower rail.",
+        "Desktop keeps its original locations. Mobile and desktop run the same tasks."
+      ],
+      "assertions": [
+        "Phone layout places language, settings and menu in the lower reach area.",
+        "Targets are at least 48 CSS pixels and overlays and focus are usable with the lower rail.",
+        "Desktop keeps its original locations. Mobile and desktop run the same tasks."
+      ]
     }
   ]
 }
