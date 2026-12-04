@@ -1,0 +1,23 @@
+{
+  "id": "reference-disclosure-viewport",
+  "kind": "behavior",
+  "summary": "Refine reference disclosures and viewport fit.",
+  "reason": "Keep settings near the trigger and preferences usable across viewport sizes.",
+  "requirements": [
+    "PREF-01",
+    "PREF-02",
+    "QA-01",
+    "OPS-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "changes/reference-disclosure-viewport.json",
+    "evals/evals.json",
+    "knowledge/reference-template.html",
+    "knowledge/reference.html",
+    "references/browser-and-launch.md",
+    "references/language-theme-settings.md"
+  ],
+  "verification": "Exercise open states in Chrome at narrow, short, zoomed and desktop layouts, and run the skill release check."
+}

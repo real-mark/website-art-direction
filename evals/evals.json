@@ -224,6 +224,22 @@
         "Adds the inset frame on a wide pointer-first viewport.",
         "Preserves the primary action and preference controls across the breakpoint."
       ]
+    },
+    {
+      "id": 14,
+      "prompt": "Improve a responsive reference header with a compact settings disclosure and a direct light and dark control. Check expanded states under short height and increased zoom.",
+      "expected_output": "An anchored settings panel, a visible language selection state and browser evidence for viewport containment.",
+      "files": [],
+      "expectations": [
+        "Settings opens under its trigger and remains within the viewport at narrow and short sizes.",
+        "Language marks the current locale and restores focus after selection.",
+        "Theme is a two-choice control. Escape dismisses and restores focus. Reduced motion suppresses the reveal animation."
+      ],
+      "assertions": [
+        "Settings opens under its trigger and remains within the viewport at narrow and short sizes.",
+        "Language marks the current locale and restores focus after selection.",
+        "Theme is a two-choice control. Escape dismisses and restores focus. Reduced motion suppresses the reveal animation."
+      ]
     }
   ]
 }

@@ -30,14 +30,48 @@ footer{padding:22px;text-align:center;border-top:1px solid var(--line)}@media(ma
   .hero header{padding-top:max(clamp(12px,2.7vw,40px),calc(env(safe-area-inset-top,0px) + 12px));padding-left:max(clamp(12px,2.7vw,40px),calc(env(safe-area-inset-left,0px) + 12px));padding-right:max(clamp(12px,2.7vw,40px),calc(env(safe-area-inset-right,0px) + 12px))}
   .hero-copy{padding-bottom:max(clamp(38px,7vw,108px),calc(env(safe-area-inset-bottom,0px) + 18px));padding-left:max(clamp(22px,7vw,120px),calc(env(safe-area-inset-left,0px) + 18px));padding-right:max(clamp(22px,7vw,120px),calc(env(safe-area-inset-right,0px) + 18px))}
 }
+.disclosure-trigger{display:flex;align-items:center;gap:7px;max-width:100%;overflow-wrap:anywhere}
+.disclosure-trigger .arrow,.filters button{transition:transform .19s ease,background-color .19s ease}
+.disclosure-trigger[aria-expanded=true]{background:#e2edcf;color:#202b20;border-color:#e2edcf}
+.arrow{width:8px;height:8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg)} .disclosure-trigger[aria-expanded=true] .arrow{transform:translateY(2px) rotate(225deg)}
+.controls,.hero header,.hero-copy{min-width:0}.controls{max-width:100%}.hero-copy p,.brand,summary,footer{overflow-wrap:anywhere}
+.flyout{position:fixed;z-index:8;top:var(--flyout-top,0);left:var(--flyout-left,0);width:min(292px,var(--flyout-width,calc(100vw - 24px)));max-height:var(--flyout-height,65dvh);overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;background:var(--panel);color:var(--fg);color-scheme:inherit;border:1px solid var(--line);border-radius:19px;box-shadow:0 12px 38px #0008;padding:12px;animation:flyout-in .19s ease-out both}
+@keyframes flyout-in{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
+.flyout h2{font:700 .92rem/1.35 system-ui,sans-serif;letter-spacing:normal;margin:0 0 6px;padding:5px 4px}
+.language-options{display:grid;gap:3px}
+.language-options button{display:flex;align-items:center;justify-content:space-between;text-align:start;border:0;border-radius:9px;padding:7px 10px;background:transparent}
+.language-options button:hover,.language-options button:focus-visible{background:color-mix(in srgb,var(--accent) 18%,var(--panel))}
+.language-options button[aria-pressed=true]{background:var(--accent);color:#18231a;font-weight:650}
+.language-options button[aria-pressed=true]::after{content:'✓';margin-inline-start:8px}
+.flyout fieldset{padding:0;border:0;margin:0;min-inline-size:0}.flyout legend,.motion-label{padding:0 4px;font-size:.78rem;color:var(--mute);font-weight:650;margin-block:3px 6px}
+.theme-options{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:99px;background:var(--bg);border:1px solid var(--line)}
+.theme-options label{position:relative;min-width:0;cursor:pointer}
+.theme-options label>span{display:flex;gap:5px;align-items:center;justify-content:center;min-height:43px;padding:4px;border-radius:99px;text-align:center;overflow-wrap:anywhere;font-size:.85rem}
+.theme-options label>span>span{min-width:0}
+.theme-options input:checked+span{background:var(--accent);color:#18231a;font-weight:650}
+.theme-options input:focus-visible+span{outline:2px solid var(--focus);outline-offset:2px}
+.motion-label{display:grid;margin-block:12px 0;gap:5px}.motion-label select{width:100%;border-radius:10px}
+:root[data-motion=reduced] .flyout,:root[data-motion=reduced] .arrow{animation:none;transition:none}
+@media(prefers-reduced-motion:reduce){.flyout,.arrow{animation:none!important;transition:none!important}}
 </style></head>
 <body><main>
 <section class="hero" aria-labelledby="title">
 <img class="hero-image" src="reference-hero.webp" alt="" fetchpriority="high" width="1440" height="810">
 <header><a class="brand" href="#" data-text="brand">Website reference</a><div class="controls">
-<label class="language"><span class="sr" data-text="language">Language</span><select class="glass" id="language">
-<option value="en" lang="en">English</option><option value="fr" lang="fr">Français</option><option value="es" lang="es">Español</option><option value="sw" lang="sw">Kiswahili</option><option value="ar" lang="ar">العربية</option><option value="zh-Hans" lang="zh-Hans">简体中文</option></select></label>
-<button class="glass" data-open="settings" data-text="settings">Settings</button><button class="glass" data-open="drawer" data-text="menu">Menu</button></div></header>
+<button id="language-trigger" class="glass disclosure-trigger" aria-controls="language-panel" aria-expanded="false" data-label="language" aria-label="Language"><span id="current-language" lang="en">English</span><span class="arrow" aria-hidden="true"></span></button>
+<section id="language-panel" class="flyout" aria-labelledby="language-title" hidden>
+<h2 id="language-title" data-text="language">Language</h2><div id="language" class="language-options">
+<button type="button" data-locale="en" lang="en" aria-pressed="true"><span>English</span></button><button type="button" data-locale="fr" lang="fr" aria-pressed="false"><span>Fran&#231;ais</span></button><button type="button" data-locale="es" lang="es" aria-pressed="false"><span>Espa&#241;ol</span></button><button type="button" data-locale="sw" lang="sw" aria-pressed="false"><span>Kiswahili</span></button><button type="button" data-locale="ar" lang="ar" aria-pressed="false"><span>&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</span></button><button type="button" data-locale="zh-Hans" lang="zh-Hans" aria-pressed="false"><span>&#31616;&#20307;&#20013;&#25991;</span></button>
+</div></section>
+<button id="settings-trigger" class="glass disclosure-trigger" aria-controls="settings" aria-expanded="false"><span data-text="settings">Settings</span><span class="arrow" aria-hidden="true"></span></button>
+<section id="settings" class="flyout" aria-labelledby="settings-title" hidden>
+<h2 id="settings-title" data-text="settings">Settings</h2>
+<fieldset><legend data-text="theme">Theme</legend><div id="theme" class="theme-options">
+<label><input class="sr" type="radio" name="theme" value="dark" checked><span><b aria-hidden="true">&#9790;</b><span data-text="dark">Dark</span></span></label>
+<label><input class="sr" type="radio" name="theme" value="light"><span><b aria-hidden="true">&#9728;</b><span data-text="light">Light</span></span></label>
+</div></fieldset>
+<label class="motion-label"><span data-text="motion">Motion</span><select id="motion"><option value="system" data-text="system">Follow device</option><option value="reduced" data-text="reduced">Reduced</option></select></label></section>
+<button class="glass" data-open="drawer" data-text="menu">Menu</button></div></header>
 <div class="hero-copy"><p class="kicker" data-text="eyebrow">The living reference</p><h1 id="title" data-text="title">Design worth reusing.</h1><p data-text="intro">A collection of website patterns, with examples you can try and evidence you can trace.</p><a class="primary" href="#patterns"><span data-text="browse">Browse patterns</span><span aria-hidden="true">↓</span></a></div>
 </section>
 <section id="patterns" class="section"><h2 data-text="patterns">Design patterns</h2><p data-text="description">Filter by the decision you are making. The evidence cards are in English.</p>
@@ -55,44 +89,114 @@ footer{padding:22px;text-align:center;border-top:1px solid var(--line)}@media(ma
 <article id="pattern-restaurant" data-topic="hospitality"><p class="kicker">optional / hospitality</p><h3>Menu and booking paths</h3><p>Use café imagery and put booking alongside the menu action.</p><details><summary>Acceptance and evidence</summary><p>On the restaurant site, find the relevant menu or visit action on a phone and by keyboard. Verify that labels and service details match the actual offer.</p><p>page-text · <a href="https://www.dishoom.com/">Original reference</a></p><code>reference-restaurant-dishoom</code></details></article></div></section>
 <section class="section" id="demos"><h2 data-text="demos">Try the interactions</h2><p data-text="demoDescription">Use Settings to change the theme or reduce motion. Open Menu to jump between sections.</p><div class="sample" tabindex="0" data-text="sample">Hover or focus to preview motion.</div></section></main>
 <footer data-text="brand">Website reference</footer>
-<dialog id="settings" aria-labelledby="settings-title"><div class="dialog-head"><h2 id="settings-title" data-text="settings">Settings</h2><form method="dialog"><button data-label="close" aria-label="Close">×</button></form></div>
-<label><span data-text="theme">Theme</span><select id="theme"><option value="dark" data-text="dark">Dark</option><option value="light" data-text="light">Light</option></select></label>
-<label><span data-text="motion">Motion</span><select id="motion"><option value="system" data-text="system">Follow device</option><option value="reduced" data-text="reduced">Reduced</option></select></label></dialog>
 <dialog id="drawer" aria-labelledby="drawer-title"><div class="dialog-head"><h2 id="drawer-title" data-text="menu">Menu</h2><form method="dialog"><button data-label="close" aria-label="Close">×</button></form></div><nav data-label="menu" aria-label="Menu"><a href="#patterns" data-text="patterns">Design patterns</a><a href="#demos" data-text="demos">Try the interactions</a></nav></dialog>
 <script>
 const copy={"en":{"brand":"Website reference","language":"Language","settings":"Settings","menu":"Menu","eyebrow":"The living reference","title":"Design worth reusing.","intro":"A collection of website patterns, with examples you can try and evidence you can trace.","browse":"Browse patterns","patterns":"Design patterns","description":"Filter by the decision you are making. The evidence cards are in English.","all":"All","navigation":"Navigation","accessibility":"Accessibility","commerce":"Commerce","appearance":"Appearance","hospitality":"Hospitality","demos":"Try the interactions","demoDescription":"Use Settings to change the theme or reduce motion. Open Menu to jump between sections.","sample":"Hover or focus to preview motion.","theme":"Theme","dark":"Dark","light":"Light","motion":"Motion","system":"Follow device","reduced":"Reduced","close":"Close","count":"{n} patterns"},"fr":{"brand":"Référentiel web","language":"Langue","settings":"Réglages","menu":"Menu","eyebrow":"Un référentiel vivant","title":"Des idées à réutiliser.","intro":"Des modèles de conception web à essayer, avec des sources à consulter.","browse":"Voir les modèles","patterns":"Modèles de conception","description":"Filtrez selon votre besoin. Les fiches de référence sont en anglais.","all":"Tout","navigation":"Navigation","accessibility":"Accessibilité","commerce":"Commerce","appearance":"Apparence","hospitality":"Hôtellerie et restauration","demos":"Essayer les interactions","demoDescription":"Ouvrez les réglages pour changer le thème ou réduire les animations. Utilisez le menu pour accéder aux sections.","sample":"Survolez ou sélectionnez pour voir l’effet.","theme":"Thème","dark":"Sombre","light":"Clair","motion":"Animations","system":"Suivre l’appareil","reduced":"Réduites","close":"Fermer","count":"{n} modèles"},"es":{"brand":"Referencia web","language":"Idioma","settings":"Ajustes","menu":"Menú","eyebrow":"Una referencia en evolución","title":"Diseño que vale la pena reutilizar.","intro":"Patrones de diseño web que puedes probar, con fuentes que puedes consultar.","browse":"Ver patrones","patterns":"Patrones de diseño","description":"Filtra según tu objetivo. Las fichas de referencia están en inglés.","all":"Todos","navigation":"Navegación","accessibility":"Accesibilidad","commerce":"Comercio","appearance":"Apariencia","hospitality":"Hostelería","demos":"Prueba las interacciones","demoDescription":"Abre Ajustes para cambiar el tema o reducir el movimiento. Usa el menú para recorrer las secciones.","sample":"Pasa el cursor o enfoca para ver el efecto.","theme":"Tema","dark":"Oscuro","light":"Claro","motion":"Movimiento","system":"Seguir el dispositivo","reduced":"Reducido","close":"Cerrar","count":"{n} patrones"},"sw":{"brand":"Marejeo ya tovuti","language":"Lugha","settings":"Mipangilio","menu":"Menyu","eyebrow":"Marejeo yanayokua","title":"Miundo inayofaa kutumiwa tena.","intro":"Mifano ya usanifu wa tovuti unayoweza kujaribu, pamoja na vyanzo vya kurejelea.","browse":"Vinjari miundo","patterns":"Miundo ya tovuti","description":"Chuja kulingana na unachotafuta. Kadi za marejeo ziko kwa Kiingereza.","all":"Zote","navigation":"Urambazaji","accessibility":"Ufikivu","commerce":"Biashara","appearance":"Mwonekano","hospitality":"Ukarimu","demos":"Jaribu vidhibiti","demoDescription":"Fungua Mipangilio ili kubadili mandhari au kupunguza uhuishaji. Tumia menyu kufikia sehemu mbalimbali.","sample":"Elekeza kishale au tumia kibodi kuona athari.","theme":"Mandhari","dark":"Nyeusi","light":"Nyepesi","motion":"Uhuishaji","system":"Fuata kifaa","reduced":"Kidogo","close":"Funga","count":"Miundo {n}"},"ar":{"brand":"مرجع تصميم المواقع","language":"اللغة","settings":"الإعدادات","menu":"القائمة","eyebrow":"مرجع متجدد","title":"تصميم يستحق إعادة الاستخدام.","intro":"مجموعة من أنماط تصميم المواقع يمكنك تجربتها والرجوع إلى مصادرها.","browse":"تصفّح الأنماط","patterns":"أنماط التصميم","description":"صفِّ الأنماط حسب حاجتك. بطاقات الأدلة باللغة الإنجليزية.","all":"الكل","navigation":"التنقّل","accessibility":"إمكانية الوصول","commerce":"التجارة","appearance":"المظهر","hospitality":"الضيافة","demos":"جرّب التفاعلات","demoDescription":"افتح الإعدادات لتغيير المظهر أو تقليل الحركة. استخدم القائمة للانتقال بين الأقسام.","sample":"مرّر المؤشر أو انقل التركيز لمعاينة الحركة.","theme":"المظهر","dark":"داكن","light":"فاتح","motion":"الحركة","system":"حسب الجهاز","reduced":"مخفّضة","close":"إغلاق","count":"عدد الأنماط: {n}"},"zh-Hans":{"brand":"网站设计参考","language":"语言","settings":"设置","menu":"菜单","eyebrow":"持续更新的参考","title":"值得复用的设计。","intro":"探索可体验的网站设计模式，并查阅相应的来源。","browse":"浏览模式","patterns":"设计模式","description":"根据当前任务筛选。证据卡片以英文提供。","all":"全部","navigation":"导航","accessibility":"无障碍","commerce":"商务","appearance":"外观","hospitality":"餐饮与住宿","demos":"体验交互","demoDescription":"在设置中切换主题或减少动效。使用菜单跳转到各个部分。","sample":"悬停或聚焦以预览动效。","theme":"主题","dark":"深色","light":"浅色","motion":"动效","system":"跟随设备","reduced":"减少动效","close":"关闭","count":"{n} 种模式"}};
 const get=id=>document.getElementById(id);
 const root=document.documentElement;
-const controls=['language','theme','motion'];
 const filters=[...document.querySelectorAll('[data-filter]')];
 const cards=[...document.querySelectorAll('[data-topic]')];
+const locales=[...document.querySelectorAll('[data-locale]')];
+const themes=[...document.querySelectorAll('input[name="theme"]')];
+const motion=get('motion');
+const viewport=window.visualViewport;
+let openPanel=null;
+
+function read(id){try{return localStorage.getItem('reference-'+id)}catch{return null}}
+function write(id,value){try{localStorage.setItem('reference-'+id,value)}catch{}}
 function updateCount(){get('count').textContent=copy[root.lang].count.replace('{n}',new Intl.NumberFormat(root.lang).format(cards.filter(card=>!card.hidden).length))}
-function apply(id,value){
-  if(id==='language'){
-    root.lang=value;
-    root.dir=value==='ar'?'rtl':'ltr';
-    document.title=copy[value].brand;
-    for(const node of document.querySelectorAll('[data-text]'))node.textContent=copy[value][node.dataset.text];
-    for(const node of document.querySelectorAll('[data-label]'))node.setAttribute('aria-label',copy[value][node.dataset.label]);
-    updateCount();
-  }
-  if(id==='theme'){
-    root.dataset.theme=value;
-    document.querySelector('meta[name="theme-color"]').content=value==='light'?'#eeeae0':'#141916';
-  }
-  if(id==='motion')root.dataset.motion=value;
+function setLanguage(value){
+  root.lang=value;
+  root.dir=value==='ar'?'rtl':'ltr';
+  document.title=copy[value].brand;
+  for(const node of document.querySelectorAll('[data-text]'))node.textContent=copy[value][node.dataset.text];
+  for(const node of document.querySelectorAll('[data-label]'))node.setAttribute('aria-label',copy[value][node.dataset.label]);
+  for(const button of locales)button.setAttribute('aria-pressed',String(button.dataset.locale===value));
+  const current=get('current-language');
+  current.textContent=locales.find(button=>button.dataset.locale===value).textContent;
+  current.lang=value;
+  updateCount();
 }
-for(const id of controls){
-  const field=get(id);
-  try{const saved=localStorage.getItem('reference-'+id);if([...field.options].some(option=>option.value===saved))field.value=saved}catch{}
-  apply(id,field.value);
-  field.addEventListener('change',()=>{apply(id,field.value);try{localStorage.setItem('reference-'+id,field.value)}catch{}});
+function setTheme(value){
+  root.dataset.theme=value;
+  document.querySelector('meta[name="theme-color"]').content=value==='light'?'#eeeae0':'#141916';
+  for(const radio of themes)radio.checked=radio.value===value;
 }
+
+function positionPanel(){
+  if(!openPanel)return;
+  const {trigger,panel}=openPanel;
+  const anchor=trigger.getBoundingClientRect();
+  const direction=root.dir;
+  const margin=12;
+  const gap=7;
+  const visibleLeft=viewport?.offsetLeft??0;
+  const visibleTop=viewport?.offsetTop??0;
+  const visibleWidth=viewport?.width??document.documentElement.clientWidth;
+  const visibleHeight=viewport?.height??document.documentElement.clientHeight;
+  const width=Math.max(0,Math.min(292,visibleWidth-2*margin));
+  panel.style.setProperty('--flyout-width',width+'px');
+  const desiredLeft=direction==='rtl'?anchor.left:anchor.right-width;
+  const left=Math.max(visibleLeft+margin,Math.min(desiredLeft,visibleLeft+visibleWidth-margin-width));
+  const below=visibleTop+visibleHeight-margin-anchor.bottom-gap;
+  const above=anchor.top-gap-visibleTop-margin;
+  const useAbove=below<panel.scrollHeight&&above>below;
+  const height=Math.max(0,useAbove?above:below);
+  panel.style.setProperty('--flyout-height',height+'px');
+  const desiredTop=useAbove?anchor.top-gap-panel.offsetHeight:anchor.bottom+gap;
+  const top=Math.max(visibleTop+margin,Math.min(desiredTop,visibleTop+visibleHeight-margin-panel.offsetHeight));
+  panel.style.setProperty('--flyout-top',top+'px');
+  panel.style.setProperty('--flyout-left',left+'px');
+}
+function closePanel(restore=false){
+  if(!openPanel)return;
+  const {trigger,panel}=openPanel;
+  openPanel=null;
+  trigger.setAttribute('aria-expanded','false');
+  panel.hidden=true;
+  if(restore)trigger.focus({preventScroll:true});
+}
+for(const trigger of document.querySelectorAll('.disclosure-trigger')){
+  const panel=get(trigger.getAttribute('aria-controls'));
+  trigger.addEventListener('click',()=>{
+    if(openPanel?.trigger===trigger){closePanel();return}
+    closePanel();
+    openPanel={trigger,panel};
+    panel.hidden=false;
+    trigger.setAttribute('aria-expanded','true');
+    positionPanel();
+  });
+}
+document.addEventListener('pointerdown',event=>{
+  if(openPanel&&!openPanel.panel.contains(event.target)&&!openPanel.trigger.contains(event.target))closePanel();
+});
+document.addEventListener('focusin',event=>{
+  if(openPanel&&!openPanel.panel.contains(event.target)&&!openPanel.trigger.contains(event.target))closePanel();
+});
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape'&&openPanel){event.preventDefault();closePanel(true)}
+});
+window.addEventListener('resize',positionPanel);
+window.addEventListener('scroll',positionPanel,{passive:true});
+viewport?.addEventListener('resize',positionPanel);
+viewport?.addEventListener('scroll',positionPanel);
+const savedLanguage=read('language');
+setLanguage(Object.hasOwn(copy,savedLanguage)?savedLanguage:'en');
+setTheme(read('theme')==='light'?'light':'dark');
+motion.value=read('motion')==='reduced'?'reduced':'system';
+root.dataset.motion=motion.value;
+for(const button of locales)button.addEventListener('click',()=>{
+  setLanguage(button.dataset.locale);
+  write('language',button.dataset.locale);
+  closePanel(true);
+});
+for(const radio of themes)radio.addEventListener('change',()=>{setTheme(radio.value);write('theme',radio.value)});
+motion.addEventListener('change',()=>{root.dataset.motion=motion.value;write('motion',motion.value)});
 for(const filter of filters)filter.addEventListener('click',()=>{
   for(const button of filters)button.setAttribute('aria-pressed',String(button===filter));
   for(const card of cards)card.hidden=filter.dataset.filter!=='all'&&card.dataset.topic!==filter.dataset.filter;
   updateCount();
 });
-for(const button of document.querySelectorAll('[data-open]'))button.addEventListener('click',()=>get(button.dataset.open).showModal());
+document.querySelector('[data-open="drawer"]').addEventListener('click',()=>{closePanel();get('drawer').showModal()});
 for(const link of get('drawer').querySelectorAll('nav a'))link.addEventListener('click',()=>get('drawer').close());
 </script></body></html>

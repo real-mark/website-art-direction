@@ -1,5 +1,10 @@
 # Change history
 
+## reference-disclosure-viewport
+
+- Add anchored disclosures and a direct light and dark control.
+- Verify open states fit the visible viewport.
+
 ## reference-responsive-hero
 
 - Apply full-bleed and inset hero treatments by viewport and input.
