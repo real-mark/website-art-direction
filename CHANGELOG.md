@@ -1,5 +1,9 @@
 # Change history
 
+## oura-transport-guided-tour
+
+- Record the Oura transport planner, sidebar, menu, and language selector.
+
 ## vanmoof-screenshot-evidence
 
 - Add user-supplied evidence for the VanMoof menu, consent panel and footer.

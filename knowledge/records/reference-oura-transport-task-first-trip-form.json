@@ -1,0 +1,48 @@
+{
+  "id": "reference-oura-transport-task-first-trip-form",
+  "title": "Oura transport: task-first journey planner",
+  "source_url": "https://sim.oura.com/fr/",
+  "source_site_category": "web-app-saas",
+  "chapter": "journeys",
+  "feature": "task-first journey planner",
+  "task": "Begin a journey search with the essential trip information",
+  "tags": [
+    "Oura transport",
+    "mobility",
+    "journey planner",
+    "benchmarking-pro",
+    "language"
+  ],
+  "applicable_site_categories": {
+    "web-app-saas": "Apply to a task-first transportation tool.",
+    "institutional-nonprofit": "Adapt for public-service access and regional coverage."
+  },
+  "user_opinions": [
+    {
+      "date": "2026-12-04",
+      "note": "I like that the home page gets straight to route planning, gives the region up front, and uses familiar transport icons."
+    }
+  ],
+  "applications": [],
+  "transfer": "Give the core trip fields visual priority and label the area served. Keep advanced constraints behind a separate control. Use labels beside transport icons.",
+  "acceptance": "Given a first-time visitor opens the planner, when they want to plan a trip, then they can identify the covered region and find the time, origin and destination fields without opening advanced options.",
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "live-demonstration",
+      "result": "The user described a rounded planner card with departure time, origin and destination, plus recognizable transport icons.",
+      "limits": "User-led walkthrough. Visual timing and hover animation were not independently measured."
+    }
+  ],
+  "agent_checks": [
+    {
+      "date": "2026-12-04",
+      "basis": "live-interaction",
+      "environment": "Visible desktop Chrome for Windows",
+      "action": "Inspect the region heading and scroll into the trip form.",
+      "result": "The planner showed its service region ahead of the search card. The card grouped departure time, origin, destination, a swap control and search. Extra options and a waypoint control were separate.",
+      "limits": "One window, with no measured CSS viewport. No route query, language switch, account creation or payment was submitted."
+    }
+  ]
+}

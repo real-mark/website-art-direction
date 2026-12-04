@@ -1,0 +1,48 @@
+{
+  "id": "reference-oura-transport-persistent-sidebar-and-menu",
+  "title": "Oura transport: persistent sidebar and expanded menu",
+  "source_url": "https://sim.oura.com/fr/",
+  "source_site_category": "web-app-saas",
+  "chapter": "navigation",
+  "feature": "persistent sidebar and expanded menu",
+  "task": "Find transport tools and change the interface language",
+  "tags": [
+    "Oura transport",
+    "mobility",
+    "journey planner",
+    "benchmarking-pro",
+    "language"
+  ],
+  "applicable_site_categories": {
+    "web-app-saas": "Apply to a task-first transportation tool.",
+    "institutional-nonprofit": "Adapt for public-service access and regional coverage."
+  },
+  "user_opinions": [
+    {
+      "date": "2026-12-04",
+      "note": "I like how the left navigation stays visible and the compact menu opens into a larger view. I want language choices to be easy to find on our sites. I noticed an underline extending on hover."
+    }
+  ],
+  "applications": [],
+  "transfer": "Keep frequent tools in a persistent shortcut rail and secondary links in an expandable menu. Make supported languages easy to find. If using an animated underline, expose an equivalent keyboard-focus cue.",
+  "acceptance": "Given a desktop visitor scrolls the planner and opens Menu, when they want an infrequent destination or a different language, then the grouped links and language control remain easy to find.",
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "live-demonstration",
+      "result": "The user described the side navigation as stationary while scrolling and a line growing and retracting on pointer hover.",
+      "limits": "User-led walkthrough. Visual timing and hover animation were not independently measured."
+    }
+  ],
+  "agent_checks": [
+    {
+      "date": "2026-12-04",
+      "basis": "live-interaction",
+      "environment": "Visible desktop Chrome for Windows",
+      "action": "Open and close Menu, reveal the language options, and scroll the planner.",
+      "result": "The compact Menu button opened a grouped full-width panel. Its language selector offered French and English. After closing the menu and scrolling down, the left icon-and-label rail remained visible.",
+      "limits": "One window, with no measured CSS viewport. No route query, language switch, account creation or payment was submitted."
+    }
+  ]
+}

@@ -138,6 +138,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | [Dyson · separate shopping and ownership paths](records/reference-dyson-separate-shopping-and-ownership-paths.json) | No browser profile |
 | [Gucci · dual handbag taxonomy](records/reference-gucci-dual-handbag-taxonomy.json) | No browser profile |
 | [OpenRouter · model filter panel and compact listings](records/reference-openrouter-model-filter-panel-and-compact-listings.json) | Mobile phone |
+| [Oura transport: persistent sidebar and expanded menu](records/reference-oura-transport-persistent-sidebar-and-menu.json) | No browser profile |
 | [USWDS extended mega menu and touch drawer](records/uswds-responsive-mega-menu.json) | Mobile phone, Android phone, Tablet portrait, Desktop |
 | [VanMoof S6 ? Floating product menu](records/reference-vanmoof-s6-floating-product-menu.json) | No browser profile |
 
@@ -154,6 +155,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | Record | Profiles with evidence |
 | --- | --- |
 | [Hims · goal-led intake routing](records/reference-hims-goal-led-intake-routing.json) | No browser profile |
+| [Oura transport: task-first journey planner](records/reference-oura-transport-task-first-trip-form.json) | No browser profile |
 | [Tesla · starting price and exclusions disclosure](records/reference-tesla-starting-price-and-exclusions-disclosure.json) | No browser profile |
 | [VanMoof S6 ? Purchase action below the hero](records/reference-vanmoof-s6-persistent-buy-action.json) | No browser profile |
 | [Warby Parker · browse or guided style choice](records/reference-warby-parker-browse-or-guided-style-choice.json) | No browser profile |
@@ -279,6 +281,8 @@ Direct source means the observation came from that site type. Transfer candidate
 - [npm · opening hierarchy and first scroll](records/reference-npm-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [OpenRouter · model filter panel and compact listings](records/reference-openrouter-model-filter-panel-and-compact-listings.json) (Direct source)
 - [OpenStreetMap · opening hierarchy and first scroll](records/reference-openstreetmap-opening-hierarchy-and-first-scroll.json) (Direct source)
+- [Oura transport: persistent sidebar and expanded menu](records/reference-oura-transport-persistent-sidebar-and-menu.json) (Direct source)
+- [Oura transport: task-first journey planner](records/reference-oura-transport-task-first-trip-form.json) (Direct source)
 - [Squoosh · sample-first tool onboarding](records/reference-squoosh-sample-first-tool-onboarding.json) (Direct source)
 - [Astro Docs fixed header during scroll](records/astro-docs-fixed-header.json) (Transfer candidate)
 
@@ -315,6 +319,8 @@ Direct source means the observation came from that site type. Transfer candidate
 - [USAGov · opening hierarchy and first scroll](records/reference-usagov-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [USAGov · task-first gateway](records/reference-usagov-task-first-gateway.json) (Direct source)
 - [WHO · opening hierarchy and first scroll](records/reference-who-opening-hierarchy-and-first-scroll.json) (Direct source)
+- [Oura transport: persistent sidebar and expanded menu](records/reference-oura-transport-persistent-sidebar-and-menu.json) (Transfer candidate)
+- [Oura transport: task-first journey planner](records/reference-oura-transport-task-first-trip-form.json) (Transfer candidate)
 - [USWDS extended mega menu and touch drawer](records/uswds-responsive-mega-menu.json) (Transfer candidate)
 
 ### Experiential and artistic

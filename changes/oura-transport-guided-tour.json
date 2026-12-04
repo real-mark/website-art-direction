@@ -1,0 +1,20 @@
+{
+  "id": "oura-transport-guided-tour",
+  "kind": "maintenance",
+  "summary": "Record the Oura transport tour.",
+  "reason": "Preserve the navigation, language discovery and journey planning findings.",
+  "requirements": [
+    "REF-02",
+    "REF-04",
+    "REF-05",
+    "OPS-01"
+  ],
+  "files": [
+    "CHANGELOG.md",
+    "changes/oura-transport-guided-tour.json",
+    "knowledge/CATALOG.md",
+    "knowledge/records/reference-oura-transport-persistent-sidebar-and-menu.json",
+    "knowledge/records/reference-oura-transport-task-first-trip-form.json"
+  ],
+  "verification": "Open and close Menu, reveal language choices, inspect the form and verify the sidebar after scrolling."
+}
