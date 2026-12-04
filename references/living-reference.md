@@ -1,6 +1,6 @@
 # Living website reference
 
-Use the [language, theme and settings defaults](language-theme-settings.md) when adapting reference controls to a new site.
+Use the [reference project brief](../knowledge/reference-brief.md) and [asset manifest](../knowledge/reference-assets.json) when you change the reference composition or public visual assets. Use the [language, theme and settings defaults](language-theme-settings.md) when adapting reference controls to a new site.
 
 Use [the brief](../knowledge/REFERENCE.md) before you search individual records. Open [the reference site](../knowledge/reference.html) to exercise the shared interactions. Select patterns by visitor task and risk. Use language controls where translations exist. Use commerce controls when the site sells or takes bookings. Use the evidence library for missing categories, conflicting evidence and device details.
 

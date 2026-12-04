@@ -15,6 +15,10 @@ Log route, state, viewport and evidence for each finding. Rank task blockers and
 - **Performance.** Measure representative mobile routes under documented device, network and cache settings. Compare against project budgets for critical resources and interactions. Investigate slow hero rendering, layout shifts and main-thread work. Good [Core Web Vitals](https://web.dev/articles/vitals) field targets at the 75th percentile are LCP ≤ 2.5 s, INP ≤ 200 ms and CLS ≤ 0.1. Label lab measurements and proxies as such. Mark field results pending where data is unavailable.
 - **Release.** Record each applicable gate as passed, failed or unverified with evidence. Resolve reproducible launch blockers before calling the site ready. Name remaining platform, content or test gaps.
 
+## Project acceptance
+
+For a substantive build, check the project brief and verify its observable outcomes. Match high-value assets to their recorded use, source, permission and accessibility treatment. Record material decisions in the project handoff.
+
 ## Viewport and expanded states
 
 Check open panels on a narrow phone, a short landscape screen, and desktop at increased zoom. Compare document width with viewport width. Check both inline edges, keyboard focus and internal panel scrolling. Allow vertical page scroll when text needs more space. Use flexible tracks and wrapping before adding overflow clipping. Use a stable viewport unit for a full-height hero. Use the visible viewport for overlay placement.

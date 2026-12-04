@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "assets": [],
+  "example": {
+    "id": "hero-main",
+    "path": "site/assets/hero.webp",
+    "role": "Home hero image",
+    "source": {
+      "type": "client-provided",
+      "reference": "Approved media library entry or source URL"
+    },
+    "usage": {
+      "state": "pending",
+      "basis": "Record the permission or license when confirmed"
+    },
+    "depiction": "actual",
+    "accessibility": {
+      "treatment": "informative",
+      "alt": "Describe what the image conveys here"
+    },
+    "rendering": {
+      "width": 1440,
+      "height": 810,
+      "focalPoint": "right",
+      "crops": {
+        "phone": "Check portrait crop",
+        "desktop": "Keep focal subject visible"
+      }
+    }
+  }
+}

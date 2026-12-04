@@ -1,5 +1,9 @@
 # Change history
 
+## short-design-brief-and-assets
+
+- Add project design record templates and Living Website Reference examples.
+
 ## lower-edge-hero-copy
 
 - Use the Nothing screenshot to refine hero copy placement.

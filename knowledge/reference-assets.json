@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "reference-hero",
+      "path": "knowledge/reference-hero.webp",
+      "role": "Decorative opening image for the Living Website Reference",
+      "source": {
+        "type": "generated",
+        "reference": "OpenAI ImageGen in the reference redesign session. Original architectural concept."
+      },
+      "usage": {
+        "state": "used-in-preview",
+        "basis": "Generated for this reference project. No external stock asset was supplied."
+      },
+      "depiction": "concept",
+      "accessibility": {
+        "treatment": "decorative",
+        "alt": ""
+      },
+      "rendering": {
+        "width": 1440,
+        "height": 810,
+        "focalPoint": "architectural arch on the right",
+        "crops": {
+          "phone": "Portrait crop uses object-position 65% center at narrow widths",
+          "desktop": "Wide crop with the arch clear of the lower-start copy",
+          "rtl": "Mirror the image and shading"
+        }
+      }
+    }
+  ]
+}

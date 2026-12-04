@@ -1,0 +1,27 @@
+{
+  "id": "short-design-brief-and-assets",
+  "kind": "behavior",
+  "summary": "Add a concise design brief and public asset manifest.",
+  "reason": "Keep project decisions and asset provenance available for future handoffs.",
+  "requirements": [
+    "PROJ-01",
+    "QA-01",
+    "OPS-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "SKILL.md",
+    "assets/project-design/asset-manifest.template.json",
+    "assets/project-design/brief.template.md",
+    "changes/short-design-brief-and-assets.json",
+    "evals/evals.json",
+    "knowledge/reference-assets.json",
+    "knowledge/reference-brief.md",
+    "references/art-direction.md",
+    "references/browser-and-launch.md",
+    "references/living-reference.md",
+    "references/project-design-records.md"
+  ],
+  "verification": "Check example links, manifest fields and the rendered hero asset. Run Skill Creator and release validation."
+}

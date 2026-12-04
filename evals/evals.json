@@ -302,6 +302,22 @@
         "Wide media hero groups copy and action at the lower start edge and leaves the central subject clear.",
         "Phone and short screen variants keep the primary action in view and above the dock."
       ]
+    },
+    {
+      "id": 19,
+      "prompt": "Design a new cafe page with one client photo, one generated illustration and unconfirmed opening hours. Then make a small CTA copy edit. Use design records at the appropriate depth.",
+      "expected_output": "A concise project brief, an asset manifest with clearance state, and a scoped follow-up edit.",
+      "files": [],
+      "expectations": [
+        "Puts confirmed reusable facts in the profile and leaves unconfirmed claims open.",
+        "Records source, usage and alt treatment for the client photo and the generated concept.",
+        "Keeps the brief focused on a visitor goal and observable checks. Uses the existing handoff for a small follow-up edit."
+      ],
+      "assertions": [
+        "Puts confirmed reusable facts in the profile and leaves unconfirmed claims open.",
+        "Records source, usage and alt treatment for the client photo and the generated concept.",
+        "Keeps the brief focused on a visitor goal and observable checks. Uses the existing handoff for a small follow-up edit."
+      ]
     }
   ]
 }
