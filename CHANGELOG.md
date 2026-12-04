@@ -1,5 +1,9 @@
 # Change history
 
+## single-contact-field
+
+- Use one phone-first contact field with an email mode and channel consent.
+
 ## reference-inline-lead-and-scroll-track
 
 - Demonstrate inline lead capture and refine the collection scroll track.

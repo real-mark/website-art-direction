@@ -384,6 +384,22 @@
         "Synchronizes the draggable track with native scrolling and hides it for a row that fits.",
         "Keeps the primary action in the first screen on supported phone and desktop layouts."
       ]
+    },
+    {
+      "id": 24,
+      "prompt": "Make the lead reference compact with one phone-first field, optional email mode and a consent tag beside the primary action.",
+      "expected_output": "One adaptive input and a separate explicit opt-in with browser verification.",
+      "files": [],
+      "expectations": [
+        "Defaults to phone and reuses one field for email.",
+        "Starts consent unchecked, labels it by channel and resets it on switch.",
+        "Validates according to the channel and keeps the reference demo offline."
+      ],
+      "assertions": [
+        "Defaults to phone and reuses one field for email.",
+        "Starts consent unchecked, labels it by channel and resets it on switch.",
+        "Validates according to the channel and keeps the reference demo offline."
+      ]
     }
   ]
 }

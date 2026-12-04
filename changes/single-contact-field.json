@@ -1,0 +1,22 @@
+{
+  "id": "single-contact-field",
+  "kind": "behavior",
+  "summary": "Use one phone-first contact field and separate consent.",
+  "reason": "Make the inline form compact and avoid carrying consent across contact channels.",
+  "requirements": [
+    "LEAD-01",
+    "QA-01",
+    "OPS-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "changes/single-contact-field.json",
+    "evals/evals.json",
+    "knowledge/reference-brief.md",
+    "knowledge/reference-template.html",
+    "knowledge/reference.html",
+    "references/transactions.md"
+  ],
+  "verification": "Check phone and email validation, consent reset, responsive fit and offline submission in Chrome. Run skill and release validation."
+}

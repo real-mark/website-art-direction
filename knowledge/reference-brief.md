@@ -4,7 +4,7 @@
 
 - Audience: website designers and agents starting a new build.
 - Task: find a relevant tested or observed design pattern and inspect its evidence when needed.
-- Primary action: Get the checklist demonstrates inline signup without collecting data. Browse patterns remains a secondary route.
+- Primary action: Get the checklist demonstrates phone-first signup with one contact field, an email option and separate contact permission. The preview sends no data. Browse patterns remains a secondary route.
 - Success check: find a pattern by topic and open its source and acceptance notes.
 
 ## Design decisions
