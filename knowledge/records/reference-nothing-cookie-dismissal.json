@@ -1,0 +1,38 @@
+{
+  "id": "reference-nothing-cookie-dismissal",
+  "title": "Nothing — clear cookie dismissal",
+  "source_url": "https://nothing.tech/",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Provide a familiar close control with an accessible name and a clear outcome. Keep the labeled reject and accept options. Close without enabling optional cookies."
+  },
+  "chapter": "components",
+  "feature": "clear cookie dismissal",
+  "task": "Dismiss the first visit cookie notice",
+  "tags": [
+    "Nothing",
+    "electronics",
+    "benchmarking-pro",
+    "consent",
+    "close button",
+    "cookies"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "live-demonstration",
+      "result": "The visitor saw two labeled choices for disagreeing or agreeing and closing. They did not see a corner close button.",
+      "limits": "First-visit cookie state and resulting storage were not independently checked."
+    }
+  ],
+  "user_opinions": [
+    {
+      "date": "2026-12-04",
+      "note": "I look for an X in a corner before reading the buttons."
+    }
+  ],
+  "transfer": "Provide a familiar close control with an accessible name and a clear outcome. Keep the labeled reject and accept options. Close without enabling optional cookies.",
+  "acceptance": "Use a fresh profile. Close with pointer and keyboard. Verify that optional cookies stay off and that the visitor can reopen preferences.",
+  "applications": []
+}

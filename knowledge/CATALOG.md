@@ -78,6 +78,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | [National Geographic · latest story hierarchy](records/reference-national-geographic-latest-story-hierarchy.json) | Desktop |
 | [National Geographic · opening hierarchy and first scroll](records/reference-national-geographic-opening-hierarchy-and-first-scroll.json) | Tablet portrait, Desktop |
 | [NHS · opening hierarchy and first scroll](records/reference-nhs-opening-hierarchy-and-first-scroll.json) | Mobile phone, Android phone, Tablet portrait, Desktop |
+| [Nothing — viewport hero and dot grid](records/reference-nothing-viewport-hero-dot-grid.json) | No browser profile |
 | [Notion AI · opening hierarchy and first scroll](records/reference-notion-ai-opening-hierarchy-and-first-scroll.json) | Mobile phone, Android phone, Tablet portrait, Desktop |
 | [npm · opening hierarchy and first scroll](records/reference-npm-opening-hierarchy-and-first-scroll.json) | Android phone |
 | [OpenStreetMap · opening hierarchy and first scroll](records/reference-openstreetmap-opening-hierarchy-and-first-scroll.json) | Tablet portrait, Desktop |
@@ -126,6 +127,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | [ASOS Women ? horizontal discovery rails](records/reference-asos-women-horizontal-discovery-rails.json) | Desktop |
 | [GOV.UK accordion with explicit Show and Hide text](records/govuk-accordion-explicit-action.json) | Mobile phone |
 | [Nothing · regional choice without forced redirection](records/reference-nothing-regional-choice-without-forced-redirection.json) | Mobile phone |
+| [Nothing — clear cookie dismissal](records/reference-nothing-cookie-dismissal.json) | No browser profile |
 | [Oura · progressive benefits disclosure](records/reference-oura-progressive-benefits-disclosure.json) | Mobile phone |
 | [USWDS accordion with a compact full-width row](records/uswds-accordion-compact-row.json) | Mobile phone |
 
@@ -137,6 +139,8 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | [ASOS · department and search discovery routes](records/reference-asos-department-and-search-discovery-routes.json) | Desktop |
 | [Dyson · separate shopping and ownership paths](records/reference-dyson-separate-shopping-and-ownership-paths.json) | No browser profile |
 | [Gucci · dual handbag taxonomy](records/reference-gucci-dual-handbag-taxonomy.json) | No browser profile |
+| [Nothing — detached product mega menu](records/reference-nothing-detached-product-mega-menu.json) | No browser profile |
+| [Nothing — footer utility hierarchy and language control](records/reference-nothing-utility-footer-language.json) | No browser profile |
 | [OpenRouter · model filter panel and compact listings](records/reference-openrouter-model-filter-panel-and-compact-listings.json) | Mobile phone |
 | [Oura transport: persistent sidebar and expanded menu](records/reference-oura-transport-persistent-sidebar-and-menu.json) | No browser profile |
 | [USWDS extended mega menu and touch drawer](records/uswds-responsive-mega-menu.json) | Mobile phone, Android phone, Tablet portrait, Desktop |
@@ -147,6 +151,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | Record | Profiles with evidence |
 | --- | --- |
 | [Astro Docs fixed header during scroll](records/astro-docs-fixed-header.json) | Mobile phone, Android phone, Tablet portrait, Desktop |
+| [Nothing — scroll direction header](records/reference-nothing-scroll-direction-header.json) | No browser profile |
 | [USWDS download button outline on hover](records/uswds-outline-button-hover.json) | Desktop |
 | [VanMoof S6 ? Rounded scroll-linked video](records/reference-vanmoof-s6-rounded-scroll-linked-video.json) | No browser profile |
 
@@ -155,6 +160,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | Record | Profiles with evidence |
 | --- | --- |
 | [Hims · goal-led intake routing](records/reference-hims-goal-led-intake-routing.json) | No browser profile |
+| [Nothing — category shopping and minimal newsletter](records/reference-nothing-category-shopping-and-newsletter.json) | No browser profile |
 | [Oura transport: task-first journey planner](records/reference-oura-transport-task-first-trip-form.json) | No browser profile |
 | [Tesla · starting price and exclusions disclosure](records/reference-tesla-starting-price-and-exclusions-disclosure.json) | No browser profile |
 | [VanMoof S6 ? Purchase action below the hero](records/reference-vanmoof-s6-persistent-buy-action.json) | No browser profile |
@@ -210,6 +216,12 @@ Direct source means the observation came from that site type. Transfer candidate
 - [Dyson · separate shopping and ownership paths](records/reference-dyson-separate-shopping-and-ownership-paths.json) (Direct source)
 - [Gucci · dual handbag taxonomy](records/reference-gucci-dual-handbag-taxonomy.json) (Direct source)
 - [Louis Vuitton · campaign-to-heritage product sequence](records/reference-louis-vuitton-campaign-to-heritage-product-sequence.json) (Direct source)
+- [Nothing — category shopping and minimal newsletter](records/reference-nothing-category-shopping-and-newsletter.json) (Direct source)
+- [Nothing — clear cookie dismissal](records/reference-nothing-cookie-dismissal.json) (Direct source)
+- [Nothing — detached product mega menu](records/reference-nothing-detached-product-mega-menu.json) (Direct source)
+- [Nothing — footer utility hierarchy and language control](records/reference-nothing-utility-footer-language.json) (Direct source)
+- [Nothing — scroll direction header](records/reference-nothing-scroll-direction-header.json) (Direct source)
+- [Nothing — viewport hero and dot grid](records/reference-nothing-viewport-hero-dot-grid.json) (Direct source)
 - [Patagonia · opening hierarchy and first scroll](records/reference-patagonia-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [SSENSE · opening hierarchy and first scroll](records/reference-ssense-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [UNIQLO · opening hierarchy and first scroll](records/reference-uniqlo-opening-hierarchy-and-first-scroll.json) (Direct source)

@@ -1,0 +1,45 @@
+{
+  "id": "reference-nothing-detached-product-mega-menu",
+  "title": "Nothing — detached product mega menu",
+  "source_url": "https://nothing.tech/",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Use a detached panel sized to its content. Pair original product tiles with labeled category links. Keep a stable path between the trigger and panel."
+  },
+  "chapter": "navigation",
+  "feature": "detached product mega menu",
+  "task": "Browse products by category",
+  "tags": [
+    "Nothing",
+    "electronics",
+    "benchmarking-pro",
+    "mega-menu",
+    "hover",
+    "product imagery"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "screenshot",
+      "result": "The desktop Audio panel sits below a compact centered rounded header with a visible gap. Three product image tiles sit beside a vertical list of labeled category links with icons.",
+      "limits": "One desktop screenshot shows the open state. It does not establish the trigger or movement."
+    },
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "live-demonstration",
+      "result": "The visitor reports that panel size follows item count and hovering over a product emphasizes it while its neighbors recede.",
+      "limits": "Opening speed, dimensions, and keyboard behavior were not measured."
+    }
+  ],
+  "user_opinions": [
+    {
+      "date": "2026-12-04",
+      "note": "I like the quick opening, the detached panel and the product-first labels. I would try a more transparent header with a thin border."
+    }
+  ],
+  "transfer": "Use a detached panel sized to its content. Pair original product tiles with labeled category links. Keep a stable path between the trigger and panel.",
+  "acceptance": "Open sparse and dense departments. Check that pointer, keyboard and touch can reach either route. Check that secondary items remain readable and Escape restores focus.",
+  "applications": []
+}

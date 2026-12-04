@@ -1,0 +1,38 @@
+{
+  "id": "reference-nothing-scroll-direction-header",
+  "title": "Nothing — scroll direction header",
+  "source_url": "https://nothing.tech/",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Hide the header on sustained downward movement. Reveal it on upward movement and when navigation receives focus. Keep it visible while its menu is open."
+  },
+  "chapter": "motion",
+  "feature": "scroll direction header",
+  "task": "Return to product navigation while browsing",
+  "tags": [
+    "Nothing",
+    "electronics",
+    "benchmarking-pro",
+    "scroll",
+    "header",
+    "direction"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "live-demonstration",
+      "result": "The visitor reports that the navigation hides on downward scroll and returns after a small upward scroll.",
+      "limits": "Threshold, timing and focus behavior were not independently tested."
+    }
+  ],
+  "user_opinions": [
+    {
+      "date": "2026-12-04",
+      "note": "I like getting the navigation back when I scroll up a little."
+    }
+  ],
+  "transfer": "Hide the header on sustained downward movement. Reveal it on upward movement and when navigation receives focus. Keep it visible while its menu is open.",
+  "acceptance": "Scroll in both directions and reverse by a few pixels. Check for flicker, layout shifts and hidden focus. Repeat with reduced motion.",
+  "applications": []
+}

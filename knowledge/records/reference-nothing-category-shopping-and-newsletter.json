@@ -1,0 +1,46 @@
+{
+  "id": "reference-nothing-category-shopping-and-newsletter",
+  "title": "Nothing — category shopping and minimal newsletter",
+  "source_url": "https://nothing.tech/",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Lead with shopping categories and explain purchase terms near the listing. Keep email signup short. Add an optional phone field when it serves a stated goal. Give WhatsApp outreach its own explicit opt-in."
+  },
+  "chapter": "journeys",
+  "feature": "category shopping and minimal newsletter",
+  "task": "Browse a department and sign up for updates",
+  "tags": [
+    "Nothing",
+    "electronics",
+    "benchmarking-pro",
+    "categories",
+    "horizontal layout",
+    "trust signals",
+    "newsletter",
+    "lead capture"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "page-text",
+      "result": "The public UK page lists a category section, a New York interview, ambassador content and a short email signup. The Chrome collection page groups delivery, returns, price match and warranty before the footer.",
+      "limits": "Text verifies labels and content order for the checked pages. No signup or purchase was submitted."
+    },
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "live-demonstration",
+      "result": "The visitor describes a horizontal category layout and reports reaching the headphones listing by selecting its category.",
+      "limits": "Overflow and horizontal scrolling were proposed for larger category sets. They were not demonstrated."
+    }
+  ],
+  "user_opinions": [
+    {
+      "date": "2026-12-04",
+      "note": "Keep editorial stories lower when they interrupt shopping. Offer something useful for joining. I prefer email and a phone option when we intend to follow up on WhatsApp."
+    }
+  ],
+  "transfer": "Lead with shopping categories and explain purchase terms near the listing. Keep email signup short. Add an optional phone field when it serves a stated goal. Give WhatsApp outreach its own explicit opt-in.",
+  "acceptance": "Reach each category by touch and keyboard. If the row overflows, make offscreen choices discoverable. Verify email-only signup and independent WhatsApp preference.",
+  "applications": []
+}

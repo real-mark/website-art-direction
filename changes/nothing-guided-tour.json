@@ -1,0 +1,24 @@
+{
+  "id": "nothing-guided-tour",
+  "kind": "maintenance",
+  "summary": "Record six patterns from the Nothing guided tour.",
+  "reason": "Keep captured desktop states separate from user preferences and reported motion.",
+  "requirements": [
+    "REF-02",
+    "REF-03",
+    "REF-05",
+    "OPS-01"
+  ],
+  "files": [
+    "CHANGELOG.md",
+    "changes/nothing-guided-tour.json",
+    "knowledge/CATALOG.md",
+    "knowledge/records/reference-nothing-category-shopping-and-newsletter.json",
+    "knowledge/records/reference-nothing-cookie-dismissal.json",
+    "knowledge/records/reference-nothing-detached-product-mega-menu.json",
+    "knowledge/records/reference-nothing-scroll-direction-header.json",
+    "knowledge/records/reference-nothing-utility-footer-language.json",
+    "knowledge/records/reference-nothing-viewport-hero-dot-grid.json"
+  ],
+  "verification": "Review the supplied captures and public page content. Regenerate the catalog and run the library and release checks."
+}

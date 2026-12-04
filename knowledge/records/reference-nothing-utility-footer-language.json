@@ -1,0 +1,52 @@
+{
+  "id": "reference-nothing-utility-footer-language",
+  "title": "Nothing — footer utility hierarchy and language control",
+  "source_url": "https://intl.nothing.tech/collections/phones",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Give frequent utility actions their own visual tier. Label store and language separately. For multilingual sites, expose a language control before the footer as well. Preserve a stable target and visible keyboard focus when the background changes."
+  },
+  "chapter": "navigation",
+  "feature": "footer utility hierarchy and language control",
+  "task": "Find support and change language",
+  "tags": [
+    "Nothing",
+    "electronics",
+    "benchmarking-pro",
+    "footer",
+    "language",
+    "locale",
+    "hover"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "screenshot",
+      "result": "The black dot-grid footer shows a central stack for Support, Newsletter, Store, Language and Consent Preferences. Account and legal links form a low horizontal row opposite social links.",
+      "limits": "Static desktop screenshot. The open language control and hover effect are outside this frame."
+    },
+    {
+      "date": "2026-12-04",
+      "basis": "page-text",
+      "result": "The Chrome accessibility tree exposes separate Store and Language buttons and separate utility and social navigation groups.",
+      "limits": "The open selector and resulting locale change were not checked in this pass."
+    },
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "live-demonstration",
+      "result": "The visitor reports that the language control opens a choice panel and that a footer item's container recedes on hover so its label appears to float.",
+      "limits": "Motion and language options were not independently checked."
+    }
+  ],
+  "user_opinions": [
+    {
+      "date": "2026-12-04",
+      "note": "I like that the language control is explicitly labeled. Keep language switching easy to find earlier in the page too."
+    }
+  ],
+  "transfer": "Give frequent utility actions their own visual tier. Label store and language separately. For multilingual sites, expose a language control before the footer as well. Preserve a stable target and visible keyboard focus when the background changes.",
+  "acceptance": "Find language without reading the current page or opening a secondary menu. Check the footer at narrow widths. Confirm hover and focus preserve contrast and hit area.",
+  "applications": []
+}

@@ -1,5 +1,9 @@
 # Change history
 
+## nothing-guided-tour
+
+- Record the Nothing desktop tour, screenshot evidence, and transfer checks.
+
 ## oura-visible-language-control
 
 - Record visible language switching as a design preference from the Oura tour.
