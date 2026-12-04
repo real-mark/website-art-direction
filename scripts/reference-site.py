@@ -20,17 +20,19 @@ def render():
         title = card["title"]
         status = card["status"]
         transfer = record["transfer"]
+        summary = transfer.split(". ", 1)[0].rstrip(".") + "."
         check = record["acceptance"]
         source = record["source_url"]
         evidence = ", ".join(sorted({item["basis"] for item in record["observations"]}))
         brief.append(f"- **{title} ({status}, {card['topic']})**. {transfer} Record: `{record['id']}`.")
         markup.append(
-            f'<article id="pattern-{escape(card["id"])}" data-topic="{escape(card["topic"])}">'
+            f'<article class="pattern-card" lang="en" dir="ltr" id="pattern-{escape(card["id"])}" data-topic="{escape(card["topic"])}">'
             f'<p class="kicker">{escape(status)} / {escape(card["topic"])}</p>'
-            f'<h3>{escape(title)}</h3><p>{escape(transfer)}</p>'
-            f'<details><summary>Acceptance and evidence</summary><p>{escape(check)}</p>'
+            f'<h3>{escape(title)}</h3><p>{escape(summary)}</p>'
+            f'<button type="button" data-pattern-detail aria-haspopup="dialog">Acceptance and evidence &rarr;</button>'
+            f'<template><p>{escape(transfer)}</p><p>{escape(check)}</p>'
             f'<p>{escape(evidence)} · <a href="{escape(source, quote=True)}">Original reference</a></p>'
-            f'<code>{escape(record["id"])}</code></details></article>'
+            f'<code>{escape(record["id"])}</code></template></article>'
         )
     template = (KNOWLEDGE / "reference-template.html").read_text(encoding="utf-8")
     return {"REFERENCE.md": "\n".join(brief) + "\n", "reference.html": template.replace("<!-- REFERENCE CARDS -->", "\n".join(markup))}

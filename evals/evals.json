@@ -318,6 +318,22 @@
         "Records source, usage and alt treatment for the client photo and the generated concept.",
         "Keeps the brief focused on a visitor goal and observable checks. Uses the existing handoff for a small follow-up edit."
       ]
+    },
+    {
+      "id": 20,
+      "prompt": "Apply a product-style page sequence to the living reference with horizontal patterns, optional side details, categorized reviews and a current-year footer.",
+      "expected_output": "Browsable sections and browser evidence for filtering, containment and keyboard interaction.",
+      "files": [],
+      "expectations": [
+        "Keeps categories and supports horizontal touch and button navigation.",
+        "Opens details from the side without growing the page or losing focus.",
+        "Follows browsing with clearly labeled review examples and a dynamic year."
+      ],
+      "assertions": [
+        "Keeps categories and supports horizontal touch and button navigation.",
+        "Opens details from the side without growing the page or losing focus.",
+        "Follows browsing with clearly labeled review examples and a dynamic year."
+      ]
     }
   ]
 }

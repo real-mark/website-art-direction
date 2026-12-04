@@ -1,5 +1,9 @@
 # Change history
 
+## reference-horizontal-browse-and-reviews
+
+- Add horizontal browsing, side details, review categories and a current-year footer.
+
 ## short-design-brief-and-assets
 
 - Add project design record templates and Living Website Reference examples.

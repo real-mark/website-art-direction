@@ -17,6 +17,7 @@
 ## Acceptance and open decisions
 
 - The main action fits within the first screen at the normal test sizes. Allow content to reflow at enlarged text sizes.
-- Check filters, disclosure focus, safe-area clearance, and right-to-left layout in the browser.
+- Check category filters, horizontal browsing, side-panel focus, safe-area clearance, and right-to-left layout in the browser.
+- Follow the patterns with a labeled demo review section. Use verified reviews only if real endorsements are added. Update the footer year from the current date.
 - Physical thumb reach and real Samsung Internet remain open. Keep these device checks separate from Chrome viewport checks.
 - See [the asset manifest](reference-assets.json) for the hero source and display instructions.

@@ -1,0 +1,24 @@
+{
+  "id": "reference-horizontal-browse-and-reviews",
+  "kind": "behavior",
+  "summary": "Add sideways reference browsing and review categories.",
+  "reason": "Make collections easy to browse while keeping the vertical journey short.",
+  "requirements": [
+    "REF-06",
+    "NAV-02",
+    "QA-01",
+    "OPS-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "changes/reference-horizontal-browse-and-reviews.json",
+    "evals/evals.json",
+    "knowledge/reference-brief.md",
+    "knowledge/reference-template.html",
+    "knowledge/reference.html",
+    "references/living-reference.md",
+    "scripts/reference-site.py"
+  ],
+  "verification": "Check rail navigation, filtering, side panel focus and year rendering in Chrome. Run skill and release validation."
+}
