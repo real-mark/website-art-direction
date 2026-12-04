@@ -60,6 +60,8 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | [GOV.UK · opening hierarchy and first scroll](records/reference-gov-uk-opening-hierarchy-and-first-scroll.json) | Mobile phone, Android phone, Tablet portrait, Desktop |
 | [Hacker News · plain public listing with discussion metadata](records/reference-hacker-news-plain-public-listing-with-discussion-metadata.json) | Desktop |
 | [Hers · clinical team evidence structure](records/reference-hers-clinical-team-evidence-structure.json) | No browser profile |
+| [Hims - oversized wordmark ending](records/reference-hims-oversized-wordmark-ending.json) | No browser profile |
+| [Hims - rounded opening and promo strip](records/reference-hims-rounded-opening-and-promo-strip.json) | No browser profile |
 | [IBM · opening hierarchy and first scroll](records/reference-ibm-opening-hierarchy-and-first-scroll.json) | Mobile phone, Android phone, Tablet portrait, Desktop |
 | [IDEO · compact promise with persistent contact route](records/reference-ideo-compact-promise-with-persistent-contact-route.json) | Desktop |
 | [It's Nice That · opening hierarchy and first scroll](records/reference-it-s-nice-that-opening-hierarchy-and-first-scroll.json) | Mobile phone, Android phone, Tablet portrait, Desktop |
@@ -129,6 +131,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | [Dyson - compact direct purchase benefits](records/reference-dyson-compact-direct-purchase-benefits.json) | No browser profile |
 | [Dyson - visible site settings dialog](records/reference-dyson-visible-site-settings-dialog.json) | No browser profile |
 | [GOV.UK accordion with explicit Show and Hide text](records/govuk-accordion-explicit-action.json) | Mobile phone |
+| [Hims - tonal product card row](records/reference-hims-tonal-product-card-row.json) | No browser profile |
 | [Nothing · regional choice without forced redirection](records/reference-nothing-regional-choice-without-forced-redirection.json) | Mobile phone |
 | [Nothing — clear cookie dismissal](records/reference-nothing-cookie-dismissal.json) | No browser profile |
 | [Oura · progressive benefits disclosure](records/reference-oura-progressive-benefits-disclosure.json) | Mobile phone |
@@ -143,6 +146,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | [ASOS · department and search discovery routes](records/reference-asos-department-and-search-discovery-routes.json) | Desktop |
 | [Dyson · separate shopping and ownership paths](records/reference-dyson-separate-shopping-and-ownership-paths.json) | No browser profile |
 | [Gucci · dual handbag taxonomy](records/reference-gucci-dual-handbag-taxonomy.json) | No browser profile |
+| [Hims - nested right navigation drawer](records/reference-hims-nested-right-navigation-drawer.json) | No browser profile |
 | [Nothing — detached product mega menu](records/reference-nothing-detached-product-mega-menu.json) | No browser profile |
 | [Nothing — footer utility hierarchy and language control](records/reference-nothing-utility-footer-language.json) | No browser profile |
 | [OpenRouter · model filter panel and compact listings](records/reference-openrouter-model-filter-panel-and-compact-listings.json) | Mobile phone |
@@ -204,6 +208,10 @@ Direct source means the observation came from that site type. Transfer candidate
 - [Figma Design · feature index at the hero](records/reference-figma-design-feature-index-at-the-hero.json) (Direct source)
 - [Figma Design · opening hierarchy and first scroll](records/reference-figma-design-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [Hers · clinical team evidence structure](records/reference-hers-clinical-team-evidence-structure.json) (Direct source)
+- [Hims - nested right navigation drawer](records/reference-hims-nested-right-navigation-drawer.json) (Direct source)
+- [Hims - oversized wordmark ending](records/reference-hims-oversized-wordmark-ending.json) (Direct source)
+- [Hims - rounded opening and promo strip](records/reference-hims-rounded-opening-and-promo-strip.json) (Direct source)
+- [Hims - tonal product card row](records/reference-hims-tonal-product-card-row.json) (Direct source)
 - [Hims · goal-led intake routing](records/reference-hims-goal-led-intake-routing.json) (Direct source)
 - [Notion AI · opening hierarchy and first scroll](records/reference-notion-ai-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [Oura · opening hierarchy and first scroll](records/reference-oura-opening-hierarchy-and-first-scroll.json) (Direct source)

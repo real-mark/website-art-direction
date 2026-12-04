@@ -1,0 +1,22 @@
+{
+  "id": "hims-screenshot-evidence",
+  "kind": "maintenance",
+  "summary": "Record Hims desktop screenshots and tour findings.",
+  "reason": "Add visual evidence and document reusable drawer and homepage patterns.",
+  "requirements": [
+    "REF-02",
+    "REF-05",
+    "OPS-01"
+  ],
+  "files": [
+    "CHANGELOG.md",
+    "changes/hims-screenshot-evidence.json",
+    "knowledge/CATALOG.md",
+    "knowledge/records/reference-hims-goal-led-intake-routing.json",
+    "knowledge/records/reference-hims-nested-right-navigation-drawer.json",
+    "knowledge/records/reference-hims-oversized-wordmark-ending.json",
+    "knowledge/records/reference-hims-rounded-opening-and-promo-strip.json",
+    "knowledge/records/reference-hims-tonal-product-card-row.json"
+  ],
+  "verification": "Review the five screenshots, regenerate the catalog and run release validation."
+}

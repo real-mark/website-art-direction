@@ -21,6 +21,13 @@
       "basis": "page-text",
       "result": "The published homepage opens with a lead service and offers other service paths grouped by customer goal. This is evidence about information architecture only.",
       "limits": "Published page text and structure only. The browser did not provide verified component behavior for this finding. Visual states, interaction and device coverage remain unverified."
+    },
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "screenshot",
+      "result": "Screenshot 1 shows two lead image tiles followed by four labeled goal cards on the opening desktop screen. Screenshot 3 shows a featured next step and separate treatment and membership routes inside a category drawer.",
+      "limits": "Static desktop states. No assessment, eligibility decision or checkout was exercised."
     }
   ],
   "transfer": "Label pathways by the visitor’s reason for seeking help. Explain what the next step asks for before starting any intake.",

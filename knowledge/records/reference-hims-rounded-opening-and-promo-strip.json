@@ -1,0 +1,40 @@
+{
+  "id": "reference-hims-rounded-opening-and-promo-strip",
+  "title": "Hims - rounded opening and promo strip",
+  "source_url": "https://www.hims.com/",
+  "source_site_category": "landing-page",
+  "applicable_site_categories": {
+    "landing-page": "Use a rounded opening surface and a compact promo strip. Keep a clear route to top tasks. Add a labeled close control for an optional promo."
+  },
+  "chapter": "appearance",
+  "feature": "rounded opening and promo strip",
+  "task": "Recognize the offer and enter a main path",
+  "tags": [
+    "Hims",
+    "telehealth",
+    "benchmarking-pro",
+    "rounded",
+    "opening",
+    "and",
+    "promo",
+    "strip"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "screenshot",
+      "result": "Screenshot 1 shows a warm promo strip behind the rounded upper corners of a white opening surface. The logo, Log in and menu sit inside it. Two large image tiles precede four smaller goal cards.",
+      "limits": "User-supplied desktop stills. Interaction, viewport dimensions and other device profiles were not verified."
+    }
+  ],
+  "user_opinions": [
+    {
+      "date": "2026-12-04",
+      "note": "I prefer a single hero image and a dismissible offer. I saw the offer disappear on scroll and return on the way back."
+    }
+  ],
+  "transfer": "Use a rounded opening surface and a compact promo strip. Keep a clear route to top tasks. Add a labeled close control for an optional promo.",
+  "acceptance": "Check text contrast, focus and opening layout at phone and desktop widths. If the strip is dismissed, check that it stays dismissed for the intended period.",
+  "applications": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "reference-hims-tonal-product-card-row",
+  "title": "Hims - tonal product card row",
+  "source_url": "https://www.hims.com/",
+  "source_site_category": "landing-page",
+  "applicable_site_categories": {
+    "landing-page": "Use consistent lighting, shadows and card backgrounds. Keep item text and prices legible. Put any required recurring charge beside the listed price. Provide a clear way to reach cards beyond the edge."
+  },
+  "chapter": "components",
+  "feature": "tonal product card row",
+  "task": "Scan a row of products and understand the price",
+  "tags": [
+    "Hims",
+    "telehealth",
+    "benchmarking-pro",
+    "tonal",
+    "product",
+    "card",
+    "row"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "screenshot",
+      "result": "Screenshot 4 shows warm rounded cards, isolated products with matching shadows, and the edge of the next card. Names and prices sit along the bottom. Separate membership terms appear below the row.",
+      "limits": "User-supplied desktop stills. Interaction, viewport dimensions and other device profiles were not verified."
+    }
+  ],
+  "user_opinions": [
+    {
+      "date": "2026-12-04",
+      "note": "The product lifted gently and the card surface darkened on hover. I like the shared color and would consider translucent cards."
+    }
+  ],
+  "transfer": "Use consistent lighting, shadows and card backgrounds. Keep item text and prices legible. Put any required recurring charge beside the listed price. Provide a clear way to reach cards beyond the edge.",
+  "acceptance": "Compare three cards at phone and desktop widths. Check swipe, keyboard access and focus. Check text contrast on any translucent surface and honor reduced motion.",
+  "applications": []
+}

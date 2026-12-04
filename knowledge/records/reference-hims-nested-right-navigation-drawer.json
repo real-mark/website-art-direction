@@ -1,0 +1,39 @@
+{
+  "id": "reference-hims-nested-right-navigation-drawer",
+  "title": "Hims - nested right navigation drawer",
+  "source_url": "https://www.hims.com/",
+  "source_site_category": "landing-page",
+  "applicable_site_categories": {
+    "landing-page": "Use a compact category index with one level of detail per view. Keep back and close distinct. Label the next step as an assessment when eligibility is required."
+  },
+  "chapter": "navigation",
+  "feature": "nested right navigation drawer",
+  "task": "Find an area of care or account access",
+  "tags": [
+    "Hims",
+    "telehealth",
+    "benchmarking-pro",
+    "nested",
+    "right",
+    "navigation",
+    "drawer"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "screenshot",
+      "result": "Screenshots 2 and 3 show a white right-side drawer over a dimmed homepage. The first view lists service groups. The next view shows a back arrow, a featured action and separate treatment and membership links. Account, cart and close are visible in both views.",
+      "limits": "User-supplied desktop stills. Interaction, viewport dimensions and other device profiles were not verified."
+    }
+  ],
+  "user_opinions": [
+    {
+      "date": "2026-12-04",
+      "note": "The drawer feels like a table of contents. I could scroll it and liked how quickly I could find a next step."
+    }
+  ],
+  "transfer": "Use a compact category index with one level of detail per view. Keep back and close distinct. Label the next step as an assessment when eligibility is required.",
+  "acceptance": "Open the drawer, enter a category, go back and close it with keyboard and touch. Verify focus recovery and that the page behind the open drawer cannot receive focus.",
+  "applications": []
+}

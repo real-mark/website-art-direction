@@ -1,5 +1,9 @@
 # Change history
 
+## hims-screenshot-evidence
+
+- Record Hims screenshot evidence and tour design preferences.
+
 ## peloton-guided-tour
 
 - Record Peloton screenshot evidence and user design proposals.

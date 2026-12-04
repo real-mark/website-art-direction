@@ -1,0 +1,38 @@
+{
+  "id": "reference-hims-oversized-wordmark-ending",
+  "title": "Hims - oversized wordmark ending",
+  "source_url": "https://www.hims.com/",
+  "source_site_category": "landing-page",
+  "applicable_site_categories": {
+    "landing-page": "Use an oversized wordmark as a decorative ending after useful links. Keep support and policy access easy to find and avoid excessive scroll."
+  },
+  "chapter": "appearance",
+  "feature": "oversized wordmark ending",
+  "task": "Reach the closing brand section",
+  "tags": [
+    "Hims",
+    "telehealth",
+    "benchmarking-pro",
+    "oversized",
+    "wordmark",
+    "ending"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "screenshot",
+      "result": "Screenshot 5 shows a large charcoal wordmark on black with open space around it. The top row still shows the smaller logo, Log in and menu.",
+      "limits": "User-supplied desktop stills. Interaction, viewport dimensions and other device profiles were not verified."
+    }
+  ],
+  "user_opinions": [
+    {
+      "date": "2026-12-04",
+      "note": "The final screen feels like a second hero. I found the page too long on the way there."
+    }
+  ],
+  "transfer": "Use an oversized wordmark as a decorative ending after useful links. Keep support and policy access easy to find and avoid excessive scroll.",
+  "acceptance": "Check that the wordmark fits at narrow widths, creates no horizontal overflow and does not repeat the accessible site name.",
+  "applications": []
+}
