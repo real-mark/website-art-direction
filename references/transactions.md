@@ -1,5 +1,9 @@
 # Booking, ordering and other transactions
 
+## Inline lead capture
+
+When lead capture is the main visitor goal, put the offer and one clear action after the hero promise. Use an inline email field if email is the first step. Offer a direct WhatsApp chat or a separate optional WhatsApp follow-up choice where it serves the brief. Ask only for data the selected path needs. State what happens after submission. Do not treat a chat or inquiry as consent to marketing. Use the actual receiving system and verify receipt before launch. See the [Netflix reference record](../knowledge/records/reference-netflix-inline-hero-signup.json).
+
 ## Choose who confirms the transaction
 
 - **Supported embed first.** For standard ordering, booking or appointments, prefer the installed or selected provider if it supports the necessary rules and staff workflow. For example, use the official GloriaFood button or widget for an eligible restaurant. Verify current official integration instructions, account requirements, market, payment methods, mobile behavior and what staff receive. Use the provider's supported overlay or inline flow. If a payment or login has to open elsewhere, explain the handoff and preserve a way back. Provide a verified fallback such as the provider's direct link or business contact when the widget fails. Avoid sending a customer down two transaction paths after an ambiguous submission.

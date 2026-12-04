@@ -147,6 +147,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | [Dyson · separate shopping and ownership paths](records/reference-dyson-separate-shopping-and-ownership-paths.json) | No browser profile |
 | [Gucci · dual handbag taxonomy](records/reference-gucci-dual-handbag-taxonomy.json) | No browser profile |
 | [Hims - nested right navigation drawer](records/reference-hims-nested-right-navigation-drawer.json) | No browser profile |
+| [Netflix mobile - swipeable category filters](records/reference-netflix-mobile-filter-strip.json) | No browser profile |
 | [Nothing — detached product mega menu](records/reference-nothing-detached-product-mega-menu.json) | No browser profile |
 | [Nothing — footer utility hierarchy and language control](records/reference-nothing-utility-footer-language.json) | No browser profile |
 | [OpenRouter · model filter panel and compact listings](records/reference-openrouter-model-filter-panel-and-compact-listings.json) | Mobile phone |
@@ -177,6 +178,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | [KFC UK - restaurant menu and visit benchmark](records/reference-restaurant-kfc-uk.json) | No browser profile |
 | [McDonald’s US - restaurant menu and visit benchmark](records/reference-restaurant-mcdonald-s-us.json) | No browser profile |
 | [Nando’s UK - restaurant menu and visit benchmark](records/reference-restaurant-nando-s-uk.json) | No browser profile |
+| [Netflix - inline hero signup](records/reference-netflix-inline-hero-signup.json) | No browser profile |
 | [Nothing — category shopping and minimal newsletter](records/reference-nothing-category-shopping-and-newsletter.json) | No browser profile |
 | [Oura transport: task-first journey planner](records/reference-oura-transport-task-first-trip-form.json) | No browser profile |
 | [Peloton - class carousel and member proof](records/reference-peloton-class-carousel-and-member-proof.json) | No browser profile |
@@ -223,6 +225,7 @@ Direct source means the observation came from that site type. Transfer candidate
 - [Hims - rounded opening and promo strip](records/reference-hims-rounded-opening-and-promo-strip.json) (Direct source)
 - [Hims - tonal product card row](records/reference-hims-tonal-product-card-row.json) (Direct source)
 - [Hims · goal-led intake routing](records/reference-hims-goal-led-intake-routing.json) (Direct source)
+- [Netflix - inline hero signup](records/reference-netflix-inline-hero-signup.json) (Direct source)
 - [Notion AI · opening hierarchy and first scroll](records/reference-notion-ai-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [Oura · opening hierarchy and first scroll](records/reference-oura-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [Oura · progressive benefits disclosure](records/reference-oura-progressive-benefits-disclosure.json) (Direct source)
@@ -336,6 +339,7 @@ Direct source means the observation came from that site type. Transfer candidate
 - [Excalidraw · opening hierarchy and first scroll](records/reference-excalidraw-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [GitHub · opening hierarchy and first scroll](records/reference-github-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [Google Fonts · opening hierarchy and first scroll](records/reference-google-fonts-opening-hierarchy-and-first-scroll.json) (Direct source)
+- [Netflix mobile - swipeable category filters](records/reference-netflix-mobile-filter-strip.json) (Direct source)
 - [npm · opening hierarchy and first scroll](records/reference-npm-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [OpenRouter · model filter panel and compact listings](records/reference-openrouter-model-filter-panel-and-compact-listings.json) (Direct source)
 - [OpenStreetMap · opening hierarchy and first scroll](records/reference-openstreetmap-opening-hierarchy-and-first-scroll.json) (Direct source)
@@ -394,5 +398,6 @@ Direct source means the observation came from that site type. Transfer candidate
 
 - [Dyson - visible site settings dialog](records/reference-dyson-visible-site-settings-dialog.json)
 - [GOV.UK accordion with explicit Show and Hide text](records/govuk-accordion-explicit-action.json)
+- [Netflix mobile - swipeable category filters](records/reference-netflix-mobile-filter-strip.json)
 - [USWDS accordion with a compact full-width row](records/uswds-accordion-compact-row.json)
 - [USWDS download button outline on hover](records/uswds-outline-button-hover.json)

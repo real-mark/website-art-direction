@@ -334,6 +334,38 @@
         "Opens details from the side without growing the page or losing focus.",
         "Follows browsing with clearly labeled review examples and a dynamic year."
       ]
+    },
+    {
+      "id": 21,
+      "prompt": "Use the Netflix mobile filter pattern to compact the reference collection controls. Keep the lower navigation and test long labels and keyboard focus.",
+      "expected_output": "A compact filter strip with room for the collection and preserved touch access.",
+      "files": [],
+      "expectations": [
+        "Uses one row of mobile category controls with a visible selection.",
+        "Preserves 48 CSS pixel filter targets and keyboard access to offscreen filters.",
+        "Removes redundant browsing copy and verifies that cards start higher on phone."
+      ],
+      "assertions": [
+        "Uses one row of mobile category controls with a visible selection.",
+        "Preserves 48 CSS pixel filter targets and keyboard access to offscreen filters.",
+        "Removes redundant browsing copy and verifies that cards start higher on phone."
+      ]
+    },
+    {
+      "id": 22,
+      "prompt": "Design a lead-focused homepage inspired by the Netflix signup sequence. The client uses email and WhatsApp. Keep the offer in the hero and explain how staff receive valid leads.",
+      "expected_output": "An inline lead form with a clear next step and separate optional WhatsApp handling.",
+      "files": [],
+      "expectations": [
+        "Puts one inline lead action after the hero offer when lead capture is the main goal.",
+        "Keeps the WhatsApp channel optional and separates marketing permission.",
+        "Checks validation, failure and authoritative receipt."
+      ],
+      "assertions": [
+        "Puts one inline lead action after the hero offer when lead capture is the main goal.",
+        "Keeps the WhatsApp channel optional and separates marketing permission.",
+        "Checks validation, failure and authoritative receipt."
+      ]
     }
   ]
 }

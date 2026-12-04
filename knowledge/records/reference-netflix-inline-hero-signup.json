@@ -1,0 +1,44 @@
+{
+  "id": "reference-netflix-inline-hero-signup",
+  "title": "Netflix - inline hero signup",
+  "source_url": "https://www.netflix.com/",
+  "source_site_category": "landing-page",
+  "applicable_site_categories": {
+    "landing-page": "When sign-up is the main goal, place a short inline form immediately below the hero promise. State what the visitor gets, request only the contact field needed for the chosen channel, and name the next action. Offer WhatsApp separately when useful. Ask for separate, explicit permission for WhatsApp marketing follow-up."
+  },
+  "chapter": "journeys",
+  "feature": "inline signup after the hero promise",
+  "task": "Understand the offer and start signup",
+  "tags": [
+    "Netflix",
+    "lead capture",
+    "email",
+    "WhatsApp",
+    "hero",
+    "signup"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "screenshot",
+      "result": "The supplied desktop hero presents the offer and then an inline email field beside Get Started. Sign In has a separate route.",
+      "limits": "The still image shows placement only. Form validation, submission and touch layout were not tested."
+    },
+    {
+      "date": "2026-12-04",
+      "basis": "page-text",
+      "result": "The public homepage identifies email as the first step to create or restart membership and repeats the action lower on the page.",
+      "limits": "Published page text only. No signup or contact submission was performed."
+    }
+  ],
+  "user_opinions": [
+    {
+      "date": "2026-12-04",
+      "note": "For lead-driven sites, keep the offer and email or WhatsApp action in the hero. Avoid opening an unsolicited offer popup."
+    }
+  ],
+  "transfer": "When sign-up is the main goal, place a short inline form immediately below the hero promise. State what the visitor gets, request only the contact field needed for the chosen channel, and name the next action. Offer WhatsApp separately when useful. Ask for separate, explicit permission for WhatsApp marketing follow-up.",
+  "acceptance": "On phone and desktop, find and use the single primary action after the promise. Test invalid input, submission failure and confirmed delivery in the staff system. Verify that WhatsApp marketing permission remains independent of email or a direct chat.",
+  "applications": []
+}

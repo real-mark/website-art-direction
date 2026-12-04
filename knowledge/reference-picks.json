@@ -68,5 +68,19 @@
     "status": "optional",
     "topic": "hospitality",
     "record": "reference-restaurant-dishoom"
+  },
+  {
+    "id": "compact-mobile-filters",
+    "title": "Compact mobile category filters",
+    "status": "core",
+    "topic": "navigation",
+    "record": "reference-netflix-mobile-filter-strip"
+  },
+  {
+    "id": "inline-hero-signup",
+    "title": "Inline lead capture after the hero promise",
+    "status": "optional",
+    "topic": "commerce",
+    "record": "reference-netflix-inline-hero-signup"
   }
 ]

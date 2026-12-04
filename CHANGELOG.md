@@ -1,5 +1,10 @@
 # Change history
 
+## compact-reference-mobile-filters
+
+- Make mobile category browsing more compact.
+- Record Netflix mobile filters and the inline hero signup pattern.
+
 ## reference-horizontal-browse-and-reviews
 
 - Add horizontal browsing, side details, review categories and a current-year footer.

@@ -1,0 +1,30 @@
+{
+  "id": "reference-netflix-mobile-filter-strip",
+  "title": "Netflix mobile - swipeable category filters",
+  "source_url": "https://help.netflix.com/en/node/575087423404644",
+  "source_site_category": "web-app-saas",
+  "applicable_site_categories": {
+    "cross-category": "Keep frequent navigation in the lower area. Put category choices in one compact horizontal strip near the collection. Keep tap targets large, show the active choice and let keyboard focus reveal choices outside the visible area."
+  },
+  "chapter": "navigation",
+  "feature": "compact mobile category strip",
+  "task": "Find content by category on a phone",
+  "tags": [
+    "Netflix",
+    "mobile",
+    "filters",
+    "horizontal-scroll",
+    "navigation"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "page-text",
+      "result": "Netflix documents swipeable filters at the top of its mobile browsing view and primary destinations in its bottom navigation.",
+      "limits": "Official product documentation. The current app, dimensions and gestures were not independently measured."
+    }
+  ],
+  "transfer": "Keep frequent navigation in the lower area. Put category choices in one compact horizontal strip near the collection. Keep tap targets large, show the active choice and let keyboard focus reveal choices outside the visible area.",
+  "acceptance": "On a narrow phone, keep categories in one row with an active state. Swipe or tab to an offscreen category. Keep primary actions reachable and verify no page overflow.",
+  "applications": []
+}

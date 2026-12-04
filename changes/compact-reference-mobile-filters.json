@@ -1,0 +1,30 @@
+{
+  "id": "compact-reference-mobile-filters",
+  "kind": "behavior",
+  "summary": "Compact mobile filters and record inline lead capture.",
+  "reason": "Preserve mobile screen space and make the primary signup action easy to find.",
+  "requirements": [
+    "REF-06",
+    "NAV-01",
+    "NAV-02",
+    "LEAD-01",
+    "QA-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "SKILL.md",
+    "changes/compact-reference-mobile-filters.json",
+    "evals/evals.json",
+    "knowledge/CATALOG.md",
+    "knowledge/REFERENCE.md",
+    "knowledge/records/reference-netflix-inline-hero-signup.json",
+    "knowledge/records/reference-netflix-mobile-filter-strip.json",
+    "knowledge/reference-picks.json",
+    "knowledge/reference-template.html",
+    "knowledge/reference.html",
+    "references/mobile-navigation.md",
+    "references/transactions.md"
+  ],
+  "verification": "Check one-row mobile filter layout, targets, focus, Arabic and desktop. Validate the skill and release history."
+}
