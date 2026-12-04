@@ -1,5 +1,9 @@
 # Change history
 
+## lower-edge-hero-copy
+
+- Use the Nothing screenshot to refine hero copy placement.
+
 ## hero-fit-and-floating-dock
 
 - Fit the hero to viewport height and float the phone controls.

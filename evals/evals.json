@@ -288,6 +288,20 @@
         "A phone has one floating glass rail with 48 CSS pixel touch targets.",
         "Open settings stay visible above the floating rail and text can reflow without clipping."
       ]
+    },
+    {
+      "id": 18,
+      "prompt": "Use the Nothing reference to place copy and the primary action in a media-led hero while keeping the focal point visible.",
+      "expected_output": "A compact lower-edge composition verified in browser captures.",
+      "files": [],
+      "expectations": [
+        "Wide media hero groups copy and action at the lower start edge and leaves the central subject clear.",
+        "Phone and short screen variants keep the primary action in view and above the dock."
+      ],
+      "assertions": [
+        "Wide media hero groups copy and action at the lower start edge and leaves the central subject clear.",
+        "Phone and short screen variants keep the primary action in view and above the dock."
+      ]
     }
   ]
 }

@@ -4,7 +4,7 @@
   "source_url": "https://nothing.tech/",
   "source_site_category": "e-commerce",
   "applicable_site_categories": {
-    "e-commerce": "Use one dominant product image with a safe area for text. Use original dot details as accents. If you add a static decorative grid, keep it out of the reading order and pointer path."
+    "e-commerce": "Use one dominant image or video. Reserve a safe area at the lower inline-start edge for short copy and one action. Keep that group narrow enough to leave the media focal point readable. Specify a separate crop for narrow screens if needed."
   },
   "chapter": "appearance",
   "feature": "viewport hero and dot grid",
@@ -32,6 +32,13 @@
       "evidence": "live-demonstration",
       "result": "The visitor reports that the hero ends at the viewport boundary and that the dots appear to stay in place while content moves.",
       "limits": "Dot count, purpose and CSS implementation are unknown."
+    },
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "screenshot",
+      "result": "The supplied clear desktop hero shows a full-bleed headphone close-up. The label, heading and Discover button share a low left edge, leaving the upper center and right available for the image.",
+      "limits": "This still frame establishes placement only. Playback, motion, CSS viewport size and other profiles are unverified."
     }
   ],
   "user_opinions": [
@@ -40,7 +47,7 @@
       "note": "I like the breathing room and the retro pixel feel."
     }
   ],
-  "transfer": "Use one dominant product image with a safe area for text. Use original dot details as accents. If you add a static decorative grid, keep it out of the reading order and pointer path.",
-  "acceptance": "Check short and tall viewports and long labels. Verify contrast, crop, usable action placement and no obstruction from the grid.",
+  "transfer": "Use one dominant image or video. Reserve a safe area at the lower inline-start edge for short copy and one action. Keep that group narrow enough to leave the media focal point readable. Specify a separate crop for narrow screens if needed.",
+  "acceptance": "At wide and narrow widths, verify the visual subject remains clear, the lower copy and primary action are readable, and the action fits above any mobile dock. Check a short viewport and long labels.",
   "applications": []
 }

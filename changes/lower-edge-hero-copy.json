@@ -1,0 +1,24 @@
+{
+  "id": "lower-edge-hero-copy",
+  "kind": "behavior",
+  "summary": "Place reference hero copy near the lower edge.",
+  "reason": "Keep the image focal point clear while retaining readable text and a visible action.",
+  "requirements": [
+    "REF-02",
+    "REF-06",
+    "REF-07",
+    "QA-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "changes/lower-edge-hero-copy.json",
+    "evals/evals.json",
+    "knowledge/REFERENCE.md",
+    "knowledge/records/reference-nothing-viewport-hero-dot-grid.json",
+    "knowledge/reference-template.html",
+    "knowledge/reference.html",
+    "references/living-reference.md"
+  ],
+  "verification": "Compare the supplied screenshot with a rendered desktop view. Check hero fit and action visibility across six layouts."
+}
