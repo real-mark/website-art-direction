@@ -1,5 +1,10 @@
 # Change history
 
+## reference-layout-and-preferences
+
+- Put the reference navigation inside the inset hero.
+- Add authored theme defaults and six interface locales.
+
 ## minimal-website-folder-presets
 
 - Add small folder presets for new website builds.

@@ -1,41 +1,81 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Website Reference</title>
+<html lang="en" dir="ltr" data-theme="dark"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light"><meta name="theme-color" content="#141916">
+<title>Website reference</title>
+<script>try{if(localStorage.getItem('reference-theme')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
 <style>
-:root{color-scheme:light;--bg:#f5f1e8;--fg:#222923;--accent:#bddec7;--panel:#fffaf1} *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.55 system-ui,sans-serif} body.dark{color-scheme:dark;--bg:#17231e;--fg:#f4f1e7;--panel:#223329;--accent:#bddec7} a{color:inherit} button,select{font:inherit;color:inherit;min-height:44px;padding:8px 14px;background:var(--panel);border:1px solid currentColor;border-radius:7px}button{cursor:pointer}button[aria-pressed=true],.primary{background:var(--accent);color:#17231e} :focus-visible{outline:3px solid #b45b22;outline-offset:4px} header{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid #78877c;padding:10px max(4vw,14px);display:flex;gap:10px;align-items:center;flex-wrap:wrap}header strong{margin-right:auto} main{max-width:1200px;margin:auto;padding:24px max(4vw,16px) 64px}.hero{border-radius:24px;background:#19352a;color:#f4f1e7;padding:clamp(24px,7vw,90px);background-image:radial-gradient(ellipse at 91% 20%,#446c55 0,transparent 56%)}h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.05;margin:.25em 0}h1{font-size:clamp(3rem,9vw,8.5rem);letter-spacing:-.065em;max-width:9ch}h2{font-size:clamp(2rem,5vw,4rem)}h3{font-size:1.7rem}.hero p{max-width:48ch}.kicker{font-size:.72rem;text-transform:uppercase;font-weight:700;letter-spacing:.14em}.section{margin-top:54px}.filters{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}article{background:var(--panel);border:1px solid #78877c;border-radius:14px;padding:20px;overflow-wrap:anywhere}summary{cursor:pointer;text-decoration:underline}dialog{width:min(480px,calc(100% - 24px));border-radius:16px;padding:20px;background:var(--panel);color:var(--fg);border:1px solid #78877c}dialog::backdrop{background:#101b16af}dialog label{display:grid;gap:5px;margin:12px 0}#drawer{margin:0 0 0 auto;height:100%;max-height:100%}#drawer nav{display:grid;gap:14px}.sample{margin-top:18px;border-radius:12px;padding:18px;background:var(--panel);transition:background .2s}.sample:hover{background:#bddec7;color:#17231e}body[data-motion=reduced] .sample{transition:none}@media(prefers-reduced-motion:reduce){.sample{transition:none}}footer{padding:22px;text-align:center;border-top:1px solid #78877c}
-</style></head><body>
-<header><strong>Website reference</strong><div><label for="language">Language</label> <select id="language"><option value="en">English</option><option value="fr">Français</option></select></label><button data-open="settings">Settings</button><button data-open="drawer">Menu</button></header>
-<main><section class="hero"><p class="kicker" id="label">Living benchmark</p><h1 id="title">The Website Reference</h1><p id="intro">Start with selected design patterns. Open the evidence when a decision needs it.</p><a id="jump" href="#patterns">Browse patterns ↓</a></section>
-<section id="patterns" class="section"><h2>Design patterns</h2><p>Filter by the decision you are making. Open each card for its source and acceptance check. Pattern notes are in English.</p>
-<div class="filters" role="group" aria-label="Filter patterns"><button data-filter="all" aria-pressed="true">All</button><button data-filter="navigation" aria-pressed="false">Navigation</button><button data-filter="accessibility" aria-pressed="false">Accessibility</button><button data-filter="commerce" aria-pressed="false">Commerce</button><button data-filter="appearance" aria-pressed="false">Appearance</button><button data-filter="hospitality" aria-pressed="false">Hospitality</button></div>
-<p id="count" role="status"></p><div class="grid"><!-- REFERENCE CARDS --></div></section>
-<section class="section" id="demos"><h2>Try the interactions</h2><p>Switch the introduction to French in the header. Open Settings to change contrast theme or motion. Open Menu and choose a section.</p><div class="sample">Hover this sample to preview the motion setting.</div></section></main>
-<footer>Website reference library</footer>
-<dialog id="settings" aria-labelledby="settings-title"><form method="dialog"><button aria-label="Close settings">×</button></form><h2 id="settings-title">Settings</h2><label>Theme<select id="theme"><option value="light">Light</option><option value="dark">Dark</option></select></label><label>Motion<select id="motion"><option value="system">Follow device</option><option value="reduced">Reduced</option></select></label></dialog>
-<dialog id="drawer" aria-labelledby="drawer-title"><form method="dialog"><button aria-label="Close menu">×</button></form><h2 id="drawer-title">Menu</h2><nav aria-label="Reference sections"><a href="#patterns">Design patterns</a><a href="#demos">Try the interactions</a></nav></dialog>
+:root{color-scheme:dark;--bg:#141916;--fg:#f4f1e7;--mute:#babfb6;--panel:#1d2621;--line:#546159;--accent:#dcecc3;--focus:#e3ba79}
+:root[data-theme=light]{color-scheme:only light;--bg:#eeeae0;--fg:#202a23;--mute:#4e5a50;--panel:#faf7ef;--line:#9ba89e;--accent:#d4e9c4;--focus:#93481b}
+*{box-sizing:border-box} [hidden]{display:none!important} body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,sans-serif}
+a{color:inherit} button,select{font:inherit;color:inherit;min-height:44px;background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:8px 15px} button{cursor:pointer} :focus-visible{outline:2px solid var(--focus);outline-offset:4px}
+main{padding:clamp(8px,1.5vw,24px)} .hero{position:relative;isolation:isolate;overflow:hidden;border-radius:clamp(18px,3vw,42px);min-height:min(760px,88svh);display:flex;flex-direction:column;justify-content:space-between;color:#fff8e8;color-scheme:dark;background:#252f24}
+.hero::before,.hero::after,.hero-image{position:absolute;inset:0;z-index:-1;width:100%;height:100%}.hero-image{object-fit:cover;object-position:61% center}.hero::after{content:'';background:linear-gradient(0deg,#101711ef,transparent 88%),linear-gradient(90deg,#141b13da,transparent 82%)}
+[dir=rtl] .hero-image,[dir=rtl] .hero::after{transform:scaleX(-1)} .hero :focus-visible{outline-color:#e3ba79}
+.hero header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:clamp(12px,2.7vw,40px);background:linear-gradient(#151c16a6,transparent)} .brand{font-weight:650;text-decoration:none}.controls{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+.glass{background:#17211bb8;border:1px solid #f7efdc65;color:#fff8e8;border-radius:999px;min-height:44px;backdrop-filter:blur(8px)} .glass:hover{background:#314337}
+.language{position:relative;display:inline-flex;align-items:center;margin:0}.language select{max-width:min(135px,32vw);text-overflow:ellipsis}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.hero-copy{padding:48px clamp(22px,7vw,120px) clamp(38px,7vw,108px);max-width:65rem}.kicker{font-size:.73rem;text-transform:uppercase;letter-spacing:.16em;font-weight:700}.hero .kicker{color:#dcecc3}
+h1,h2,h3{line-height:1.05;margin:.2em 0;font-weight:520}h1{font-family:Georgia,serif;font-size:clamp(3rem,8.6vw,8.8rem);letter-spacing:-.065em;max-width:12ch;overflow-wrap:anywhere} [dir=rtl] h1{letter-spacing:normal}
+.hero-copy p:not(.kicker){max-width:42ch}.primary{display:inline-flex;align-items:center;gap:12px;background:#dcecc3;color:#18231a;padding:10px 18px;border-radius:999px;font-weight:650;text-decoration:none;min-height:44px;margin-block-start:10px}
+.section{width:min(100% - 24px,1160px);margin:clamp(46px,7vw,100px) auto}h2{font-size:clamp(2rem,5vw,3.5rem);letter-spacing:-.04em}h3{font-size:1.45rem}.section>p{color:var(--mute)}.filters{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}.filters button[aria-pressed=true]{background:var(--accent);color:#17231e}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}article,.sample{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;overflow-wrap:anywhere}article .kicker{color:var(--mute)}summary{cursor:pointer;text-decoration:underline} dialog{width:min(480px,calc(100% - 24px));max-height:calc(100% - 24px);border-radius:20px;padding:22px;background:var(--panel);color:var(--fg);border:1px solid var(--line)}dialog::backdrop{background:#090e0bc2} .dialog-head{display:flex;justify-content:space-between;align-items:center;gap:12px}dialog label{display:grid;gap:5px;margin:16px 0}#drawer{margin-block:0;margin-inline:auto 0;height:100%;max-height:100%}#drawer nav{display:grid;gap:14px;margin-top:20px}
+.sample{transition:background .2s}.sample:hover,.sample:focus-visible{background:var(--accent);color:#17231e}:root[data-motion=reduced] .sample{transition:none}@media(prefers-reduced-motion:reduce){.sample{transition:none}}
+footer{padding:22px;text-align:center;border-top:1px solid var(--line)}@media(max-width:540px){.hero header{align-items:flex-start;flex-direction:column}.hero{min-height:min(680px,84svh)}.hero-image{object-position:65% center}.hero-copy{padding-top:85px}}
+</style></head>
+<body><main>
+<section class="hero" aria-labelledby="title">
+<img class="hero-image" src="reference-hero.webp" alt="" fetchpriority="high" width="1440" height="810">
+<header><a class="brand" href="#" data-text="brand">Website reference</a><div class="controls">
+<label class="language"><span class="sr" data-text="language">Language</span><select class="glass" id="language">
+<option value="en" lang="en">English</option><option value="fr" lang="fr">Français</option><option value="es" lang="es">Español</option><option value="sw" lang="sw">Kiswahili</option><option value="ar" lang="ar">العربية</option><option value="zh-Hans" lang="zh-Hans">简体中文</option></select></label>
+<button class="glass" data-open="settings" data-text="settings">Settings</button><button class="glass" data-open="drawer" data-text="menu">Menu</button></div></header>
+<div class="hero-copy"><p class="kicker" data-text="eyebrow">The living reference</p><h1 id="title" data-text="title">Design worth reusing.</h1><p data-text="intro">A collection of website patterns, with examples you can try and evidence you can trace.</p><a class="primary" href="#patterns"><span data-text="browse">Browse patterns</span><span aria-hidden="true">↓</span></a></div>
+</section>
+<section id="patterns" class="section"><h2 data-text="patterns">Design patterns</h2><p data-text="description">Filter by the decision you are making. The evidence cards are in English.</p>
+<div class="filters" role="group" data-label="patterns" aria-label="Design patterns">
+<button data-filter="all" data-text="all" aria-pressed="true">All</button><button data-filter="navigation" data-text="navigation" aria-pressed="false">Navigation</button><button data-filter="accessibility" data-text="accessibility" aria-pressed="false">Accessibility</button><button data-filter="commerce" data-text="commerce" aria-pressed="false">Commerce</button><button data-filter="appearance" data-text="appearance" aria-pressed="false">Appearance</button><button data-filter="hospitality" data-text="hospitality" aria-pressed="false">Hospitality</button></div>
+<p id="count" role="status"></p><div class="grid" lang="en" dir="ltr"><!-- REFERENCE CARDS --></div></section>
+<section class="section" id="demos"><h2 data-text="demos">Try the interactions</h2><p data-text="demoDescription">Use Settings to change the theme or reduce motion. Open Menu to jump between sections.</p><div class="sample" tabindex="0" data-text="sample">Hover or focus to preview motion.</div></section></main>
+<footer data-text="brand">Website reference</footer>
+<dialog id="settings" aria-labelledby="settings-title"><div class="dialog-head"><h2 id="settings-title" data-text="settings">Settings</h2><form method="dialog"><button data-label="close" aria-label="Close">×</button></form></div>
+<label><span data-text="theme">Theme</span><select id="theme"><option value="dark" data-text="dark">Dark</option><option value="light" data-text="light">Light</option></select></label>
+<label><span data-text="motion">Motion</span><select id="motion"><option value="system" data-text="system">Follow device</option><option value="reduced" data-text="reduced">Reduced</option></select></label></dialog>
+<dialog id="drawer" aria-labelledby="drawer-title"><div class="dialog-head"><h2 id="drawer-title" data-text="menu">Menu</h2><form method="dialog"><button data-label="close" aria-label="Close">×</button></form></div><nav data-label="menu" aria-label="Menu"><a href="#patterns" data-text="patterns">Design patterns</a><a href="#demos" data-text="demos">Try the interactions</a></nav></dialog>
 <script>
-const select=(id)=>document.getElementById(id);
-document.querySelectorAll('[data-open]').forEach(button=>button.onclick=()=>select(button.dataset.open).showModal());
-select('drawer').querySelectorAll('a').forEach(link=>link.onclick=()=>select('drawer').close());
+const copy={"en":{"brand":"Website reference","language":"Language","settings":"Settings","menu":"Menu","eyebrow":"The living reference","title":"Design worth reusing.","intro":"A collection of website patterns, with examples you can try and evidence you can trace.","browse":"Browse patterns","patterns":"Design patterns","description":"Filter by the decision you are making. The evidence cards are in English.","all":"All","navigation":"Navigation","accessibility":"Accessibility","commerce":"Commerce","appearance":"Appearance","hospitality":"Hospitality","demos":"Try the interactions","demoDescription":"Use Settings to change the theme or reduce motion. Open Menu to jump between sections.","sample":"Hover or focus to preview motion.","theme":"Theme","dark":"Dark","light":"Light","motion":"Motion","system":"Follow device","reduced":"Reduced","close":"Close","count":"{n} patterns"},"fr":{"brand":"Référentiel web","language":"Langue","settings":"Réglages","menu":"Menu","eyebrow":"Un référentiel vivant","title":"Des idées à réutiliser.","intro":"Des modèles de conception web à essayer, avec des sources à consulter.","browse":"Voir les modèles","patterns":"Modèles de conception","description":"Filtrez selon votre besoin. Les fiches de référence sont en anglais.","all":"Tout","navigation":"Navigation","accessibility":"Accessibilité","commerce":"Commerce","appearance":"Apparence","hospitality":"Hôtellerie et restauration","demos":"Essayer les interactions","demoDescription":"Ouvrez les réglages pour changer le thème ou réduire les animations. Utilisez le menu pour accéder aux sections.","sample":"Survolez ou sélectionnez pour voir l’effet.","theme":"Thème","dark":"Sombre","light":"Clair","motion":"Animations","system":"Suivre l’appareil","reduced":"Réduites","close":"Fermer","count":"{n} modèles"},"es":{"brand":"Referencia web","language":"Idioma","settings":"Ajustes","menu":"Menú","eyebrow":"Una referencia en evolución","title":"Diseño que vale la pena reutilizar.","intro":"Patrones de diseño web que puedes probar, con fuentes que puedes consultar.","browse":"Ver patrones","patterns":"Patrones de diseño","description":"Filtra según tu objetivo. Las fichas de referencia están en inglés.","all":"Todos","navigation":"Navegación","accessibility":"Accesibilidad","commerce":"Comercio","appearance":"Apariencia","hospitality":"Hostelería","demos":"Prueba las interacciones","demoDescription":"Abre Ajustes para cambiar el tema o reducir el movimiento. Usa el menú para recorrer las secciones.","sample":"Pasa el cursor o enfoca para ver el efecto.","theme":"Tema","dark":"Oscuro","light":"Claro","motion":"Movimiento","system":"Seguir el dispositivo","reduced":"Reducido","close":"Cerrar","count":"{n} patrones"},"sw":{"brand":"Marejeo ya tovuti","language":"Lugha","settings":"Mipangilio","menu":"Menyu","eyebrow":"Marejeo yanayokua","title":"Miundo inayofaa kutumiwa tena.","intro":"Mifano ya usanifu wa tovuti unayoweza kujaribu, pamoja na vyanzo vya kurejelea.","browse":"Vinjari miundo","patterns":"Miundo ya tovuti","description":"Chuja kulingana na unachotafuta. Kadi za marejeo ziko kwa Kiingereza.","all":"Zote","navigation":"Urambazaji","accessibility":"Ufikivu","commerce":"Biashara","appearance":"Mwonekano","hospitality":"Ukarimu","demos":"Jaribu vidhibiti","demoDescription":"Fungua Mipangilio ili kubadili mandhari au kupunguza uhuishaji. Tumia menyu kufikia sehemu mbalimbali.","sample":"Elekeza kishale au tumia kibodi kuona athari.","theme":"Mandhari","dark":"Nyeusi","light":"Nyepesi","motion":"Uhuishaji","system":"Fuata kifaa","reduced":"Kidogo","close":"Funga","count":"Miundo {n}"},"ar":{"brand":"مرجع تصميم المواقع","language":"اللغة","settings":"الإعدادات","menu":"القائمة","eyebrow":"مرجع متجدد","title":"تصميم يستحق إعادة الاستخدام.","intro":"مجموعة من أنماط تصميم المواقع يمكنك تجربتها والرجوع إلى مصادرها.","browse":"تصفّح الأنماط","patterns":"أنماط التصميم","description":"صفِّ الأنماط حسب حاجتك. بطاقات الأدلة باللغة الإنجليزية.","all":"الكل","navigation":"التنقّل","accessibility":"إمكانية الوصول","commerce":"التجارة","appearance":"المظهر","hospitality":"الضيافة","demos":"جرّب التفاعلات","demoDescription":"افتح الإعدادات لتغيير المظهر أو تقليل الحركة. استخدم القائمة للانتقال بين الأقسام.","sample":"مرّر المؤشر أو انقل التركيز لمعاينة الحركة.","theme":"المظهر","dark":"داكن","light":"فاتح","motion":"الحركة","system":"حسب الجهاز","reduced":"مخفّضة","close":"إغلاق","count":"عدد الأنماط: {n}"},"zh-Hans":{"brand":"网站设计参考","language":"语言","settings":"设置","menu":"菜单","eyebrow":"持续更新的参考","title":"值得复用的设计。","intro":"探索可体验的网站设计模式，并查阅相应的来源。","browse":"浏览模式","patterns":"设计模式","description":"根据当前任务筛选。证据卡片以英文提供。","all":"全部","navigation":"导航","accessibility":"无障碍","commerce":"商务","appearance":"外观","hospitality":"餐饮与住宿","demos":"体验交互","demoDescription":"在设置中切换主题或减少动效。使用菜单跳转到各个部分。","sample":"悬停或聚焦以预览动效。","theme":"主题","dark":"深色","light":"浅色","motion":"动效","system":"跟随设备","reduced":"减少动效","close":"关闭","count":"{n} 种模式"}};
+const get=id=>document.getElementById(id);
+const root=document.documentElement;
+const controls=['language','theme','motion'];
 const filters=[...document.querySelectorAll('[data-filter]')];
 const cards=[...document.querySelectorAll('[data-topic]')];
-for(const filter of filters)filter.onclick=()=>{
+function updateCount(){get('count').textContent=copy[root.lang].count.replace('{n}',new Intl.NumberFormat(root.lang).format(cards.filter(card=>!card.hidden).length))}
+function apply(id,value){
+  if(id==='language'){
+    root.lang=value;
+    root.dir=value==='ar'?'rtl':'ltr';
+    document.title=copy[value].brand;
+    for(const node of document.querySelectorAll('[data-text]'))node.textContent=copy[value][node.dataset.text];
+    for(const node of document.querySelectorAll('[data-label]'))node.setAttribute('aria-label',copy[value][node.dataset.label]);
+    updateCount();
+  }
+  if(id==='theme'){
+    root.dataset.theme=value;
+    document.querySelector('meta[name="theme-color"]').content=value==='light'?'#eeeae0':'#141916';
+  }
+  if(id==='motion')root.dataset.motion=value;
+}
+for(const id of controls){
+  const field=get(id);
+  try{const saved=localStorage.getItem('reference-'+id);if([...field.options].some(option=>option.value===saved))field.value=saved}catch{}
+  apply(id,field.value);
+  field.addEventListener('change',()=>{apply(id,field.value);try{localStorage.setItem('reference-'+id,field.value)}catch{}});
+}
+for(const filter of filters)filter.addEventListener('click',()=>{
   for(const button of filters)button.setAttribute('aria-pressed',String(button===filter));
   for(const card of cards)card.hidden=filter.dataset.filter!=='all'&&card.dataset.topic!==filter.dataset.filter;
-  select('count').textContent=cards.filter(card=>!card.hidden).length+' patterns';
-};
-const copy={en:['Living benchmark','The Website Reference','Start with selected design patterns. Open the evidence when a decision needs it.','Browse patterns ↓'],fr:['Référentiel évolutif','Le référentiel web','Commencez par les principes de conception. Consultez les sources selon vos besoins.','Voir les principes ↓']};
-for(const id of ['language','theme','motion']){
-  const control=select(id);
-  const update=()=>{
-    if(id==='language'){
-      const values=copy[control.value];
-      ['label','title','intro','jump'].forEach((key,index)=>{select(key).textContent=values[index];select(key).lang=control.value});
-    }
-    if(id==='theme')document.body.classList.toggle('dark',control.value==='dark');
-    if(id==='motion')document.body.dataset.motion=control.value;
-  };
-  try{const saved=localStorage.getItem('reference-'+id);if([...control.options].some(o=>o.value===saved))control.value=saved}catch{}
-  update();
-  control.onchange=()=>{update();try{localStorage.setItem('reference-'+id,control.value)}catch{}};
-}
+  updateCount();
+});
+for(const button of document.querySelectorAll('[data-open]'))button.addEventListener('click',()=>get(button.dataset.open).showModal());
+for(const link of get('drawer').querySelectorAll('nav a'))link.addEventListener('click',()=>get('drawer').close());
 </script></body></html>

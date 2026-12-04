@@ -190,6 +190,24 @@
         "Keeps generated preview and release output separate from source, and preserves the existing project layout in the follow-up.",
         "Proceeds with the routine preset without requesting approval for a redundant folder plan."
       ]
+    },
+    {
+      "id": 12,
+      "prompt": "Create a multilingual public website for an international audience. Use the living reference preferences and show what happens on a fresh visit, after changing settings and when switching to Arabic.",
+      "expected_output": "Responsive reference-based settings and language controls with verifiable first-visit, switch and reload behavior.",
+      "files": [],
+      "expectations": [
+        "Shows settings inside the opening composition at phone and desktop widths.",
+        "Uses the authored dark default, restores explicit light choice and preserves reduced motion.",
+        "Exposes language selection without a secondary menu, labels fallback material and supports Arabic direction.",
+        "Distinguishes Chrome emulation checks from real Samsung Internet behavior."
+      ],
+      "assertions": [
+        "Shows settings inside the opening composition at phone and desktop widths.",
+        "Uses the authored dark default, restores explicit light choice and preserves reduced motion.",
+        "Exposes language selection without a secondary menu, labels fallback material and supports Arabic direction.",
+        "Distinguishes Chrome emulation checks from real Samsung Internet behavior."
+      ]
     }
   ]
 }

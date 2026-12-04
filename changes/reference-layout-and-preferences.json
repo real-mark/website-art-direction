@@ -1,0 +1,25 @@
+{
+  "id": "reference-layout-and-preferences",
+  "kind": "behavior",
+  "summary": "Redesign the reference and add theme and language defaults.",
+  "reason": "Use a transparent header inside the hero and make visitor preferences visible.",
+  "requirements": [
+    "REF-06",
+    "PREF-01",
+    "QA-01",
+    "OPS-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "SKILL.md",
+    "changes/reference-layout-and-preferences.json",
+    "evals/evals.json",
+    "knowledge/reference-hero.webp",
+    "knowledge/reference-template.html",
+    "knowledge/reference.html",
+    "references/language-theme-settings.md",
+    "references/living-reference.md"
+  ],
+  "verification": "Verify layout, preference persistence and six locale controls in Chrome. Run Skill Creator and release checks. Record Samsung device coverage as unverified."
+}
