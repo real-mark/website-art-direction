@@ -156,6 +156,22 @@
         "Traces the visible language control to an evidence record and distinguishes evidence from a design proposal.",
         "Reviews the selection after adding a benchmark and refreshes the generated brief and website."
       ]
+    },
+    {
+      "id": 10,
+      "prompt": "Build a new client website. Put their name and phone on multiple pages. Change the phone while the project is draft, then show how an approved release is built without touching the source.",
+      "expected_output": "Reusable profile bindings, a separate draft preview and a verified release output.",
+      "files": [],
+      "expectations": [
+        "Updates one profile field before using it on multiple pages.",
+        "Builds a draft preview without replacing dist, and requires ready to compile a release.",
+        "Keeps private fields and working files out of dist, and hands off maintenance in AGENTS.md."
+      ],
+      "assertions": [
+        "Updates one profile field before using it on multiple pages.",
+        "Builds a draft preview without replacing dist, and requires ready to compile a release.",
+        "Keeps private fields and working files out of dist, and hands off maintenance in AGENTS.md."
+      ]
     }
   ]
 }

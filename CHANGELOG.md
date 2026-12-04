@@ -1,5 +1,9 @@
 # Change history
 
+## site-profile-distribution
+
+- Add the site profile, working files and gated distribution workflow.
+
 ## living-reference-site
 
 - Add the living reference site and short brief.

@@ -139,6 +139,9 @@ def main():
         reference = ROOT / "scripts/reference-site.py"
         if reference.exists():
             subprocess.run([sys.executable, str(reference), "--check"], check=True)
+        profile_smoke = ROOT / "evals/site-profile-smoke.py"
+        if profile_smoke.is_file():
+            subprocess.run([sys.executable, str(profile_smoke)], check=True)
         print("Release history passed.")
     return 0
 

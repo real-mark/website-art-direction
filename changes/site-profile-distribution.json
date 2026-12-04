@@ -1,0 +1,25 @@
+{
+  "id": "site-profile-distribution",
+  "kind": "behavior",
+  "summary": "Add a site profile and separate distribution build.",
+  "reason": "Update repeated client facts once and release the reviewed public output.",
+  "requirements": [
+    "PRJ-02",
+    "OPS-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "SKILL.md",
+    "assets/site-profile/AGENTS.md",
+    "assets/site-profile/Build Distribution.cmd",
+    "assets/site-profile/build-site.py",
+    "assets/site-profile/site-profile.json",
+    "changes/site-profile-distribution.json",
+    "evals/evals.json",
+    "evals/site-profile-smoke.py",
+    "references/site-profile.md",
+    "scripts/release.py"
+  ],
+  "verification": "Run the site profile smoke checks, Skill Creator validation and the release check."
+}

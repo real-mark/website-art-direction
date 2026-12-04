@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "identity": {
+    "name": "",
+    "legalName": "",
+    "siteUrl": "",
+    "tagline": "",
+    "description": "",
+    "about": "",
+    "whatWeDo": ""
+  },
+  "brand": {
+    "logoPath": "",
+    "logoAlt": ""
+  },
+  "location": {
+    "streetAddress": "",
+    "locality": "",
+    "region": "",
+    "postalCode": "",
+    "country": "",
+    "mapUrl": ""
+  },
+  "contact": {
+    "email": "",
+    "phone": "",
+    "phoneUrl": "",
+    "whatsapp": "",
+    "appointmentUrl": "",
+    "pageUrl": "",
+    "actionLabel": ""
+  },
+  "navigation": [],
+  "offerings": [],
+  "extensions": {}
+}
