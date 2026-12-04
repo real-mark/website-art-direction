@@ -1,0 +1,72 @@
+[
+  {
+    "id": "language",
+    "title": "Visible language switching",
+    "status": "core",
+    "topic": "navigation",
+    "record": "reference-oura-transport-persistent-sidebar-and-menu"
+  },
+  {
+    "id": "drawer",
+    "title": "Two-level navigation drawer",
+    "status": "optional",
+    "topic": "navigation",
+    "record": "reference-hims-nested-right-navigation-drawer"
+  },
+  {
+    "id": "mega",
+    "title": "Visual category navigation",
+    "status": "optional",
+    "topic": "navigation",
+    "record": "reference-nothing-detached-product-mega-menu"
+  },
+  {
+    "id": "settings",
+    "title": "Theme and motion preferences",
+    "status": "optional",
+    "topic": "accessibility",
+    "record": "reference-dyson-visible-site-settings-dialog"
+  },
+  {
+    "id": "booking",
+    "title": "Persistent purchase or booking action",
+    "status": "optional",
+    "topic": "commerce",
+    "record": "reference-peloton-row-purchase-bar-and-faq"
+  },
+  {
+    "id": "cards",
+    "title": "Compare from the listing",
+    "status": "optional",
+    "topic": "commerce",
+    "record": "reference-dyson-deals-category-icons-and-card-actions"
+  },
+  {
+    "id": "consent",
+    "title": "Clear consent dismissal",
+    "status": "optional",
+    "topic": "accessibility",
+    "record": "reference-nothing-cookie-dismissal"
+  },
+  {
+    "id": "hero",
+    "title": "Image-led opening",
+    "status": "optional",
+    "topic": "appearance",
+    "record": "reference-nothing-viewport-hero-dot-grid"
+  },
+  {
+    "id": "help",
+    "title": "Chat that leaves controls clear",
+    "status": "optional",
+    "topic": "commerce",
+    "record": "reference-peloton-branded-chat-launcher"
+  },
+  {
+    "id": "restaurant",
+    "title": "Menu and booking paths",
+    "status": "optional",
+    "topic": "hospitality",
+    "record": "reference-restaurant-dishoom"
+  }
+]

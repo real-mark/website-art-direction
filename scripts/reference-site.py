@@ -1,0 +1,52 @@
+"""Build a compact brief and an offline reference site from curated records."""
+import argparse
+import json
+from html import escape
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+KNOWLEDGE = ROOT / "knowledge"
+
+def render():
+    cards = json.loads((KNOWLEDGE / "reference-picks.json").read_text(encoding="utf-8"))
+    if len({card["id"] for card in cards}) != len(cards):
+        raise ValueError("Use one reference card per ID.")
+    brief = ["# Website reference brief", "", "Apply core patterns when their feature exists. Select optional patterns by visitor task.", ""]
+    markup = []
+    for card in cards:
+        record = json.loads((KNOWLEDGE / "records" / (card["record"] + ".json")).read_text(encoding="utf-8"))
+        if card["status"] not in {"core", "optional"}:
+            raise ValueError("Use core or optional.")
+        title = card["title"]
+        status = card["status"]
+        transfer = record["transfer"]
+        check = record["acceptance"]
+        source = record["source_url"]
+        evidence = ", ".join(sorted({item["basis"] for item in record["observations"]}))
+        brief.append(f"- **{title} ({status}, {card['topic']})**. {transfer} Record: `{record['id']}`.")
+        markup.append(
+            f'<article id="pattern-{escape(card["id"])}" data-topic="{escape(card["topic"])}">'
+            f'<p class="kicker">{escape(status)} / {escape(card["topic"])}</p>'
+            f'<h3>{escape(title)}</h3><p>{escape(transfer)}</p>'
+            f'<details><summary>Acceptance and evidence</summary><p>{escape(check)}</p>'
+            f'<p>{escape(evidence)} · <a href="{escape(source, quote=True)}">Original reference</a></p>'
+            f'<code>{escape(record["id"])}</code></details></article>'
+        )
+    template = (KNOWLEDGE / "reference-template.html").read_text(encoding="utf-8")
+    return {"REFERENCE.md": "\n".join(brief) + "\n", "reference.html": template.replace("<!-- REFERENCE CARDS -->", "\n".join(markup))}
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true")
+    args = parser.parse_args()
+    for name, content in render().items():
+        target = KNOWLEDGE / name
+        if args.check:
+            if not target.exists() or target.read_text(encoding="utf-8") != content:
+                parser.exit(1, f"Refresh {name} with scripts/reference-site.py.\n")
+        else:
+            target.write_text(content, encoding="utf-8", newline="\n")
+    print("Reference brief and website are current.")
+
+if __name__ == "__main__":
+    main()

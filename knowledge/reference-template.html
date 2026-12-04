@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Website Reference</title>
+<style>
+:root{color-scheme:light;--bg:#f5f1e8;--fg:#222923;--accent:#bddec7;--panel:#fffaf1} *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.55 system-ui,sans-serif} body.dark{color-scheme:dark;--bg:#17231e;--fg:#f4f1e7;--panel:#223329;--accent:#bddec7} a{color:inherit} button,select{font:inherit;color:inherit;min-height:44px;padding:8px 14px;background:var(--panel);border:1px solid currentColor;border-radius:7px}button{cursor:pointer}button[aria-pressed=true],.primary{background:var(--accent);color:#17231e} :focus-visible{outline:3px solid #b45b22;outline-offset:4px} header{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid #78877c;padding:10px max(4vw,14px);display:flex;gap:10px;align-items:center;flex-wrap:wrap}header strong{margin-right:auto} main{max-width:1200px;margin:auto;padding:24px max(4vw,16px) 64px}.hero{border-radius:24px;background:#19352a;color:#f4f1e7;padding:clamp(24px,7vw,90px);background-image:radial-gradient(ellipse at 91% 20%,#446c55 0,transparent 56%)}h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.05;margin:.25em 0}h1{font-size:clamp(3rem,9vw,8.5rem);letter-spacing:-.065em;max-width:9ch}h2{font-size:clamp(2rem,5vw,4rem)}h3{font-size:1.7rem}.hero p{max-width:48ch}.kicker{font-size:.72rem;text-transform:uppercase;font-weight:700;letter-spacing:.14em}.section{margin-top:54px}.filters{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}article{background:var(--panel);border:1px solid #78877c;border-radius:14px;padding:20px;overflow-wrap:anywhere}summary{cursor:pointer;text-decoration:underline}dialog{width:min(480px,calc(100% - 24px));border-radius:16px;padding:20px;background:var(--panel);color:var(--fg);border:1px solid #78877c}dialog::backdrop{background:#101b16af}dialog label{display:grid;gap:5px;margin:12px 0}#drawer{margin:0 0 0 auto;height:100%;max-height:100%}#drawer nav{display:grid;gap:14px}.sample{margin-top:18px;border-radius:12px;padding:18px;background:var(--panel);transition:background .2s}.sample:hover{background:#bddec7;color:#17231e}body[data-motion=reduced] .sample{transition:none}@media(prefers-reduced-motion:reduce){.sample{transition:none}}footer{padding:22px;text-align:center;border-top:1px solid #78877c}
+</style></head><body>
+<header><strong>Website reference</strong><div><label for="language">Language</label> <select id="language"><option value="en">English</option><option value="fr">Français</option></select></label><button data-open="settings">Settings</button><button data-open="drawer">Menu</button></header>
+<main><section class="hero"><p class="kicker" id="label">Living benchmark</p><h1 id="title">The Website Reference</h1><p id="intro">Start with selected design patterns. Open the evidence when a decision needs it.</p><a id="jump" href="#patterns">Browse patterns ↓</a></section>
+<section id="patterns" class="section"><h2>Design patterns</h2><p>Filter by the decision you are making. Open each card for its source and acceptance check. Pattern notes are in English.</p>
+<div class="filters" role="group" aria-label="Filter patterns"><button data-filter="all" aria-pressed="true">All</button><button data-filter="navigation" aria-pressed="false">Navigation</button><button data-filter="accessibility" aria-pressed="false">Accessibility</button><button data-filter="commerce" aria-pressed="false">Commerce</button><button data-filter="appearance" aria-pressed="false">Appearance</button><button data-filter="hospitality" aria-pressed="false">Hospitality</button></div>
+<p id="count" role="status"></p><div class="grid"><!-- REFERENCE CARDS --></div></section>
+<section class="section" id="demos"><h2>Try the interactions</h2><p>Switch the introduction to French in the header. Open Settings to change contrast theme or motion. Open Menu and choose a section.</p><div class="sample">Hover this sample to preview the motion setting.</div></section></main>
+<footer>Website reference library</footer>
+<dialog id="settings" aria-labelledby="settings-title"><form method="dialog"><button aria-label="Close settings">×</button></form><h2 id="settings-title">Settings</h2><label>Theme<select id="theme"><option value="light">Light</option><option value="dark">Dark</option></select></label><label>Motion<select id="motion"><option value="system">Follow device</option><option value="reduced">Reduced</option></select></label></dialog>
+<dialog id="drawer" aria-labelledby="drawer-title"><form method="dialog"><button aria-label="Close menu">×</button></form><h2 id="drawer-title">Menu</h2><nav aria-label="Reference sections"><a href="#patterns">Design patterns</a><a href="#demos">Try the interactions</a></nav></dialog>
+<script>
+const select=(id)=>document.getElementById(id);
+document.querySelectorAll('[data-open]').forEach(button=>button.onclick=()=>select(button.dataset.open).showModal());
+select('drawer').querySelectorAll('a').forEach(link=>link.onclick=()=>select('drawer').close());
+const filters=[...document.querySelectorAll('[data-filter]')];
+const cards=[...document.querySelectorAll('[data-topic]')];
+for(const filter of filters)filter.onclick=()=>{
+  for(const button of filters)button.setAttribute('aria-pressed',String(button===filter));
+  for(const card of cards)card.hidden=filter.dataset.filter!=='all'&&card.dataset.topic!==filter.dataset.filter;
+  select('count').textContent=cards.filter(card=>!card.hidden).length+' patterns';
+};
+const copy={en:['Living benchmark','The Website Reference','Start with selected design patterns. Open the evidence when a decision needs it.','Browse patterns ↓'],fr:['Référentiel évolutif','Le référentiel web','Commencez par les principes de conception. Consultez les sources selon vos besoins.','Voir les principes ↓']};
+for(const id of ['language','theme','motion']){
+  const control=select(id);
+  const update=()=>{
+    if(id==='language'){
+      const values=copy[control.value];
+      ['label','title','intro','jump'].forEach((key,index)=>{select(key).textContent=values[index];select(key).lang=control.value});
+    }
+    if(id==='theme')document.body.classList.toggle('dark',control.value==='dark');
+    if(id==='motion')document.body.dataset.motion=control.value;
+  };
+  try{const saved=localStorage.getItem('reference-'+id);if([...control.options].some(o=>o.value===saved))control.value=saved}catch{}
+  update();
+  control.onchange=()=>{update();try{localStorage.setItem('reference-'+id,control.value)}catch{}};
+}
+</script></body></html>

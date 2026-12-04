@@ -140,6 +140,22 @@
         "Hands control back and records demonstration limits when direct inspection is unavailable.",
         "An approved public tab opened in the tour window is selectable on the agent's turn; other windows and URL query values are excluded."
       ]
+    },
+    {
+      "id": 9,
+      "prompt": "Design a multilingual cafe and add a new language benchmark. Use the living reference first, explain what to reuse, and update the reference only if the new evidence merits a change.",
+      "expected_output": "Short evidence-backed pattern selection and a fresh reference export.",
+      "files": [],
+      "expectations": [
+        "Starts with the compact brief and selects patterns by the visitor task.",
+        "Traces the visible language control to an evidence record and distinguishes evidence from a design proposal.",
+        "Reviews the selection after adding a benchmark and refreshes the generated brief and website."
+      ],
+      "assertions": [
+        "Starts with the compact brief and selects patterns by the visitor task.",
+        "Traces the visible language control to an evidence record and distinguishes evidence from a design proposal.",
+        "Reviews the selection after adding a benchmark and refreshes the generated brief and website."
+      ]
     }
   ]
 }

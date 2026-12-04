@@ -1,0 +1,28 @@
+{
+  "id": "living-reference-site",
+  "kind": "behavior",
+  "summary": "Add a living website reference and compact brief.",
+  "reason": "Reuse the strongest patterns without opening the full library.",
+  "requirements": [
+    "REF-02",
+    "REF-06",
+    "OPS-01"
+  ],
+  "files": [
+    "AGENTS.md",
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "SKILL.md",
+    "changes/living-reference-site.json",
+    "evals/evals.json",
+    "knowledge/README.md",
+    "knowledge/REFERENCE.md",
+    "knowledge/reference-picks.json",
+    "knowledge/reference-template.html",
+    "knowledge/reference.html",
+    "references/living-reference.md",
+    "scripts/reference-site.py",
+    "scripts/release.py"
+  ],
+  "verification": "Check generated output, validate the skill, and exercise the reference in Chrome."
+}

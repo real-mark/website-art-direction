@@ -136,6 +136,9 @@ def main():
         library = ROOT / "scripts/benchmark-library.py"
         if library.is_file():
             subprocess.run([sys.executable, str(library), "check"], check=True)
+        reference = ROOT / "scripts/reference-site.py"
+        if reference.exists():
+            subprocess.run([sys.executable, str(reference), "--check"], check=True)
         print("Release history passed.")
     return 0
 

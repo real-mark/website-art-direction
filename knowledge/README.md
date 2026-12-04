@@ -1,6 +1,6 @@
 # Website benchmark library
 
-Browse the [curated reference shelves](collections/README.md) to find sites by primary website type and industry. Open the [generated table of contents](CATALOG.md). Use its chapters and profile column to find evidence. The source records carry the detailed observations.
+Start with the [website reference brief](REFERENCE.md) or [interactive reference site](reference.html). Browse the [curated reference shelves](collections/README.md) to find sites by primary website type and industry. Open the [generated table of contents](CATALOG.md). Use its chapters and profile column to find evidence. The source records carry the detailed observations.
 
 - Run `python scripts/benchmark-library.py search mega menu --chapter navigation --profile android`.
 - Run `python scripts/benchmark-library.py show <id> --profile tablet` to load only tablet observations and application results.

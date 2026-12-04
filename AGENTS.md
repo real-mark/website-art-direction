@@ -14,4 +14,6 @@ Keep work files and generated archives outside this repository. Keep private eva
 On Windows, double-click [push-to-github.cmd](scripts/push-to-github.cmd) after you configure the GitHub upstream. The launcher checks the committed change history before it pushes. Push release tags separately.
 
 
+For every benchmark change, review the selections in the [living reference](references/living-reference.md) and run python scripts/reference-site.py. Record a changed selection or why the new evidence stays in the library. Include any changed generated files in the change record.
+
 For a library-only change, update the existing observation or add a distinct record. Run python scripts/benchmark-library.py catalog, then run python scripts/benchmark-library.py check. Use a maintenance change record unless the workflow or behavior changes.

@@ -1,5 +1,10 @@
 # Change history
 
+## living-reference-site
+
+- Add the living reference site and short brief.
+- Check that both outputs match the selected evidence at release.
+
 ## restaurant-reference-benchmark
 
 - Add ten restaurant reference observations used for The Address Restaurant.
