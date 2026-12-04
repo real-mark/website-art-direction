@@ -1,5 +1,10 @@
 # Change history
 
+## reference-settings-theme-tokens
+
+- Replace the motion dropdown with direct choices.
+- Add theme swipe and central color tokens.
+
 ## thumb-first-mobile-navigation
 
 - Move reference phone navigation to a lower rail and document the standard.

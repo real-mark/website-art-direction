@@ -1,0 +1,23 @@
+{
+  "id": "reference-settings-theme-tokens",
+  "kind": "behavior",
+  "summary": "Refine reference preferences and centralize colors.",
+  "reason": "Remove browser-colored motion options and make the theme control direct and consistent.",
+  "requirements": [
+    "PREF-01",
+    "PREF-02",
+    "PREF-03",
+    "QA-01",
+    "OPS-01"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "changes/reference-settings-theme-tokens.json",
+    "evals/evals.json",
+    "knowledge/reference-template.html",
+    "knowledge/reference.html",
+    "references/language-theme-settings.md"
+  ],
+  "verification": "Check desktop and touch preference interactions, theme palette and reduced motion in Chrome. Run release validation."
+}

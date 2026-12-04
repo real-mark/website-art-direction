@@ -256,6 +256,22 @@
         "Targets are at least 48 CSS pixels and overlays and focus are usable with the lower rail.",
         "Desktop keeps its original locations. Mobile and desktop run the same tasks."
       ]
+    },
+    {
+      "id": 16,
+      "prompt": "Polish the reference settings controls so motion is a direct selection, theme supports tap and swipe, and changing the theme recolors the interface consistently.",
+      "expected_output": "Direct settings controls and browser evidence for touch, keyboard, persistence and theme styling.",
+      "files": [],
+      "expectations": [
+        "Shows clear device and reduce-motion choices without a native popup.",
+        "Supports theme tap, horizontal swipe and keyboard across both reading directions.",
+        "Uses the root palette for component and selected-state colors and honors device reduced motion."
+      ],
+      "assertions": [
+        "Shows clear device and reduce-motion choices without a native popup.",
+        "Supports theme tap, horizontal swipe and keyboard across both reading directions.",
+        "Uses the root palette for component and selected-state colors and honors device reduced motion."
+      ]
     }
   ]
 }
