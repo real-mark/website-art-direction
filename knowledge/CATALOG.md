@@ -125,6 +125,8 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | Record | Profiles with evidence |
 | --- | --- |
 | [ASOS Women ? horizontal discovery rails](records/reference-asos-women-horizontal-discovery-rails.json) | Desktop |
+| [Dyson - compact direct purchase benefits](records/reference-dyson-compact-direct-purchase-benefits.json) | No browser profile |
+| [Dyson - visible site settings dialog](records/reference-dyson-visible-site-settings-dialog.json) | No browser profile |
 | [GOV.UK accordion with explicit Show and Hide text](records/govuk-accordion-explicit-action.json) | Mobile phone |
 | [Nothing · regional choice without forced redirection](records/reference-nothing-regional-choice-without-forced-redirection.json) | Mobile phone |
 | [Nothing — clear cookie dismissal](records/reference-nothing-cookie-dismissal.json) | No browser profile |
@@ -151,6 +153,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | Record | Profiles with evidence |
 | --- | --- |
 | [Astro Docs fixed header during scroll](records/astro-docs-fixed-header.json) | Mobile phone, Android phone, Tablet portrait, Desktop |
+| [Dyson - assistant launcher and subtle hover](records/reference-dyson-assistant-launcher-and-subtle-hover.json) | No browser profile |
 | [Nothing — scroll direction header](records/reference-nothing-scroll-direction-header.json) | No browser profile |
 | [USWDS download button outline on hover](records/uswds-outline-button-hover.json) | Desktop |
 | [VanMoof S6 ? Rounded scroll-linked video](records/reference-vanmoof-s6-rounded-scroll-linked-video.json) | No browser profile |
@@ -159,6 +162,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 
 | Record | Profiles with evidence |
 | --- | --- |
+| [Dyson - deals category icons and card actions](records/reference-dyson-deals-category-icons-and-card-actions.json) | No browser profile |
 | [Hims · goal-led intake routing](records/reference-hims-goal-led-intake-routing.json) | No browser profile |
 | [Nothing — category shopping and minimal newsletter](records/reference-nothing-category-shopping-and-newsletter.json) | No browser profile |
 | [Oura transport: task-first journey planner](records/reference-oura-transport-task-first-trip-form.json) | No browser profile |
@@ -212,6 +216,10 @@ Direct source means the observation came from that site type. Transfer candidate
 - [ASOS Women ? image-led mega menu](records/reference-asos-women-image-led-mega-menu.json) (Direct source)
 - [ASOS Women ? text action on campaign imagery](records/reference-asos-women-campaign-image-text-action.json) (Direct source)
 - [ASOS · department and search discovery routes](records/reference-asos-department-and-search-discovery-routes.json) (Direct source)
+- [Dyson - assistant launcher and subtle hover](records/reference-dyson-assistant-launcher-and-subtle-hover.json) (Direct source)
+- [Dyson - compact direct purchase benefits](records/reference-dyson-compact-direct-purchase-benefits.json) (Direct source)
+- [Dyson - deals category icons and card actions](records/reference-dyson-deals-category-icons-and-card-actions.json) (Direct source)
+- [Dyson - visible site settings dialog](records/reference-dyson-visible-site-settings-dialog.json) (Direct source)
 - [Dyson · opening hierarchy and first scroll](records/reference-dyson-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [Dyson · separate shopping and ownership paths](records/reference-dyson-separate-shopping-and-ownership-paths.json) (Direct source)
 - [Gucci · dual handbag taxonomy](records/reference-gucci-dual-handbag-taxonomy.json) (Direct source)
@@ -346,6 +354,7 @@ Direct source means the observation came from that site type. Transfer candidate
 
 ### Cross-category patterns
 
+- [Dyson - visible site settings dialog](records/reference-dyson-visible-site-settings-dialog.json)
 - [GOV.UK accordion with explicit Show and Hide text](records/govuk-accordion-explicit-action.json)
 - [USWDS accordion with a compact full-width row](records/uswds-accordion-compact-row.json)
 - [USWDS download button outline on hover](records/uswds-outline-button-hover.json)

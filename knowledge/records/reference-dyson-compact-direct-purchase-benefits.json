@@ -1,0 +1,38 @@
+{
+  "id": "reference-dyson-compact-direct-purchase-benefits",
+  "title": "Dyson - compact direct purchase benefits",
+  "source_url": "https://www.dyson.com/deals",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Group short purchase benefits near the shopping decision. Use a compact row at wide widths. Show terms and use only benefits that apply to the visitor's store."
+  },
+  "chapter": "components",
+  "feature": "compact direct purchase benefits",
+  "task": "Understand the benefits of buying direct",
+  "tags": [
+    "Dyson",
+    "benchmarking-pro",
+    "compact",
+    "direct",
+    "purchase",
+    "benefits"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "live-demonstration",
+      "result": "The tour describes a compact horizontal row of restrained benefit cards and suggests moving accessory browsing below the main products.",
+      "limits": "User-led desktop tour. No screenshot or independent interaction check. The site settings dialog is a proposal."
+    },
+    {
+      "date": "2026-12-04",
+      "basis": "page-text",
+      "result": "The US deals page lists financing, free shipping, price matching and a money-back guarantee.",
+      "limits": "Public US copy. Layout and purchase behavior were not tested."
+    }
+  ],
+  "transfer": "Group short purchase benefits near the shopping decision. Use a compact row at wide widths. Show terms and use only benefits that apply to the visitor's store.",
+  "acceptance": "Check that all benefit labels and terms are readable at narrow widths and that they follow the selected region.",
+  "applications": []
+}

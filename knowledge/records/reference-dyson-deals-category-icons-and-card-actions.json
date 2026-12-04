@@ -1,0 +1,40 @@
+{
+  "id": "reference-dyson-deals-category-icons-and-card-actions",
+  "title": "Dyson - deals category icons and card actions",
+  "source_url": "https://www.dyson.com/deals",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Keep category icons simple and labeled. Show price and decisive specifications on the card. Offer a direct cart action for items that need no further choices. Keep details available."
+  },
+  "chapter": "journeys",
+  "feature": "deals category icons and card actions",
+  "task": "Find an offer and decide whether to buy",
+  "tags": [
+    "Dyson",
+    "benchmarking-pro",
+    "deals",
+    "category",
+    "icons",
+    "and",
+    "card",
+    "actions"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "live-demonstration",
+      "result": "The tour describes labeled category icons, with up to three objects in the all-deals icon, and cards with an immediate cart action and a secondary details route.",
+      "limits": "User-led desktop tour. No screenshot or independent interaction check. The site settings dialog is a proposal."
+    },
+    {
+      "date": "2026-12-04",
+      "basis": "page-text",
+      "result": "The public deals page lists active and previous prices, brief specifications and ratings.",
+      "limits": "Public US copy. Layout and purchase behavior were not tested."
+    }
+  ],
+  "transfer": "Keep category icons simple and labeled. Show price and decisive specifications on the card. Offer a direct cart action for items that need no further choices. Keep details available.",
+  "acceptance": "Find a category and compare two cards. Check that required options precede cart addition and that availability is clear.",
+  "applications": []
+}

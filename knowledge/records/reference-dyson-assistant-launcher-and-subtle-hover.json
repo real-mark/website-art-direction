@@ -1,0 +1,33 @@
+{
+  "id": "reference-dyson-assistant-launcher-and-subtle-hover",
+  "title": "Dyson - assistant launcher and subtle hover",
+  "source_url": "https://www.dyson.com/en",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "e-commerce": "Give help a labeled launcher with brief motion. Use a clear outline for hover and visible keyboard focus. Keep it clear of checkout actions."
+  },
+  "chapter": "motion",
+  "feature": "assistant launcher and subtle hover",
+  "task": "Find help and identify interactive items",
+  "tags": [
+    "Dyson",
+    "benchmarking-pro",
+    "assistant",
+    "launcher",
+    "and",
+    "subtle",
+    "hover"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "live-demonstration",
+      "result": "The tour describes a distinct animated assistant launcher in the lower right and a restrained outline on hover.",
+      "limits": "User-led desktop tour. No screenshot or independent interaction check. The site settings dialog is a proposal."
+    }
+  ],
+  "transfer": "Give help a labeled launcher with brief motion. Use a clear outline for hover and visible keyboard focus. Keep it clear of checkout actions.",
+  "acceptance": "Check touch, keyboard and reduced motion. Confirm that the launcher does not cover any purchase action.",
+  "applications": []
+}

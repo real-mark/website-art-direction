@@ -1,5 +1,9 @@
 # Change history
 
+## dyson-guided-tour
+
+- Record Dyson shopping patterns and the site settings design proposal.
+
 ## nothing-guided-tour
 
 - Record the Nothing desktop tour, screenshot evidence, and transfer checks.

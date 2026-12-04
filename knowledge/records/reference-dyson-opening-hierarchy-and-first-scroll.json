@@ -38,9 +38,22 @@
         "heading_top_css_px": 160,
         "scroll_css_px": 755
       }
+    },
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "live-demonstration",
+      "result": "The user saw a horizontal product row immediately after the hero.",
+      "limits": "User-led desktop tour. Layout and interactions were not independently checked."
     }
   ],
   "transfer": "Give the first shopping section a product or collection role that makes the next browsing choice clear.",
   "acceptance": "Given the opening page is visible at the target width, when the visitor scans and scrolls once, then the opening hierarchy remains clear and the next major section has a recognizable heading.",
-  "applications": []
+  "applications": [],
+  "user_opinions": [
+    {
+      "date": "2026-12-04",
+      "note": "I prefer a flagship or bestseller hero followed by products. Show accessories farther down in a horizontal row."
+    }
+  ]
 }

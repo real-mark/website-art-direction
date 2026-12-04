@@ -1,0 +1,32 @@
+{
+  "id": "reference-dyson-visible-site-settings-dialog",
+  "title": "Dyson - visible site settings dialog",
+  "source_url": "https://www.dyson.com/en",
+  "source_site_category": "e-commerce",
+  "applicable_site_categories": {
+    "cross-category": "Consider one visible Settings button during design. When applicable, offer theme, language and motion in a compact dialog. Respect the device's reduced-motion preference on first visit. Remember explicit choices. Keep language switching easy to find on multilingual sites."
+  },
+  "chapter": "components",
+  "feature": "visible site settings dialog",
+  "task": "Change appearance motion or language",
+  "tags": [
+    "Dyson",
+    "benchmarking-pro",
+    "visible",
+    "site",
+    "settings",
+    "dialog"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "live-demonstration",
+      "result": "Subtle Dyson hover effects prompted a user proposal for a visible settings button and a closeable panel for theme, language and motion. The user prefers a dark starting theme, English where appropriate, and the full motion experience for visitors without a reduced-motion preference.",
+      "limits": "User-led desktop tour. No screenshot or independent interaction check. The site settings dialog is a proposal."
+    }
+  ],
+  "transfer": "Consider one visible Settings button during design. When applicable, offer theme, language and motion in a compact dialog. Respect the device's reduced-motion preference on first visit. Remember explicit choices. Keep language switching easy to find on multilingual sites.",
+  "acceptance": "Open Settings by keyboard. Check the named close button and Escape. Restore focus to Settings. Reload and verify saved preferences. Verify reduced motion on first visit when the system requests it.",
+  "applications": []
+}

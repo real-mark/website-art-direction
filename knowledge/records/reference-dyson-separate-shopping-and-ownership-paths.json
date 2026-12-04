@@ -21,9 +21,22 @@
       "basis": "page-text",
       "result": "The published navigation provides distinct links for refurbished products, store finding, business customers, product registration and contact.",
       "limits": "Published page text and structure only. The browser did not provide verified component behavior for this finding. Visual states, interaction and device coverage remain unverified."
+    },
+    {
+      "date": "2026-12-04",
+      "basis": "user-demonstrated",
+      "evidence": "live-demonstration",
+      "result": "The user found the utility row and footer dense. Public US page text confirms links for store finding, business, registration and contact.",
+      "limits": "User-led desktop tour. Layout and interactions were not independently checked."
     }
   ],
   "transfer": "Keep service and ownership tasks findable without forcing existing customers through a shopping category.",
   "acceptance": "Given a customer already owns the product, when they open the main navigation, then they can find registration or support separately from product shopping.",
-  "applications": []
+  "applications": [],
+  "user_opinions": [
+    {
+      "date": "2026-12-04",
+      "note": "Put secondary utility links behind a clear control. Keep region easy to find on global stores because it changes the catalog."
+    }
+  ]
 }

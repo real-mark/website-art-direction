@@ -1,0 +1,23 @@
+{
+  "id": "dyson-guided-tour",
+  "kind": "maintenance",
+  "summary": "Record the Dyson guided tour and site settings proposal.",
+  "reason": "Preserve shopping observations and the cross-category settings preference.",
+  "requirements": [
+    "REF-02",
+    "REF-05",
+    "OPS-01"
+  ],
+  "files": [
+    "CHANGELOG.md",
+    "changes/dyson-guided-tour.json",
+    "knowledge/CATALOG.md",
+    "knowledge/records/reference-dyson-assistant-launcher-and-subtle-hover.json",
+    "knowledge/records/reference-dyson-compact-direct-purchase-benefits.json",
+    "knowledge/records/reference-dyson-deals-category-icons-and-card-actions.json",
+    "knowledge/records/reference-dyson-opening-hierarchy-and-first-scroll.json",
+    "knowledge/records/reference-dyson-separate-shopping-and-ownership-paths.json",
+    "knowledge/records/reference-dyson-visible-site-settings-dialog.json"
+  ],
+  "verification": "Check the public US page text, regenerate the catalog and run release validation."
+}
