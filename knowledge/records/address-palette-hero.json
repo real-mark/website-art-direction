@@ -1,0 +1,35 @@
+{
+  "id": "address-palette-hero",
+  "title": "The Address Restaurant — Palette-led hero composition",
+  "source_url": "https://reference-website.markmukundane.workers.dev/#pattern-palette-hero",
+  "source_site_category": "hospitality-booking",
+  "applicable_site_categories": {
+    "hospitality-booking": "Compose the hero to express the feeling of the visit. Use a single scene and reserve negative space for navigation, headline and action before generating either theme. Limit the subject group to a compact region, match wall, clothing and lighting to the approved palette, and reference the real product and venue where relevant. Create a wide and portrait composition for each theme. Keep the upper wall clear and crop incidental floor. Use a thin dark-theme desktop outline and a borderless light-theme frame."
+  },
+  "chapter": "appearance",
+  "feature": "Palette-led hero composition",
+  "task": "Switch Light and Dark at phone, tablet and desktop widths",
+  "tags": [
+    "The Address Restaurant",
+    "restaurant",
+    "palette-hero"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-06",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "viewport": [
+        1440,
+        900
+      ],
+      "browser": "Chromium",
+      "result": "The Address implementation was inspected in Chromium. Light hero with an open neutral wall, a family on the right and a meal based on the supplied menu photo.",
+      "limits": "Local preview and browser viewport evidence. Real-device behavior and live booking receipt remain unverified."
+    }
+  ],
+  "transfer": "Compose the hero to express the feeling of the visit. Use a single scene and reserve negative space for navigation, headline and action before generating either theme. Limit the subject group to a compact region, match wall, clothing and lighting to the approved palette, and reference the real product and venue where relevant. Create a wide and portrait composition for each theme. Keep the upper wall clear and crop incidental floor. Use a thin dark-theme desktop outline and a borderless light-theme frame.",
+  "acceptance": "Switch Light and Dark at phone, tablet and desktop widths. Verify the subject and product stay in frame and below the desktop controls. Check that the quiet area makes the text readable. Check the rounded desktop frame and the full-bleed phone hero.",
+  "applications": []
+}

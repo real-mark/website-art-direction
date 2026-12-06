@@ -1,0 +1,35 @@
+{
+  "id": "address-restaurant-flow",
+  "title": "The Address Restaurant — Localized restaurant browsing and booking",
+  "source_url": "https://reference-website.markmukundane.workers.dev/#pattern-restaurant-flow",
+  "source_site_category": "hospitality-booking",
+  "applicable_site_categories": {
+    "hospitality-booking": "Use verified menu entries, prices and matched photos from the business. Keep the menu and booking paths distinct, and keep core actions within thumb reach. Use the Reference language, theme and motion controls. Test Arabic right-to-left browsing and a themed booking chooser. If the reservation service is unavailable, label the flow as a preview."
+  },
+  "chapter": "journeys",
+  "feature": "Localized restaurant browsing and booking",
+  "task": "Search a dish, try a typo, switch category and open its details",
+  "tags": [
+    "The Address Restaurant",
+    "restaurant",
+    "restaurant-flow"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-06",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "viewport": [
+        1440,
+        900
+      ],
+      "browser": "Chromium",
+      "result": "Search a dish, try a typo, switch category and open its details. Switch language and replay the journey. Confirm exact prices against the owner source. Test staff receipt before enabling real bookings.",
+      "limits": "Local preview and browser viewport evidence. Real-device behavior and live booking receipt remain unverified."
+    }
+  ],
+  "transfer": "Use verified menu entries, prices and matched photos from the business. Keep the menu and booking paths distinct, and keep core actions within thumb reach. Use the Reference language, theme and motion controls. Test Arabic right-to-left browsing and a themed booking chooser. If the reservation service is unavailable, label the flow as a preview.",
+  "acceptance": "Search a dish, try a typo, switch category and open its details. Switch language and replay the journey. Confirm exact prices against the owner source. Test staff receipt before enabling real bookings.",
+  "applications": []
+}

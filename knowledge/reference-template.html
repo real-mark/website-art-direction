@@ -5,33 +5,62 @@
 <title>Website reference</title>
 <script>try{if(localStorage.getItem('reference-theme')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
 <style>
-:root{color-scheme:dark;accent-color:var(--accent);--bg:#141916;--fg:#f4f1e7;--mute:#babfb6;--panel:#1d2621;--line:#546159;--accent:#dcecc3;--focus:#e3ba79;--accent-ink:#17231e;--image-ink:#fff8e8;--image-base:#252f24;--image-fade:#101711ef;--image-shade:#141b13da;--header-fade:#151c16a6;--glass:#17211bb8;--glass-line:#f7efdc65;--glass-hover:#314337;--image-focus:#e3ba79;--menu-veil:#090e0bc2;--shadow:#0008;--rail:#18221eee;--rail-line:#67736a;--error-surface:#412b26;--error-text:#ffe1d5;--error-line:#efa78e}
-:root[data-theme=light]{color-scheme:only light;accent-color:var(--accent);--bg:#eeeae0;--fg:#202a23;--mute:#4e5a50;--panel:#faf7ef;--line:#9ba89e;--accent:#d4e9c4;--focus:#93481b;--accent-ink:#263628;--image-ink:#fdf4e2;--image-base:#3a4a35;--image-fade:#182419e8;--image-shade:#263325d9;--header-fade:#223224a6;--glass:#314732dc;--glass-line:#eef4d875;--glass-hover:#486246;--image-focus:#ffe0a8;--menu-veil:#263126a8;--shadow:#27382d53;--rail:#304332f5;--rail-line:#7f9878;--error-surface:#fff1e7;--error-text:#602d24;--error-line:#b05643}
+/* The Luxe swatches are the source for both themes and their control states. */
+:root{
+  --palette-mocha:#322d29;--palette-wine:#72383d;--palette-taupe:#ac9c8d;
+  --palette-sand:#d1c7bd;--palette-grey:#d9d9d9;--palette-cream:#efe9e1;
+  color-scheme:dark;accent-color:var(--accent);
+  --hero-art:url("reference-hero-mocha.webp");--hero-frame-line:color-mix(in srgb,var(--palette-sand) 58%,transparent);
+  --bg:var(--palette-mocha);--fg:var(--palette-cream);--mute:var(--palette-sand);
+  --panel:color-mix(in srgb,var(--palette-mocha) 90%,var(--palette-taupe));
+  --line:color-mix(in srgb,var(--palette-mocha) 35%,var(--palette-taupe));
+  --accent:var(--palette-sand);--accent-ink:var(--palette-mocha);--focus:var(--palette-sand);
+  --image-ink:var(--fg);--image-base:var(--bg);--image-focus:var(--focus);
+  --glass:var(--panel);--glass-line:var(--line);--glass-hover:var(--palette-wine);
+  --rail:var(--palette-mocha);--rail-line:var(--line);
+  --menu-veil:color-mix(in srgb,var(--palette-mocha) 75%,transparent);
+  --shadow:color-mix(in srgb,var(--palette-mocha) 65%,transparent);
+  --error-surface:var(--palette-wine);--error-text:var(--palette-cream);--error-line:var(--palette-taupe);
+  --inverse-surface:var(--palette-cream);--inverse-ink:var(--palette-mocha);
+}
+:root[data-theme=light]{
+  color-scheme:light;
+  color-scheme:only light;
+  --hero-art:url("reference-hero-cream.webp");--hero-frame-line:var(--palette-taupe);
+  --bg:var(--palette-cream);--fg:var(--palette-mocha);
+  --mute:color-mix(in srgb,var(--palette-mocha) 76%,var(--palette-taupe));
+  --panel:color-mix(in srgb,var(--palette-cream) 78%,var(--palette-grey));
+  --line:color-mix(in srgb,var(--palette-taupe) 75%,var(--palette-mocha));
+  --accent:var(--palette-sand);--accent-ink:var(--palette-mocha);--focus:var(--palette-wine);
+  --glass-hover:var(--palette-sand);--rail:var(--palette-cream);
+  --error-surface:var(--palette-sand);--error-text:var(--palette-wine);--error-line:var(--palette-wine);
+  --inverse-surface:var(--palette-wine);--inverse-ink:var(--palette-cream);
+}
 *{box-sizing:border-box} [hidden]{display:none!important} body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,sans-serif}
 a{color:inherit} button,select{font:inherit;color:inherit;min-height:44px;background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:8px 15px} button{cursor:pointer} :focus-visible{outline:2px solid var(--focus);outline-offset:4px}
-main{--frame:0px;--hero-height:100vh;padding:var(--frame)} @supports(height:100svh){main{--hero-height:100svh}} .hero{position:relative;isolation:isolate;overflow:hidden;min-height:calc(var(--hero-height) - var(--frame) * 2);display:flex;flex-direction:column;justify-content:space-between;color:var(--image-ink);color-scheme:dark;background:var(--image-base)}
-.hero::before,.hero::after,.hero-image{position:absolute;inset:0;z-index:-1;width:100%;height:100%}.hero-image{object-fit:cover;object-position:61% center}.hero::after{content:'';background:linear-gradient(0deg,var(--image-fade),transparent 88%),linear-gradient(90deg,var(--image-shade),transparent 82%)}
-[dir=rtl] .hero-image,[dir=rtl] .hero::after{transform:scaleX(-1)} .hero :focus-visible{outline-color:var(--image-focus)}
-.hero header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:clamp(12px,min(2.7vw,4svh),40px);background:linear-gradient(var(--header-fade),transparent)} .brand{font-weight:520;font-size:.9rem;text-decoration:none}.controls{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
-.glass{background:var(--glass);border:1px solid var(--glass-line);color:var(--image-ink);border-radius:999px;min-height:44px;backdrop-filter:blur(8px)} .glass:hover{background:var(--glass-hover)}
+main{--frame:0px;--hero-height:100vh;padding:var(--frame)} @supports(height:100svh){main{--hero-height:100svh}} .hero{position:relative;isolation:isolate;overflow:hidden;min-height:calc(var(--hero-height) - var(--frame) * 2);display:flex;flex-direction:column;justify-content:space-between;color:var(--image-ink);color-scheme:inherit;background:var(--image-base)}
+.hero-image{position:absolute;inset:0;z-index:-1;width:100%;height:100%}.hero-image{background:var(--hero-art) 61% center/cover no-repeat}
+[dir=rtl] .hero-image{transform:scaleX(-1)} .hero :focus-visible{outline-color:var(--image-focus)}
+.hero header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:clamp(12px,min(2.7vw,4svh),40px)} .brand{font-weight:520;font-size:.9rem;text-decoration:none}.controls{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+.glass{background:var(--glass);border:1px solid var(--glass-line);color:var(--image-ink);border-radius:999px;min-height:44px;backdrop-filter:blur(8px)}
 .language{position:relative;display:inline-flex;align-items:center;margin:0}.language select{max-width:min(135px,32vw);text-overflow:ellipsis}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.hero-copy{padding:clamp(12px,3svh,38px) clamp(22px,7vw,120px) clamp(20px,7svh,88px);max-width:65rem}.kicker{font-size:.73rem;text-transform:uppercase;letter-spacing:.16em;font-weight:700}.hero .kicker{color:var(--accent)}
+.hero-copy{padding:clamp(12px,3svh,38px) clamp(22px,7vw,120px) clamp(20px,7svh,88px);max-width:65rem}.kicker{font-size:.73rem;text-transform:uppercase;letter-spacing:.16em;font-weight:700}.hero .kicker{color:var(--image-ink)}
 h1,h2,h3{line-height:1.05;margin:.2em 0;font-weight:520}h1{font-family:Georgia,serif;font-size:clamp(2.25rem,min(8.6vw,14svh),8.8rem);letter-spacing:-.065em;max-width:12ch;overflow-wrap:anywhere} [dir=rtl] h1{letter-spacing:normal}
 .hero-copy p:not(.kicker){max-width:42ch;margin-block:clamp(6px,1.5svh,16px)} .hero-copy .kicker{margin-block:0 clamp(6px,1.5svh,16px)}.primary{display:inline-flex;align-items:center;gap:12px;background:var(--accent);color:var(--accent-ink);padding:10px 18px;border-radius:999px;font-weight:650;text-decoration:none;min-height:44px;margin-block-start:10px}
 .section{width:min(100% - 24px,1160px);margin:clamp(46px,7vw,100px) auto}h2{font-size:clamp(2rem,5vw,3.5rem);letter-spacing:-.04em}h3{font-size:1.45rem}.section>p{color:var(--mute)}.filters{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}.filters button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
 article{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;overflow-wrap:anywhere}article .kicker{color:var(--mute)}summary{cursor:pointer;text-decoration:underline} dialog{width:min(480px,calc(100% - 24px));max-height:calc(100% - 24px);border-radius:20px;padding:22px;background:var(--panel);color:var(--fg);border:1px solid var(--line)}dialog::backdrop{background:var(--menu-veil)} .dialog-head{display:flex;justify-content:space-between;align-items:center;gap:12px}dialog label{display:grid;gap:5px;margin:16px 0}#drawer{margin-block:0;margin-inline:auto 0;height:100%;max-height:100%}#drawer nav{display:grid;gap:14px;margin-top:20px}
 
-footer{padding:22px;text-align:center;border-top:1px solid var(--line)}@media(max-width:540px){.hero header{align-items:flex-start;flex-direction:column}.hero-image{object-position:65% center}}
+footer{padding:22px;text-align:center;border-top:1px solid var(--line)}@media(max-width:540px){.hero header{align-items:flex-start;flex-direction:column}.hero-image{background-position:65% center}}
 @media (min-width:1200px) and (hover:hover) and (pointer:fine){
   main{--frame:clamp(12px,1.5vw,24px)}
-  .hero{border-radius:clamp(18px,3vw,42px)}
+  .hero{border:1px solid var(--hero-frame-line);border-radius:clamp(18px,3vw,42px)}
 }
 @media (max-width:1199px), (hover:none), (pointer:coarse){
   .hero header{padding-top:max(clamp(12px,min(2.7vw,4svh),40px),calc(env(safe-area-inset-top,0px) + 12px));padding-left:max(clamp(12px,2.7vw,40px),calc(env(safe-area-inset-left,0px) + 12px));padding-right:max(clamp(12px,2.7vw,40px),calc(env(safe-area-inset-right,0px) + 12px))}
   .hero-copy{padding-bottom:max(clamp(38px,7vw,108px),calc(env(safe-area-inset-bottom,0px) + 18px));padding-left:max(clamp(22px,7vw,120px),calc(env(safe-area-inset-left,0px) + 18px));padding-right:max(clamp(22px,7vw,120px),calc(env(safe-area-inset-right,0px) + 18px))}
 }
 .disclosure-trigger{display:flex;align-items:center;gap:7px;max-width:100%;overflow-wrap:anywhere}
-.disclosure-trigger .arrow,.filters button{transition:transform .19s ease,background-color .19s ease}
+.disclosure-trigger .arrow{transition:transform .19s ease}
 .disclosure-trigger[aria-expanded=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 .arrow{width:8px;height:8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg)} .disclosure-trigger[aria-expanded=true] .arrow{transform:translateY(2px) rotate(225deg)}
 .controls,.hero header,.hero-copy{min-width:0}.controls{max-width:100%}.hero-copy p,.brand,summary,footer{overflow-wrap:anywhere}
@@ -40,7 +69,7 @@ footer{padding:22px;text-align:center;border-top:1px solid var(--line)}@media(ma
 .flyout h2{font:700 .92rem/1.35 system-ui,sans-serif;letter-spacing:normal;margin:0 0 6px;padding:5px 4px}
 .language-options{display:grid;gap:3px}
 .language-options button{display:flex;align-items:center;justify-content:space-between;text-align:start;border:0;border-radius:9px;padding:7px 10px;background:transparent}
-.language-options button:hover,.language-options button:focus-visible{background:color-mix(in srgb,var(--accent) 18%,var(--panel))}
+.language-options button:focus-visible{background:color-mix(in srgb,var(--accent) 18%,var(--panel))}
 .language-options button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);font-weight:650}
 .language-options button[aria-pressed=true]::after{content:'✓';margin-inline-start:8px}
 .flyout fieldset{padding:0;border:0;margin:0;min-inline-size:0}.flyout legend{padding:0 4px;font-size:.78rem;color:var(--mute);font-weight:650;margin-block:3px 6px}
@@ -71,7 +100,7 @@ footer{padding:22px;text-align:center;border-top:1px solid var(--line)}@media(ma
   .controls::before{content:'';position:absolute;inset:0;z-index:-1;border:1px solid var(--rail-line);border-radius:22px;background:var(--rail);box-shadow:0 8px 28px var(--shadow);pointer-events:none}
   @supports(backdrop-filter:blur(8px)){.controls::before{background:color-mix(in srgb,var(--rail) 76%,transparent);backdrop-filter:blur(12px) saturate(135%)}}
   .controls>.glass[aria-expanded=false],.controls>[data-open=drawer]{border-color:transparent;background:transparent;backdrop-filter:none}
-  .controls>.glass:hover,.controls>.glass:focus-visible{background:var(--glass-hover)}
+  .controls>.glass:focus-visible{background:var(--glass-hover)}
   .controls>.glass{width:100%;min-width:0;min-height:48px;padding:6px 4px;justify-content:center;text-align:center;font-size:.80rem;line-height:1.3;overflow-wrap:anywhere}
   .controls>.glass .arrow{flex:none;width:6px;height:6px}
   .controls>.disclosure-trigger .arrow{transform:translateY(2px) rotate(225deg)}
@@ -93,26 +122,19 @@ footer{padding:22px;text-align:center;border-top:1px solid var(--line)}@media(ma
   .hero-copy h1{font-size:clamp(2.6rem,min(5.6vw,10svh),6rem);max-width:14ch}
   .hero-copy p:not(.kicker){max-width:36ch}
 }
-.rail-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}.rail-heading p{margin:0;color:var(--mute)} .rail-tools{display:flex;gap:6px;justify-content:flex-end;margin-block:0 8px}.rail-tools button{min-inline-size:48px;min-block-size:48px;padding:6px 12px}.rail-tools button:disabled{opacity:.45;cursor:default}
-.card-rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(82%,320px);gap:12px;overflow-x:auto;scroll-snap-type:inline mandatory;overscroll-behavior-inline:contain;padding:4px 4px 14px;scrollbar-color:var(--line) transparent}.card-rail article{min-inline-size:0;scroll-snap-align:start}.card-rail h3{margin-block:.35em}.pattern-card{display:flex;flex-direction:column;align-items:flex-start}.pattern-card p:not(.kicker){margin-block:4px 16px}.pattern-card button{margin-block-start:auto;min-height:48px;text-align:start}.review-card{min-block-size:150px}
+.rail-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}.rail-heading p{margin:0;color:var(--mute)}
+.card-rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(82%,320px);gap:12px;overflow-x:auto;overscroll-behavior-inline:contain;padding:4px 4px 14px;scrollbar-color:var(--line) transparent}.card-rail article{min-inline-size:0;}.card-rail h3{margin-block:.35em}.pattern-card{display:flex;flex-direction:column;align-items:flex-start}.pattern-card p:not(.kicker){margin-block:4px 16px}.pattern-card button{margin-block-start:auto;min-height:48px;text-align:start}.review-card{min-block-size:150px}
 #pattern-detail{inline-size:min(480px,calc(100% - 16px));block-size:100%;max-block-size:100%;margin-block:0;margin-inline:auto 0;border-radius:20px 0 0 20px;overflow:auto;padding-block-end:max(22px,env(safe-area-inset-bottom,0px));animation:detail-enter .2s ease-out both}
 [dir=rtl] #pattern-detail{border-radius:0 20px 20px 0;--detail-offset:-20px}
 @keyframes detail-enter{from{transform:translateX(var(--detail-offset,20px));opacity:.5}to{transform:translateX(0);opacity:1}}
 :root[data-motion=reduced] #pattern-detail{animation:none}@media(prefers-reduced-motion:reduce){#pattern-detail{animation:none}}
-[dir=rtl] .rail-tools .direction{display:inline-block;transform:scaleX(-1)}
 @media(max-width:699px){
   #patterns,#reviews{position:relative}
-  #patterns>h2,#reviews>h2{min-block-size:48px;padding-inline-end:104px;display:flex;align-items:center}
+  #patterns>h2,#reviews>h2{min-block-size:48px;display:flex;align-items:center}
   #patterns>p,#reviews>p{font-size:.86rem;margin-block:4px 8px}
-  #patterns .rail-tools,#reviews .rail-tools{position:absolute;inset-block-start:0;inset-inline-end:0;margin:0;gap:2px}
-  .rail-tools button{background:transparent;border-color:transparent}
-  .rail-tools button:not(:disabled):hover{background:var(--panel);border-color:var(--line)}
-  .rail-heading #count{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-  .filters{flex-wrap:nowrap;gap:4px;overflow-x:auto;overscroll-behavior-inline:contain;scrollbar-width:thin;scrollbar-color:var(--line) transparent;margin:0 0 8px;padding-inline:4px;padding-block:2px}
-  .filters button{flex:0 0 auto;min-width:48px;min-height:48px;padding:0 1px;border:0;border-radius:10px;background:transparent;font-size:.85rem;white-space:nowrap}
-  .filters button span{display:block;padding:5px 9px;border-radius:7px}
-  .filters button[aria-pressed=true]{background:transparent;color:var(--fg)}
-  .filters button[aria-pressed=true] span{background:var(--accent);color:var(--accent-ink)}
+  .rail-heading #count{font-size:.8rem}
+  .filters{flex-wrap:nowrap;gap:4px;overflow-x:auto;overscroll-behavior-inline:contain;scrollbar-width:none;margin:0 0 8px;padding-inline:4px;padding-block:2px}
+  .filters::-webkit-scrollbar{display:none}
   .filters button:focus-visible{outline-offset:-2px}
 }
  .hero-lead{max-width:39rem;margin-block-start:8px}.lead-options{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;margin-block-start:5px}
@@ -120,12 +142,12 @@ footer{padding:22px;text-align:center;border-top:1px solid var(--line)}@media(ma
 .contact-switch input:checked~.switch-track::after{inset-inline-start:14px;background:var(--accent)}.contact-switch input:checked~.switch-email,.contact-switch input:not(:checked)~.switch-phone{font-weight:700}.contact-switch input:focus-visible~.switch-track{outline:2px solid var(--image-focus);outline-offset:3px}
 :root[data-motion=reduced] .switch-track::after{transition:none}@media(prefers-reduced-motion:reduce){.switch-track::after{transition:none}}
 .lead-field{display:flex;align-items:center;min-width:0;max-width:32rem;padding:2px;background:var(--glass);border:1px solid var(--glass-line);border-radius:12px}.lead-field:focus-within{border-color:var(--image-focus)}.lead-field input{flex:1 1 0;min-width:0;min-height:44px;padding:6px 9px;font:inherit;font-size:1rem;color:var(--image-ink);background:transparent;border:0;border-radius:9px}.lead-field input::placeholder{color:var(--image-ink);opacity:.84}
-.lead-action{display:grid;place-items:center;flex:0 0 44px;width:44px;min-height:44px;padding:0;border:0;border-radius:9px;background:var(--accent);color:var(--accent-ink)}.lead-action:hover{filter:brightness(1.06)}.lead-action svg{width:19px;height:19px}[dir=rtl] .lead-action svg{transform:scaleX(-1)}
+.lead-action{display:grid;place-items:center;flex:0 0 44px;width:44px;min-height:44px;padding:0;border:1px solid var(--inverse-surface);border-radius:9px;background:var(--inverse-surface);color:var(--inverse-ink)}.lead-action svg{width:19px;height:19px}[dir=rtl] .lead-action svg{transform:scaleX(-1)}
 .lead-consent{display:inline-flex;align-items:center;gap:6px;min-block-size:44px;padding-block:3px;font-size:.75rem;line-height:1.3;cursor:pointer}.lead-consent input{width:16px;height:16px;margin:0;flex:none;accent-color:var(--accent)}
 .hero-copy .hero-lead p{font-size:.77rem;margin-block:5px;max-width:none}.browse-link{display:inline-flex;align-items:center;min-height:44px;font-size:.87rem;text-underline-offset:3px}#lead-result a{display:inline-flex;align-items:center;min-height:44px}
 @media(max-height:550px) and (min-width:600px){.hero-copy{padding-block-start:8px}.browse-link{min-height:36px}}
-.card-rail.scrubbable{scrollbar-width:none}.card-rail.scrubbable::-webkit-scrollbar{display:none}.card-rail.scrubbing{scroll-snap-type:none}
-.rail-scrubber{display:flex;align-items:center;max-width:180px;margin-inline:auto;margin-block-start:0;min-height:44px}
+.card-rail.scrubbable{scrollbar-width:none}.card-rail.scrubbable::-webkit-scrollbar{display:none}
+.rail-scrubber{display:flex;align-items:center;inline-size:min(70%,340px);margin-inline:auto;min-height:44px;flex:none}
 .rail-scrubber input{appearance:none;width:100%;height:44px;margin:0;background:transparent;color:var(--accent-ink);cursor:ew-resize}
 .rail-scrubber input::-webkit-slider-runnable-track{height:4px;border-radius:99px;background:var(--line)}
 .rail-scrubber input::-moz-range-track{height:4px;border-radius:99px;background:var(--line)}
@@ -137,7 +159,7 @@ footer{padding:22px;text-align:center;border-top:1px solid var(--line)}@media(ma
 .hero-content .browse-link{flex:none;gap:6px;padding-inline:8px;min-height:44px;margin-block-end:clamp(16px,4svh,50px);margin-inline-end:calc(clamp(16px,3vw,56px) + var(--hero-help-clearance,0px));color:var(--image-ink);text-decoration:none}
 .browse-link svg{inline-size:17px;block-size:17px;transition:transform .18s ease}
 .browse-link:focus-visible span{text-decoration:underline}
-@media(hover:hover){.browse-link:hover span{text-decoration:underline}.browse-link:hover svg{transform:translateY(3px)}}
+
 :root[data-motion=reduced] .browse-link svg{transition:none;transform:none}
 @media(prefers-reduced-motion:reduce){.browse-link svg{transition:none!important;transform:none!important}}
 @media(max-width:699px),(max-width:950px) and (max-height:550px) and (pointer:coarse){
@@ -154,28 +176,310 @@ footer{padding:22px;text-align:center;border-top:1px solid var(--line)}@media(ma
 .hero-copy .lead-error{display:flex;align-items:flex-start;gap:6px;width:fit-content;max-width:100%;margin-block:5px 0;padding:4px 8px;border-inline-start:2px solid var(--error-line);border-radius:5px;background:var(--error-surface);color:var(--error-text);font-size:.79rem;line-height:1.4}
 .lead-error:empty{margin:0;padding:0;border:0}
 .lead-error:not(:empty)::before{content:'!';font-weight:750}
+
+/* Screen-sized sections can grow for longer copy, zoom and larger text. */
+.section{
+  box-sizing:border-box;
+  min-block-size:var(--hero-height);
+  margin-block:0;
+  padding-block:clamp(24px,5svh,64px);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+@media(max-width:699px),(max-width:950px) and (max-height:550px) and (pointer:coarse){
+  /* Section height and the browser's snapport use the same visible viewport. */
+  @supports(height:100dvh){main{--hero-height:100dvh}}
+  html{scroll-snap-type:block mandatory;scroll-padding-block-end:0}
+  body{padding-block-end:0}
+  .hero,.section{scroll-snap-align:start;scroll-snap-stop:always}
+  .hero{overflow:clip}
+  .section{padding-block-end:calc(var(--thumb-rail) + 12px)}
+  .card-rail{padding-block-end:4px}
+  .card-rail article{padding:clamp(12px,4vw,20px);min-block-size:0}
+  .card-rail .pattern-card p:not(.kicker){margin-block-end:10px}
+  .rail-scrubber{position:sticky;inset-block-end:calc(var(--thumb-rail) + 8px);z-index:1;background:var(--bg);border-radius:999px}
+  .section footer{margin-block-start:12px;padding:8px 0 0;font-size:.8rem}
+  html:has(#lead-contact:focus),html[data-search-editing],html[data-motion=reduced]{scroll-snap-type:none}
+}
+@media(max-width:699px) and (max-height:560px),(max-width:950px) and (max-height:550px) and (pointer:coarse){
+  html{scroll-snap-type:block proximity}
+  .hero,.section{scroll-snap-stop:normal}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-snap-type:none}}
+
+html[data-page-moving]{scroll-snap-type:none}
+
+/* Keep content and touch targets out of reported display cutouts. */
+:root{--safe-top:env(safe-area-inset-top,0px)}
+.hero header{padding-block-start:calc(var(--safe-top) + clamp(12px,min(2.7vw,4svh),40px))}
+.section{padding-block-start:calc(var(--safe-top) + clamp(24px,5svh,64px))}
+.card-rail{scroll-snap-type:inline proximity}
+.card-rail article{scroll-snap-align:center}
+
+/* Collection search sits between the heading and the category filters. */
+.collection-search{display:flex;align-items:center;gap:10px;margin-block:8px 12px;padding-inline:14px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--mute)}
+.collection-search:focus-within{outline:2px solid var(--focus);outline-offset:2px}
+.collection-search svg{flex:none;width:19px;height:19px}
+.collection-search input{width:100%;min-width:0;min-height:48px;border:0;background:transparent;color:var(--fg);font:inherit;outline:none}
+.collection-search input::placeholder{color:var(--mute)}
+.collection-search input:focus-visible{outline:none}
+#pattern-search-feedback{margin:0;min-inline-size:0;color:var(--mute);font-size:.8rem}
+.rail-heading{justify-content:flex-start;min-block-size:1.5rem}
+.rail-heading #count{flex:none}
+.rail-scrubber[data-inactive]{visibility:hidden}
+/* Give non-hero sections a clear start, with footer utilities at the end. */
+.section-footer{margin-block-start:auto;padding:12px 0 0;text-align:start}
+.section-footer p{margin:2px 0 0;text-align:center;color:var(--mute);font-size:.8rem}
+.footer-links{display:flex;justify-content:safe center;gap:4px;overflow-x:auto;overscroll-behavior-inline:contain;padding:0 4px 2px;margin-inline:-4px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+/* The actual button or link owns the visible pill and the whole hit area. */
+.filters button,.footer-links a{
+  flex:none;display:inline-flex;align-items:center;justify-content:center;
+  min-inline-size:32px;min-block-size:32px;padding:3px 8px;border:1px solid var(--line);
+  border-radius:999px;background:transparent;color:var(--fg);
+  font-size:.8rem;line-height:1.35;text-decoration:none;white-space:nowrap;
+}
+.filters button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.filters button:focus-visible,.footer-links a:focus-visible{outline-offset:-2px}
+@media(max-width:699px),(pointer:coarse){
+  .filters button,.footer-links a{min-inline-size:34px;min-block-size:34px;padding-inline:9px}
+}
+@media(max-width:699px),(max-width:950px) and (max-height:550px) and (pointer:coarse){
+  .section{justify-content:flex-start;padding-block-start:calc(var(--safe-top) + clamp(18px,3svh,28px))}
+  .section>h2{margin-block:0;line-height:1.2}
+  .section>.filters,.collection-toolbar>.filters{margin-block:clamp(6px,1.4svh,13px) clamp(8px,1.8svh,16px)}
+  .section>.card-rail{grid-auto-columns:min(88%,360px)}
+  #reviews>.card-rail{margin-block-start:clamp(2px,1.2svh,10px)}
+  #reviews>.rail-scrubber{margin-block-start:clamp(2px,1.4svh,12px)}
+  .section .section-footer{margin-block-start:auto;padding-block-start:10px}
+  .card-rail{scroll-snap-type:inline mandatory}
+}
+/* Shared field and focus tokens apply across hero and content surfaces. */
+:root{--field-surface:var(--panel);--field-ink:var(--fg);--field-muted:var(--mute);--field-edge:var(--line);--field-focus:var(--focus);}
+.collection-search,.lead-field{background:var(--field-surface);color:var(--field-ink);border:1px solid var(--field-edge)}
+.collection-search svg,.collection-search input::placeholder,.lead-field input::placeholder{color:var(--field-muted);opacity:1}
+.collection-search input,.lead-field input{color:var(--field-ink);caret-color:var(--field-ink)}
+.collection-search:focus-within,.lead-field:has(input:focus-visible){outline:2px solid var(--field-focus);outline-offset:2px}
+.lead-field:has([aria-invalid=true]){border-color:var(--error-line)}
+:root[data-motion=reduced] *, :root[data-motion=reduced] *::before, :root[data-motion=reduced] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* Fit desktop section controls and content in one view when space permits. */
+@media(min-width:700px) and (pointer:fine){
+  .section{padding-block:calc(var(--safe-top) + clamp(18px,3.5vh,34px)) clamp(18px,3.5vh,34px)}
+  .section h2{font-size:clamp(2rem,3.7vw,3rem);line-height:1.14;margin-block:0 6px}
+  .section>p{margin-block:0 10px}
+  .collection-search input{min-block-size:40px}
+  .section .filters{gap:4px;margin:0}
+  .section .card-rail{padding-block:4px 6px}
+  .section .card-rail article{padding:clamp(12px,2vw,20px)}
+  .section .kicker{margin:0 0 5px}
+  .section .card-rail h3{font-size:1.25rem;line-height:1.2}
+  .section .card-rail p:not(.kicker){margin-block:4px 10px;line-height:1.45}
+  .section .pattern-card button{min-height:38px;padding:3px 10px;font-size:.85rem}
+  .section .rail-scrubber,.section .rail-scrubber input{min-height:40px;height:40px}
+}
+@media(min-width:700px) and (min-height:520px) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  html:not([data-motion=reduced],[data-search-editing]):not(:has(#lead-contact:focus)){
+    scroll-snap-type:block proximity;
+  }
+  .hero,.section{scroll-snap-align:start}
+  .hero{scroll-margin-block-start:var(--frame)}
+}
+/* Use the theme's inverse colors without adding a second outline. */
+:root{--press-time:140ms;--press-ease:cubic-bezier(.2,.65,.3,1)}
+.controls .glass[aria-expanded=true]{
+  background:var(--inverse-surface);color:var(--inverse-ink);border-color:var(--inverse-surface);
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  html:not([data-motion=reduced]) :is(
+    button:not(:disabled):hover,
+    .footer-links a:hover,
+    .more-action-list a:hover,
+    .theme-options label:hover>span
+  ){
+    background:var(--inverse-surface);color:var(--inverse-ink);border-color:var(--inverse-surface);
+  }
+  html:not([data-motion=reduced]) .lead-action:not(:disabled):hover{
+    background:color-mix(in srgb,var(--inverse-surface) 88%,var(--inverse-ink));
+  }
+  html:not([data-motion=reduced]) :where(.brand:hover,.browse-link:hover,#drawer nav a:hover,#pattern-detail-body a:hover,#lead-result a:hover){
+    text-decoration:underline;text-underline-offset:.24em;
+  }
+  html:not([data-motion=reduced]) :where(.contact-switch:hover .switch-track,.lead-consent:hover input){
+    outline:1px solid var(--inverse-surface);outline-offset:2px;
+  }
+  html:not([data-motion=reduced]) .browse-link:hover svg{transform:translateY(4px)}
+  html:not([data-motion=reduced]) .rail-scrubber input:hover::-webkit-slider-thumb{
+    background:var(--inverse-surface);border-color:var(--inverse-surface);
+  }
+  html:not([data-motion=reduced]) .rail-scrubber input:hover::-moz-range-thumb{
+    background:var(--inverse-surface);border-color:var(--inverse-surface);
+  }
+}
+@media(prefers-reduced-motion:no-preference){
+  html:not([data-motion=reduced]) :where(button:not(:disabled),.footer-links a,.more-action-list a,.browse-link){
+    transition:scale var(--press-time) var(--press-ease);
+  }
+  html:not([data-motion=reduced]) :where(button:not(:disabled):active,.footer-links a:active,.more-action-list a:active,.browse-link:active){
+    scale:.97;
+  }
+  html:not([data-motion=reduced]) .browse-link:active svg{transform:translateY(7px)}
+}
+/* Mobile disclosures share the same bottom sheet and leave the dock visible. */
+.popup-close{display:none}
+.flyout{margin:0;right:auto;bottom:auto}
+@keyframes popup-rise{from{opacity:0;translate:0 9px}to{opacity:1;translate:0 0}}
+@media (max-width:699px), (max-width:950px) and (max-height:550px) and (pointer:coarse){
+  :is(.flyout,#drawer,#pattern-detail).popup-sheet[open]{
+    position:fixed;inset:auto max(12px,env(safe-area-inset-right,0px)) calc(var(--thumb-rail) + 8px) max(12px,env(safe-area-inset-left,0px));
+    width:min(356px,calc(100% - 24px));height:auto;
+    max-height:calc(100dvh - var(--thumb-rail) - max(56px,env(safe-area-inset-top,0px) + 44px) - 8px);
+    margin:0 auto;padding:0;display:flex;flex-direction:column;overflow:hidden;border-radius:20px;animation:popup-rise .2s ease-out both;
+  }
+  .popup-sheet::backdrop{background:color-mix(in srgb,var(--menu-veil) 68%,transparent)}
+  .popup-sheet .popup-content{overflow:auto;overscroll-behavior:contain;min-height:0;padding:16px 16px 8px}
+  .popup-sheet .popup-close{display:flex;justify-content:center;flex:none;padding:6px 12px;border-block-start:1px solid var(--line);background:var(--panel)}
+  .popup-close button{min-width:44px;min-height:44px;padding:0;font-size:1.35rem;line-height:1}
+  .popup-sheet .dialog-head form{display:none}
+  .popup-sheet :is(h2,h3){margin-block-start:0}
+}
+/* Section navigation shares destinations and current state across layouts. */
+.section-rail,.menu-location{display:none}
+#drawer .section-links{gap:6px}
+#drawer .section-links a{display:block;padding:9px 12px;border:1px solid transparent;border-radius:12px;text-decoration:none}
+#drawer .section-links a[aria-current=location]{background:var(--accent);color:var(--accent-ink);border-color:var(--line)}
+#drawer .section-links a:hover{text-decoration:underline}
+.section-link-copy{display:grid;gap:2px;line-height:1.35}
+.section-link-copy>span{font-size:.82rem}
+.section-current{display:none;font-weight:650}
+[aria-current=location] .section-current{display:block}
+@media(min-width:900px) and (pointer:fine){
+  .section-rail{display:grid;position:fixed;inset-inline-end:max(8px,env(safe-area-inset-right,0px));inset-block-start:50%;translate:0 -50%;z-index:5;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--panel)}
+  [dir=rtl] .section-rail{inset-inline-end:max(8px,env(safe-area-inset-left,0px))}
+  .section-rail a{position:relative;display:grid;place-items:center;inline-size:29px;block-size:34px;border-radius:999px;color:var(--fg);text-decoration:none}
+  .section-mark{display:block;inline-size:10px;block-size:2px;border-radius:999px;background:var(--mute)}
+  .section-rail a[aria-current=location] .section-mark{inline-size:19px;block-size:3px;background:var(--fg)}
+  .section-rail a:focus-visible{outline-offset:-2px}
+  .section-rail .section-link-copy{position:absolute;inset-inline-end:100%;inset-block-start:50%;translate:0 -50%;width:max-content;max-width:230px;padding:9px 11px;background:var(--panel);border:1px solid var(--line);border-radius:12px;opacity:0;pointer-events:none}
+  .section-rail a:is(:hover,:focus-visible) .section-link-copy{opacity:1}
+}
+@media(max-width:699px),(max-width:950px) and (max-height:550px) and (pointer:coarse){
+  .section-rail{display:none}
+  .controls>#menu-trigger{display:grid;align-content:center;justify-items:center;gap:2px}
+  .menu-location{display:block;max-inline-size:100%;font-size:.64rem;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:inherit}
+}
+.only-mobile,.more-actions{display:none}
+@media(min-width:900px) and (pointer:fine){
+  .section-rail{opacity:.56}
+  .section-rail:is(:hover,:focus-within){opacity:1}
+}
+@media(min-width:900px) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  html:not([data-motion=reduced]) .section-rail{transition:opacity 140ms ease-out}
+}
+@media(max-width:699px),(max-width:950px) and (max-height:550px) and (pointer:coarse){
+  .only-desktop{display:none}
+  .only-mobile{display:inline}
+  .more-actions{display:block;margin-block-start:12px;padding-block-start:10px;border-block-start:1px solid var(--line)}
+  .more-actions h3{font-size:.8rem;color:var(--mute);margin:0 0 4px}
+  .more-action-list{display:flex;flex-wrap:wrap;gap:6px}
+  .more-action-list a{display:inline-flex;align-items:center;min-block-size:34px;padding:3px 9px;border:1px solid var(--line);border-radius:999px;font-size:.8rem;text-decoration:none}
+}
+/* The drawer and top search move independently of the document. */
+#home-search-trigger{display:none}
+#home-search-panel{width:100%;max-width:none;max-height:min(72dvh,560px);inset:0 0 auto;margin:0;padding:0;border-radius:0 0 20px 20px}
+#home-search-panel .popup-content{width:min(100% - 40px,880px);margin-inline:auto;padding-block:18px 24px}
+#home-search-panel .dialog-head h2,#drawer .dialog-head h2{font-size:1.45rem;margin:0}
+:is(#drawer,#home-search-panel) h2:focus{outline:none}
+#home-search-title{line-height:1.15}
+#home-search-results,.drawer-items{list-style:none;padding:0;margin:6px 0;display:grid;gap:4px}
+#home-search-results button,.drawer-items button{inline-size:100%;text-align:start;border-radius:10px;background:transparent}
+#drawer-back,#drawer-explore{margin-block:8px;border-radius:10px}
+#drawer [data-menu-view]{min-inline-size:0}
+#more-demo-status{min-block-size:1.25em;margin:6px 0 0;font-size:.8rem}
+.more-action-list button{min-block-size:34px;padding:3px 9px;font-size:.8rem}
+@media(min-width:700px) and (pointer:fine){
+  #home-search-trigger{display:inline-flex}
+}
+@media(prefers-reduced-motion:no-preference){
+  html:not([data-motion=reduced]) #drawer[open]{animation:drawer-in 260ms cubic-bezier(.2,.65,.3,1) both}
+  html:not([data-motion=reduced]) #home-search-panel[open]{animation:search-down 260ms cubic-bezier(.2,.65,.3,1) both}
+}
+@keyframes drawer-in{from{translate:18% 0;opacity:0}to{translate:0 0;opacity:1}}
+@keyframes search-down{from{translate:0 -100%}to{translate:0 0}}
+@media(max-width:699px),(max-width:950px) and (max-height:550px) and (pointer:coarse){
+  html:not([data-motion=reduced]) #drawer[open]{animation-name:popup-rise}
+}
+/* Desktop hero navigation is text and line icons over the current image. */
+@media(min-width:700px) and (pointer:fine){
+  .hero header{background:none;color:var(--image-ink)}
+  .hero header #utility-controls{column-gap:clamp(8px,1.4vw,22px)}
+  .hero header #utility-controls>.glass{
+    background:transparent;border-color:transparent;backdrop-filter:none;
+    box-shadow:none;color:var(--image-ink);padding-inline:5px;
+    text-underline-offset:.28em;
+  }
+  .hero header #utility-controls>.glass:focus-visible{outline-color:var(--focus)}
+  .hero header #utility-controls>.glass[aria-expanded=true]{text-decoration:underline}
+  #home-search-trigger{align-items:center;gap:8px}
+  .header-search-icon{inline-size:19px;block-size:19px;flex:none}
+}
+@media(min-width:700px) and (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  html:not([data-motion=reduced]) .hero header #utility-controls>.glass:hover{text-decoration:underline}
+}
+/* Compact, labelled settings rows. Keep the same arrangement on touch. */
+@media(min-width:700px) and (pointer:fine){#settings{padding:8px}}
+#settings label{margin:0;display:block}
+#settings h2{margin-block-end:4px;padding:0}
+#settings fieldset+fieldset{margin-block-start:8px}
+#settings legend{padding:0;margin:0 0 3px}
+#settings .theme-options{gap:2px;padding:2px;border-radius:12px}
+#settings .theme-options label>span{
+  min-height:34px;justify-content:center;text-align:center;
+  padding:3px 4px;border-radius:9px;font-size:.8rem;line-height:1.2;
+}
+#settings #theme::before{inset-block:2px;inset-inline-start:2px;width:calc(50% - 3px);border-radius:9px}
+:root[data-theme=light] #settings #theme::before{inset-inline-start:calc(50% + 1px)}
+#settings .motion-options{grid-template-columns:repeat(3,minmax(0,1fr))}
+#settings .theme-options input:focus-visible+span{outline-offset:-2px}
+@media(max-width:699px),(pointer:coarse){
+  #settings .theme-options label>span{min-height:40px}
+  #settings .popup-content{padding-block:10px 6px}
+  #settings .popup-close{padding-block:3px}
+}
+/* Keep the search field and categories on one row at every width. */
+.collection-toolbar{display:grid;grid-template-columns:clamp(104px,26%,270px) minmax(0,1fr);align-items:center;gap:clamp(6px,1vw,14px);margin-block:4px 8px}
+.collection-toolbar>.collection-search{min-inline-size:0;margin:0}
+.collection-toolbar>.collection-search input{min-inline-size:0}
+.collection-toolbar>.filters{flex-wrap:nowrap;min-inline-size:0;overflow-x:auto;margin:0;scrollbar-width:none}
+.collection-toolbar>.filters::-webkit-scrollbar{display:none}
+.collection-toolbar>.filters button{flex:none}
+.pattern-example{margin:12px 0}
+.pattern-example img{display:block;width:100%;height:auto;border-radius:12px}
+.pattern-example figcaption{margin-block:6px 0;font-size:.85rem;color:var(--mute)}
+:root[data-theme="light"] .hero{border:0;background:var(--bg)}
 </style></head>
-<body><main>
+<body><main id="top">
 <section class="hero" aria-labelledby="title">
-<img class="hero-image" src="reference-hero.webp" alt="" fetchpriority="high" width="1440" height="810">
+<div class="hero-image" aria-hidden="true"></div>
 <header><strong class="brand" data-text="brand">Reference</strong><div class="controls" id="utility-controls" role="group" data-label="menu" aria-label="Menu">
 <button id="language-trigger" class="glass disclosure-trigger" aria-controls="language-panel" aria-expanded="false" data-label="language" aria-label="Language"><span id="current-language" lang="en">English</span><span class="arrow" aria-hidden="true"></span></button>
-<section id="language-panel" class="flyout" aria-labelledby="language-title" hidden>
-<h2 id="language-title" data-text="language">Language</h2><div id="language" class="language-options">
+<dialog id="language-panel" class="flyout popup-sheet" aria-labelledby="language-title" hidden><div class="popup-content">
+<h2 id="language-title" tabindex="-1" autofocus data-text="language">Language</h2><div id="language" class="language-options">
 <button type="button" data-locale="en" lang="en" aria-pressed="true"><span>English</span></button><button type="button" data-locale="fr" lang="fr" aria-pressed="false"><span>Fran&#231;ais</span></button><button type="button" data-locale="es" lang="es" aria-pressed="false"><span>Espa&#241;ol</span></button><button type="button" data-locale="sw" lang="sw" aria-pressed="false"><span>Kiswahili</span></button><button type="button" data-locale="ar" lang="ar" aria-pressed="false"><span>&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</span></button><button type="button" data-locale="zh-Hans" lang="zh-Hans" aria-pressed="false"><span>&#31616;&#20307;&#20013;&#25991;</span></button>
-</div></section>
+</div></div><div class="popup-close"><button type="button" data-close-popup data-label="close" aria-label="Close">&times;</button></div></dialog>
 <button id="settings-trigger" class="glass disclosure-trigger" aria-controls="settings" aria-expanded="false"><span data-text="settings">Settings</span><span class="arrow" aria-hidden="true"></span></button>
-<section id="settings" class="flyout" aria-labelledby="settings-title" hidden>
-<h2 id="settings-title" data-text="settings">Settings</h2>
+<dialog id="settings" class="flyout popup-sheet" aria-labelledby="settings-title" hidden><div class="popup-content">
+<h2 id="settings-title" tabindex="-1" autofocus data-text="settings">Settings</h2>
 <fieldset><legend data-text="theme">Theme</legend><div id="theme" class="theme-options">
 <label><input class="sr" type="radio" name="theme" value="dark" checked><span><b aria-hidden="true">&#9790;</b><span data-text="dark">Dark</span></span></label>
 <label><input class="sr" type="radio" name="theme" value="light"><span><b aria-hidden="true">&#9728;</b><span data-text="light">Light</span></span></label>
 </div></fieldset>
 <fieldset><legend data-text="motion">Motion</legend><div id="motion" class="theme-options motion-options">
-<label><input class="sr" type="radio" name="motion" value="system" checked><span data-text="system">Use device setting</span></label>
-<label><input class="sr" type="radio" name="motion" value="reduced"><span data-text="reduced">Reduce motion</span></label>
-</div></fieldset></section>
-<button id="menu-trigger" class="glass" data-open="drawer" data-text="menu">Menu</button></div></header>
+<label><input class="sr" type="radio" name="motion" value="system" checked data-label="system"><span data-text="systemShort">Device</span></label>
+<label><input class="sr" type="radio" name="motion" value="normal" data-label="normalMotion"><span data-text="normalShort">Normal</span></label>
+<label><input class="sr" type="radio" name="motion" value="reduced" data-label="reduced"><span data-text="reducedShort">Reduced</span></label>
+</div></fieldset></div><div class="popup-close"><button type="button" data-close-popup data-label="close" aria-label="Close">&times;</button></div></dialog>
+<button id="menu-trigger" class="glass" data-open="drawer" aria-haspopup="dialog" aria-controls="drawer"><span class="only-desktop" data-text="menu">Menu</span><span class="only-mobile" data-text="more">More</span><span id="menu-location" class="menu-location">Home</span></button><button id="home-search-trigger" class="glass" type="button" aria-haspopup="dialog" aria-controls="home-search-panel"><svg class="header-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4 4"/></svg><span data-text="homeSearch">Search</span></button></div></header>
 <div class="hero-content"><div class="hero-copy"><h1 id="title" data-text="title">Patterns</h1><p data-text="intro">Checklist</p><form id="hero-lead" class="hero-lead" aria-describedby="lead-note">
 <div class="lead-field"><label class="sr" id="lead-contact-label" for="lead-contact">WhatsApp phone number</label><input id="lead-contact" type="tel" inputmode="tel" autocomplete="tel" placeholder="WhatsApp" required>
 <button class="lead-action" type="submit" data-label="leadAction" aria-label="Get the checklist" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></div>
@@ -188,33 +492,150 @@ footer{padding:22px;text-align:center;border-top:1px solid var(--line)}@media(ma
 <div id="lead-result" hidden><p role="status" id="lead-status"></p><a href="REFERENCE.md" download data-text="leadDownload">Download checklist</a></div>
 </form></div><a class="browse-link" href="#patterns" data-label="browse" aria-label="Browse patterns"><span data-text="browseShort">Browse</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15m-5-5 5 5 5-5"/></svg></a></div>
 </section>
-<section id="patterns" class="section"><h2 data-text="patterns">Design patterns</h2><p data-text="description">Evidence cards are in English.</p>
+<section id="patterns" class="section"><h2 data-text="patterns">Design patterns</h2><p data-text="description">Patterns are summarized in your language.</p>
+<div class="collection-toolbar"><form id="pattern-search-form" class="collection-search" role="search" aria-label="Search patterns">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+<label class="sr" for="pattern-search" data-text="patternSearch">Search patterns</label><input id="pattern-search" type="search" placeholder="Search patterns" autocomplete="off" aria-controls="pattern-rail">
+</form>
 <div class="filters" role="group" data-label="patterns" aria-label="Design patterns">
 <button data-filter="all" aria-pressed="true"><span data-text="all">All</span></button><button data-filter="navigation" aria-pressed="false"><span data-text="navigation">Navigation</span></button><button data-filter="accessibility" aria-pressed="false"><span data-text="accessibility">Accessibility</span></button><button data-filter="commerce" aria-pressed="false"><span data-text="commerce">Commerce</span></button><button data-filter="appearance" aria-pressed="false"><span data-text="appearance">Appearance</span></button><button data-filter="hospitality" aria-pressed="false"><span data-text="hospitality">Hospitality</span></button></div>
-<div class="rail-heading"><p id="count" role="status"></p><div class="rail-tools"><button type="button" data-rail="pattern-rail" data-step="-1" data-label="previous" aria-label="Previous"><span class="direction" aria-hidden="true">&larr;</span></button><button type="button" data-rail="pattern-rail" data-step="1" data-label="next" aria-label="Next"><span class="direction" aria-hidden="true">&rarr;</span></button></div></div><div class="card-rail" id="pattern-rail" role="region" tabindex="0" data-label="patterns" aria-label="Design patterns"><!-- REFERENCE CARDS --></div><div class="rail-scrubber" hidden><input type="range" min="0" max="100" value="0" step="1" data-scroll-guide="pattern-rail" aria-controls="pattern-rail" data-label="patternPosition" aria-label="Pattern scroll position"></div></section>
+</div>
+<div class="rail-heading"><p id="count" role="status"></p><p id="pattern-search-feedback" role="status"></p></div><div class="card-rail" id="pattern-rail" role="region" tabindex="0" data-label="patterns" aria-label="Design patterns"><!-- REFERENCE CARDS --></div><div class="rail-scrubber" hidden><input type="range" min="0" max="100" value="0" step="1" data-scroll-guide="pattern-rail" aria-controls="pattern-rail" data-label="patternPosition" aria-label="Pattern scroll position"></div></section>
 <section class="section" id="reviews"><h2 data-text="reviews">Reviews</h2><p data-text="reviewNote">Demo collection. These cards show what to collect and are not endorsements.</p>
 <div class="filters" role="group" data-label="reviews" aria-label="Reviews">
 <button data-review-filter="all" aria-pressed="true"><span data-text="all">All</span></button><button data-review-filter="people" aria-pressed="false"><span data-text="people">People you may know</span></button><button data-review-filter="guests" aria-pressed="false"><span data-text="guests">All the love</span></button><button data-review-filter="companies" aria-pressed="false"><span data-text="companies">From companies</span></button></div>
-<div class="rail-tools"><button type="button" data-rail="review-rail" data-step="-1" data-label="previous" aria-label="Previous"><span class="direction" aria-hidden="true">&larr;</span></button><button type="button" data-rail="review-rail" data-step="1" data-label="next" aria-label="Next"><span class="direction" aria-hidden="true">&rarr;</span></button></div><div class="card-rail" id="review-rail" tabindex="0" role="region" data-label="reviews" aria-label="Reviews">
+<div class="card-rail" id="review-rail" tabindex="0" role="region" data-label="reviews" aria-label="Reviews">
 <article class="review-card" data-review="people"><p class="kicker" data-text="people">People you may know</p><h3 data-text="creatorTitle">Creator or public figure</h3><p data-text="creatorNote">Space for a confirmed quote and any partnership disclosure.</p></article>
 <article class="review-card" data-review="guests"><p class="kicker" data-text="guests">All the love</p><h3 data-text="guestTitle">Guest review</h3><p data-text="guestNote">Space for approved feedback from a customer who used the service.</p></article>
 <article class="review-card" data-review="companies"><p class="kicker" data-text="companies">From companies</p><h3 data-text="companyTitle">Business partner</h3><p data-text="companyNote">Space for a verified recommendation and permission to name the organization.</p></article>
-</div><div class="rail-scrubber" hidden><input type="range" min="0" max="100" value="0" step="1" data-scroll-guide="review-rail" aria-controls="review-rail" data-label="reviewPosition" aria-label="Review scroll position"></div></section></main>
-<footer>&copy; <span id="copyright-year"></span> <span data-text="brand">Website reference</span></footer>
-<dialog id="drawer" aria-labelledby="drawer-title"><div class="dialog-head"><h2 id="drawer-title" data-text="menu">Menu</h2><form method="dialog"><button data-label="close" aria-label="Close">×</button></form></div><nav data-label="menu" aria-label="Menu"><a href="#patterns" data-text="patterns">Design patterns</a><a href="#reviews" data-text="reviews">Reviews</a></nav></dialog>
-<dialog id="pattern-detail" lang="en" aria-labelledby="pattern-detail-title"><div class="dialog-head"><h2 id="pattern-detail-title" dir="ltr"></h2><form method="dialog"><button aria-label="Close">&times;</button></form></div><div id="pattern-detail-body" dir="ltr"></div></dialog>
+</div><div class="rail-scrubber" hidden><input type="range" min="0" max="100" value="0" step="1" data-scroll-guide="review-rail" aria-controls="review-rail" data-label="reviewPosition" aria-label="Review scroll position"></div>
+<footer class="section-footer">
+<nav class="footer-links" data-label="footerLinks" aria-label="Site links">
+<a href="REFERENCE.md"><span data-text="footerNotes">Reference notes</span></a>
+<a href="#patterns"><span data-text="patterns">Design patterns</span></a>
+<a href="#top"><span data-text="footerTop">Back to top</span></a>
+</nav>
+<p>&copy; <span id="copyright-year"></span> <span data-text="brand">Website reference</span></p>
+</footer></section></main><nav class="section-rail" data-label="sectionNav" aria-label="On this page"><a href="#top" data-section-link aria-current="location"><span class="section-mark" aria-hidden="true"></span><span class="section-link-copy"><strong data-text="sectionHome">Home</strong><span data-text="homePreview">Browse and download the design checklist.</span></span></a><a href="#patterns" data-section-link><span class="section-mark" aria-hidden="true"></span><span class="section-link-copy"><strong data-text="patterns">Design patterns</strong><span data-text="patternsPreview">Search and explore the pattern library.</span></span></a><a href="#reviews" data-section-link><span class="section-mark" aria-hidden="true"></span><span class="section-link-copy"><strong data-text="reviews">Reviews</strong><span data-text="reviewsPreview">Browse examples of review layouts.</span></span></a></nav>
+<dialog id="drawer" class="popup-sheet" aria-labelledby="drawer-title"><div class="popup-content"><div class="dialog-head"><h2 id="drawer-title" tabindex="-1" autofocus><span class="only-desktop" data-text="menu">Menu</span><span class="only-mobile" data-text="more">More</span></h2><form method="dialog"><button data-label="close" aria-label="Close">×</button></form></div><div data-menu-view="root"><nav class="section-links" data-label="sectionNav" aria-label="On this page"><a href="#top" data-section-link aria-current="location"><span class="section-link-copy"><strong data-text="sectionHome">Home</strong><span data-text="homePreview">Browse and download the design checklist.</span><span class="section-current" data-text="sectionCurrent">You are here</span></span></a><a href="#patterns" data-section-link><span class="section-link-copy"><strong data-text="patterns">Design patterns</strong><span data-text="patternsPreview">Search and explore the pattern library.</span><span class="section-current" data-text="sectionCurrent">You are here</span></span></a><a href="#reviews" data-section-link><span class="section-link-copy"><strong data-text="reviews">Reviews</strong><span data-text="reviewsPreview">Browse examples of review layouts.</span><span class="section-current" data-text="sectionCurrent">You are here</span></span></a></nav><button id="drawer-explore" type="button" data-text="browseCategories">Browse categories</button><div class="more-actions">
+<h3 data-text="moreActions">Actions</h3>
+<div class="more-action-list">
+<a href="REFERENCE.md" data-text="footerNotes">Reference notes</a>
+<button type="button" data-demo-action="whatsapp" data-text="moreWhatsApp"></button><a hidden data-more-action="whatsapp" data-text="moreWhatsApp">WhatsApp us</a>
+<button type="button" data-demo-action="phone" data-text="morePhone"></button><a hidden data-more-action="phone" data-text="morePhone">Call us</a>
+<button type="button" data-demo-action="email" data-text="moreEmail"></button><a hidden data-more-action="email" data-text="moreEmail">Email us</a>
+<button type="button" data-demo-action="map" data-text="moreMap"></button><a hidden data-more-action="map" data-text="moreMap">Get directions</a>
+</div><p id="more-demo-status" role="status" data-text="demoDetails">Sample contact details</p></div></div><div data-menu-view="detail" hidden><button id="drawer-back" type="button" data-text="menuBack">Back</button><div id="drawer-view"></div></div></div><div class="popup-close"><button type="button" data-close-popup data-label="close" aria-label="Close">&times;</button></div></dialog><dialog id="home-search-panel" class="popup-sheet" aria-labelledby="home-search-title">
+<div class="popup-content">
+<div class="dialog-head"><h2 id="home-search-title" data-text="homeSearch">Search</h2><button data-close-popup data-label="close" type="button" aria-label="Close">&times;</button></div>
+<form id="home-search-form" class="collection-search" role="search">
+<label class="sr" for="home-search-input" data-text="patternSearch">Search patterns</label>
+<input id="home-search-input" type="search" autocomplete="off" autofocus aria-controls="home-search-results">
+</form>
+<p id="home-search-feedback" role="status"></p>
+<ul id="home-search-results"></ul>
+</div>
+</dialog>
+<dialog id="pattern-detail" class="popup-sheet" lang="en" aria-labelledby="pattern-detail-title"><div class="popup-content"><div class="dialog-head"><h2 id="pattern-detail-title" tabindex="-1" autofocus dir="ltr"></h2><form method="dialog"><button data-label="close" aria-label="Close">&times;</button></form></div><div id="pattern-detail-body" dir="ltr"></div></div><div class="popup-close"><button type="button" data-close-popup data-label="close" aria-label="Close">&times;</button></div></dialog>
 <script>
-const copy={"en":{"brand":"Reference","language":"Language","settings":"Settings","menu":"Menu","title":"Patterns","intro":"Checklist","browse":"Browse patterns","patterns":"Design patterns","description":"Evidence cards are in English.","all":"All","navigation":"Navigation","accessibility":"Accessibility","commerce":"Commerce","appearance":"Appearance","hospitality":"Hospitality","theme":"Theme","dark":"Dark","light":"Light","motion":"Motion","system":"Use device setting","reduced":"Reduce motion","close":"Close","count":"{n} patterns","reviews":"Reviews","reviewNote":"Demo collection. These cards show what to collect and are not endorsements.","people":"People you may know","guests":"All the love","companies":"From companies","creatorTitle":"Creator or public figure","creatorNote":"Space for a confirmed quote and any partnership disclosure.","guestTitle":"Guest review","guestNote":"Space for approved feedback from a customer who used the service.","companyTitle":"Business partner","companyNote":"Space for a verified recommendation and permission to name the organization.","previous":"Previous","next":"Next","leadEmail":"Email address","leadPhone":"WhatsApp phone number","leadAction":"Get the checklist","leadNote":"Demo. Nothing sent.","leadDone":"Your checklist is ready. No contact details were sent.","leadDownload":"Download checklist","patternPosition":"Pattern scroll position","reviewPosition":"Review scroll position","contactMethod":"Contact method","phoneChoice":"Phone","emailChoice":"Email","consentPhone":"WhatsApp me","consentEmail":"Email me","phoneError":"Include the country code, for example +256.","browseShort":"Browse","emailMode":"Use email","emailRequired":"Enter your email address.","emailError":"Enter a valid email address.","phoneRequired":"Enter your WhatsApp number.","consentRequired":"Check the box to agree to contact."},"fr":{"brand":"R\u00e9f\u00e9rentiel","language":"Langue","settings":"R\u00e9glages","menu":"Menu","title":"Mod\u00e8les","intro":"Checklist","browse":"Voir les mod\u00e8les","patterns":"Mod\u00e8les de conception","description":"Les fiches de r\u00e9f\u00e9rence sont en anglais.","all":"Tout","navigation":"Navigation","accessibility":"Accessibilit\u00e9","commerce":"Commerce","appearance":"Apparence","hospitality":"H\u00f4tellerie et restauration","theme":"Th\u00e8me","dark":"Sombre","light":"Clair","motion":"Animations","system":"Selon l\u2019appareil","reduced":"R\u00e9duire les animations","close":"Fermer","count":"{n} mod\u00e8les","reviews":"Avis","reviewNote":"Exemples de pr\u00e9sentation. Ces fiches ne sont pas des recommandations.","people":"Personnalit\u00e9s","guests":"Avis des clients","companies":"Entreprises","creatorTitle":"Cr\u00e9ateur ou personnalit\u00e9","creatorNote":"Emplacement pour une citation approuv\u00e9e et la mention du partenariat.","guestTitle":"Avis d\u2019un client","guestNote":"Emplacement pour un t\u00e9moignage client approuv\u00e9.","companyTitle":"Partenaire professionnel","companyNote":"Emplacement pour une recommandation v\u00e9rifi\u00e9e avec autorisation de citer l\u2019organisation.","previous":"Pr\u00e9c\u00e9dent","next":"Suivant","leadEmail":"Adresse e-mail","leadPhone":"Num\u00e9ro WhatsApp","leadAction":"Obtenir la liste","leadNote":"D\u00e9mo. Aucun envoi.","leadDone":"Votre liste est pr\u00eate. Aucune coordonn\u00e9e n\u2019a \u00e9t\u00e9 envoy\u00e9e.","leadDownload":"T\u00e9l\u00e9charger la liste","patternPosition":"Position dans les mod\u00e8les","reviewPosition":"Position dans les avis","contactMethod":"Moyen de contact","phoneChoice":"T\u00e9l\u00e9phone","emailChoice":"E-mail","consentPhone":"Via WhatsApp","consentEmail":"Par e-mail","phoneError":"Ajoutez l\u2019indicatif du pays, par exemple +256.","browseShort":"Parcourir","emailMode":"Utiliser l\u2019e-mail","emailRequired":"Saisissez votre adresse e-mail.","emailError":"Saisissez une adresse e-mail valide.","phoneRequired":"Saisissez votre num\u00e9ro WhatsApp.","consentRequired":"Cochez la case pour accepter d\u2019\u00eatre contact\u00e9."},"es":{"brand":"Referencia","language":"Idioma","settings":"Ajustes","menu":"Men\u00fa","title":"Patrones","intro":"Checklist","browse":"Ver patrones","patterns":"Patrones de dise\u00f1o","description":"Las fichas est\u00e1n en ingl\u00e9s.","all":"Todos","navigation":"Navegaci\u00f3n","accessibility":"Accesibilidad","commerce":"Comercio","appearance":"Apariencia","hospitality":"Hosteler\u00eda","theme":"Tema","dark":"Oscuro","light":"Claro","motion":"Movimiento","system":"Seg\u00fan el dispositivo","reduced":"Reducir movimiento","close":"Cerrar","count":"{n} patrones","reviews":"Rese\u00f1as","reviewNote":"Ejemplos de presentaci\u00f3n. Estas tarjetas no son recomendaciones.","people":"Personas conocidas","guests":"Opiniones de clientes","companies":"Empresas","creatorTitle":"Creador o figura p\u00fablica","creatorNote":"Espacio para una cita aprobada y la divulgaci\u00f3n de la colaboraci\u00f3n.","guestTitle":"Rese\u00f1a de un cliente","guestNote":"Espacio para una opini\u00f3n de cliente aprobada.","companyTitle":"Socio comercial","companyNote":"Espacio para una recomendaci\u00f3n verificada y permiso para nombrar a la organizaci\u00f3n.","previous":"Anterior","next":"Siguiente","leadEmail":"Correo electr\u00f3nico","leadPhone":"N\u00famero de WhatsApp","leadAction":"Obtener la lista","leadNote":"Demo. Nada enviado.","leadDone":"Tu lista est\u00e1 lista. No se enviaron datos.","leadDownload":"Descargar la lista","patternPosition":"Posici\u00f3n en patrones","reviewPosition":"Posici\u00f3n en rese\u00f1as","contactMethod":"M\u00e9todo de contacto","phoneChoice":"Tel\u00e9fono","emailChoice":"Correo","consentPhone":"Por WhatsApp","consentEmail":"Por correo","phoneError":"Incluye el c\u00f3digo de pa\u00eds, por ejemplo +256.","browseShort":"Explorar","emailMode":"Usar correo","emailRequired":"Introduce tu correo electr\u00f3nico.","emailError":"Introduce un correo electr\u00f3nico v\u00e1lido.","phoneRequired":"Introduce tu n\u00famero de WhatsApp.","consentRequired":"Marca la casilla para aceptar el contacto."},"sw":{"brand":"Marejeo","language":"Lugha","settings":"Mipangilio","menu":"Menyu","title":"Miundo","intro":"Orodha","browse":"Vinjari miundo","patterns":"Miundo ya tovuti","description":"Kadi za marejeo ziko kwa Kiingereza.","all":"Zote","navigation":"Urambazaji","accessibility":"Ufikivu","commerce":"Biashara","appearance":"Mwonekano","hospitality":"Ukarimu","theme":"Mandhari","dark":"Nyeusi","light":"Nyepesi","motion":"Uhuishaji","system":"Fuata mipangilio ya kifaa","reduced":"Punguza uhuishaji","close":"Funga","count":"Miundo {n}","reviews":"Maoni","reviewNote":"Huu ni mfano wa mpangilio, si mapendekezo halisi.","people":"Watu unaoweza kuwajua","guests":"Maoni ya wateja","companies":"Kampuni","creatorTitle":"Mbunifu au mtu maarufu","creatorNote":"Nafasi ya nukuu iliyoidhinishwa na taarifa ya ushirikiano.","guestTitle":"Maoni ya mteja","guestNote":"Nafasi ya maoni ya mteja yaliyoidhinishwa.","companyTitle":"Mshirika wa biashara","companyNote":"Nafasi ya pendekezo lililothibitishwa na ruhusa ya kutaja shirika.","previous":"Iliyotangulia","next":"Inayofuata","leadEmail":"Anwani ya barua pepe","leadPhone":"Nambari ya WhatsApp","leadAction":"Pata orodha","leadNote":"Onyesho. Hakuna kilichotumwa.","leadDone":"Orodha iko tayari. Hakuna taarifa zilizotumwa.","leadDownload":"Pakua orodha","patternPosition":"Nafasi katika miundo","reviewPosition":"Nafasi katika maoni","contactMethod":"Njia ya mawasiliano","phoneChoice":"Simu","emailChoice":"Barua pepe","consentPhone":"Kwa WhatsApp","consentEmail":"Kwa barua pepe","phoneError":"Jumuisha msimbo wa nchi, kwa mfano +256.","browseShort":"Vinjari","emailMode":"Tumia barua pepe","emailRequired":"Weka anwani yako ya barua pepe.","emailError":"Weka anwani halali ya barua pepe.","phoneRequired":"Weka nambari yako ya WhatsApp.","consentRequired":"Weka tiki ili kukubali kuwasiliana nasi."},"ar":{"brand":"\u0627\u0644\u0645\u0631\u062c\u0639","language":"\u0627\u0644\u0644\u063a\u0629","settings":"\u0627\u0644\u0625\u0639\u062f\u0627\u062f\u0627\u062a","menu":"\u0627\u0644\u0642\u0627\u0626\u0645\u0629","title":"\u0627\u0644\u0623\u0646\u0645\u0627\u0637","intro":"\u0627\u0644\u0642\u0627\u0626\u0645\u0629","browse":"\u062a\u0635\u0641\u0651\u062d \u0627\u0644\u0623\u0646\u0645\u0627\u0637","patterns":"\u0623\u0646\u0645\u0627\u0637 \u0627\u0644\u062a\u0635\u0645\u064a\u0645","description":"\u0628\u0637\u0627\u0642\u0627\u062a \u0627\u0644\u0623\u062f\u0644\u0629 \u0628\u0627\u0644\u0644\u063a\u0629 \u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a\u0629.","all":"\u0627\u0644\u0643\u0644","navigation":"\u0627\u0644\u062a\u0646\u0642\u0651\u0644","accessibility":"\u0625\u0645\u0643\u0627\u0646\u064a\u0629 \u0627\u0644\u0648\u0635\u0648\u0644","commerce":"\u0627\u0644\u062a\u062c\u0627\u0631\u0629","appearance":"\u0627\u0644\u0645\u0638\u0647\u0631","hospitality":"\u0627\u0644\u0636\u064a\u0627\u0641\u0629","theme":"\u0627\u0644\u0645\u0638\u0647\u0631","dark":"\u062f\u0627\u0643\u0646","light":"\u0641\u0627\u062a\u062d","motion":"\u0627\u0644\u062d\u0631\u0643\u0629","system":"\u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0625\u0639\u062f\u0627\u062f \u0627\u0644\u062c\u0647\u0627\u0632","reduced":"\u062a\u0642\u0644\u064a\u0644 \u0627\u0644\u062d\u0631\u0643\u0629","close":"\u0625\u063a\u0644\u0627\u0642","count":"\u0639\u062f\u062f \u0627\u0644\u0623\u0646\u0645\u0627\u0637: {n}","reviews":"\u0627\u0644\u0645\u0631\u0627\u062c\u0639\u0627\u062a","reviewNote":"\u0647\u0630\u0647 \u0623\u0645\u062b\u0644\u0629 \u0644\u0644\u062a\u0646\u0633\u064a\u0642 \u0648\u0644\u064a\u0633\u062a \u062a\u0648\u0635\u064a\u0627\u062a \u062d\u0642\u064a\u0642\u064a\u0629.","people":"\u0623\u0634\u062e\u0627\u0635 \u0642\u062f \u062a\u0639\u0631\u0641\u0647\u0645","guests":"\u0622\u0631\u0627\u0621 \u0627\u0644\u0639\u0645\u0644\u0627\u0621","companies":"\u0645\u0646 \u0627\u0644\u0634\u0631\u0643\u0627\u062a","creatorTitle":"\u0635\u0627\u0646\u0639 \u0645\u062d\u062a\u0648\u0649 \u0623\u0648 \u0634\u062e\u0635\u064a\u0629 \u0639\u0627\u0645\u0629","creatorNote":"\u0645\u0633\u0627\u062d\u0629 \u0644\u0627\u0642\u062a\u0628\u0627\u0633 \u0645\u0639\u062a\u0645\u062f \u0648\u0627\u0644\u0625\u0641\u0635\u0627\u062d \u0639\u0646 \u0627\u0644\u0634\u0631\u0627\u0643\u0629.","guestTitle":"\u0631\u0623\u064a \u0639\u0645\u064a\u0644","guestNote":"\u0645\u0633\u0627\u062d\u0629 \u0644\u0631\u0623\u064a \u0645\u0639\u062a\u0645\u062f \u0645\u0646 \u0639\u0645\u064a\u0644 \u0627\u0633\u062a\u062e\u062f\u0645 \u0627\u0644\u062e\u062f\u0645\u0629.","companyTitle":"\u0634\u0631\u064a\u0643 \u0623\u0639\u0645\u0627\u0644","companyNote":"\u0645\u0633\u0627\u062d\u0629 \u0644\u062a\u0648\u0635\u064a\u0629 \u0645\u0648\u062b\u0642\u0629 \u0645\u0639 \u0625\u0630\u0646 \u0628\u0630\u0643\u0631 \u0627\u0633\u0645 \u0627\u0644\u0645\u0624\u0633\u0633\u0629.","previous":"\u0627\u0644\u0633\u0627\u0628\u0642","next":"\u0627\u0644\u062a\u0627\u0644\u064a","leadEmail":"\u0627\u0644\u0628\u0631\u064a\u062f \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a","leadPhone":"\u0631\u0642\u0645 \u0647\u0627\u062a\u0641 \u0648\u0627\u062a\u0633\u0627\u0628","leadAction":"\u0627\u062d\u0635\u0644 \u0639\u0644\u0649 \u0627\u0644\u0642\u0627\u0626\u0645\u0629","leadNote":"\u0639\u0631\u0636 \u062a\u062c\u0631\u064a\u0628\u064a. \u0644\u0627 \u0625\u0631\u0633\u0627\u0644.","leadDone":"\u0627\u0644\u0642\u0627\u0626\u0645\u0629 \u062c\u0627\u0647\u0632\u0629. \u0644\u0645 \u062a\u064f\u0631\u0633\u0644 \u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u0627\u062a\u0635\u0627\u0644.","leadDownload":"\u062a\u0646\u0632\u064a\u0644 \u0627\u0644\u0642\u0627\u0626\u0645\u0629","patternPosition":"\u0645\u0648\u0636\u0639 \u0639\u0631\u0636 \u0627\u0644\u0623\u0646\u0645\u0627\u0637","reviewPosition":"\u0645\u0648\u0636\u0639 \u0639\u0631\u0636 \u0627\u0644\u0645\u0631\u0627\u062c\u0639\u0627\u062a","contactMethod":"\u0637\u0631\u064a\u0642\u0629 \u0627\u0644\u062a\u0648\u0627\u0635\u0644","phoneChoice":"\u0647\u0627\u062a\u0641","emailChoice":"\u0628\u0631\u064a\u062f","consentPhone":"\u062a\u0648\u0627\u0635\u0644 \u0639\u0628\u0631 \u0648\u0627\u062a\u0633\u0627\u0628","consentEmail":"\u062a\u0648\u0627\u0635\u0644 \u0628\u0627\u0644\u0628\u0631\u064a\u062f","phoneError":"\u0623\u0636\u0641 \u0631\u0645\u0632 \u0627\u0644\u062f\u0648\u0644\u0629\u060c \u0645\u062b\u0644 \u200e+256.","browseShort":"\u062a\u0635\u0641\u0651\u062d","emailMode":"\u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0627\u0644\u0628\u0631\u064a\u062f \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a","emailRequired":"\u0623\u062f\u062e\u0644 \u0628\u0631\u064a\u062f\u0643 \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a.","emailError":"\u0623\u062f\u062e\u0644 \u0628\u0631\u064a\u062f\u064b\u0627 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a\u064b\u0627 \u0635\u0627\u0644\u062d\u064b\u0627.","phoneRequired":"\u0623\u062f\u062e\u0644 \u0631\u0642\u0645 \u0648\u0627\u062a\u0633\u0627\u0628.","consentRequired":"\u062d\u062f\u0651\u062f \u0627\u0644\u0645\u0631\u0628\u0639 \u0644\u0644\u0645\u0648\u0627\u0641\u0642\u0629 \u0639\u0644\u0649 \u0627\u0644\u062a\u0648\u0627\u0635\u0644 \u0645\u0639\u0643."},"zh-Hans":{"brand":"\u53c2\u8003","language":"\u8bed\u8a00","settings":"\u8bbe\u7f6e","menu":"\u83dc\u5355","title":"\u6a21\u5f0f","intro":"\u6e05\u5355","browse":"\u6d4f\u89c8\u6a21\u5f0f","patterns":"\u8bbe\u8ba1\u6a21\u5f0f","description":"\u8bc1\u636e\u5361\u7247\u4ee5\u82f1\u6587\u63d0\u4f9b\u3002","all":"\u5168\u90e8","navigation":"\u5bfc\u822a","accessibility":"\u65e0\u969c\u788d","commerce":"\u5546\u52a1","appearance":"\u5916\u89c2","hospitality":"\u9910\u996e\u4e0e\u4f4f\u5bbf","theme":"\u4e3b\u9898","dark":"\u6df1\u8272","light":"\u6d45\u8272","motion":"\u52a8\u6548","system":"\u4f7f\u7528\u8bbe\u5907\u8bbe\u7f6e","reduced":"\u51cf\u5c11\u52a8\u6548","close":"\u5173\u95ed","count":"{n} \u79cd\u6a21\u5f0f","reviews":"\u8bc4\u4ef7","reviewNote":"\u8fd9\u4e9b\u5361\u7247\u4ec5\u7528\u4e8e\u5c55\u793a\u7248\u5f0f\uff0c\u4e0d\u662f\u5b9e\u9645\u63a8\u8350\u3002","people":"\u4f60\u53ef\u80fd\u8ba4\u8bc6\u7684\u4eba","guests":"\u987e\u5ba2\u597d\u8bc4","companies":"\u4f01\u4e1a\u8bc4\u4ef7","creatorTitle":"\u521b\u4f5c\u8005\u6216\u516c\u4f17\u4eba\u7269","creatorNote":"\u5728\u6b64\u653e\u7f6e\u7ecf\u786e\u8ba4\u7684\u5f15\u8bed\u548c\u5408\u4f5c\u5173\u7cfb\u8bf4\u660e\u3002","guestTitle":"\u987e\u5ba2\u8bc4\u4ef7","guestNote":"\u5728\u6b64\u653e\u7f6e\u7ecf\u6388\u6743\u7684\u987e\u5ba2\u53cd\u9988\u3002","companyTitle":"\u5546\u4e1a\u4f19\u4f34","companyNote":"\u5728\u6b64\u653e\u7f6e\u7ecf\u6838\u5b9e\u7684\u63a8\u8350\uff0c\u5e76\u786e\u8ba4\u53ef\u516c\u5f00\u7ec4\u7ec7\u540d\u79f0\u3002","previous":"\u4e0a\u4e00\u9879","next":"\u4e0b\u4e00\u9879","leadEmail":"\u7535\u5b50\u90ae\u7bb1","leadPhone":"WhatsApp \u624b\u673a\u53f7\u7801","leadAction":"\u83b7\u53d6\u6e05\u5355","leadNote":"\u6f14\u793a\uff0c\u4e0d\u53d1\u9001\u3002","leadDone":"\u6e05\u5355\u5df2\u5c31\u7eea\uff0c\u672a\u53d1\u9001\u8054\u7cfb\u65b9\u5f0f\u3002","leadDownload":"\u4e0b\u8f7d\u6e05\u5355","patternPosition":"\u8bbe\u8ba1\u6a21\u5f0f\u6eda\u52a8\u4f4d\u7f6e","reviewPosition":"\u8bc4\u4ef7\u6eda\u52a8\u4f4d\u7f6e","contactMethod":"\u8054\u7cfb\u65b9\u5f0f","phoneChoice":"\u624b\u673a","emailChoice":"\u90ae\u7bb1","consentPhone":"\u901a\u8fc7 WhatsApp \u8054\u7cfb\u6211","consentEmail":"\u7ed9\u6211\u53d1\u90ae\u4ef6","phoneError":"\u8bf7\u52a0\u4e0a\u56fd\u5bb6\u4ee3\u7801\uff0c\u4f8b\u5982 +256\u3002","browseShort":"\u6d4f\u89c8","emailMode":"\u4f7f\u7528\u7535\u5b50\u90ae\u7bb1","emailRequired":"\u8bf7\u8f93\u5165\u7535\u5b50\u90ae\u7bb1\u3002","emailError":"\u8bf7\u8f93\u5165\u6709\u6548\u7684\u7535\u5b50\u90ae\u7bb1\u3002","phoneRequired":"\u8bf7\u8f93\u5165 WhatsApp \u53f7\u7801\u3002","consentRequired":"\u8bf7\u52fe\u9009\u65b9\u6846\u4ee5\u540c\u610f\u8054\u7cfb\u3002"}};
+const copy={"en":{"brand":"Reference","language":"Language","settings":"Settings","menu":"Menu","title":"Patterns","intro":"Checklist","browse":"Browse patterns","patterns":"Design patterns","description":"Patterns are summarized in your language.","all":"All","navigation":"Navigation","accessibility":"Accessibility","commerce":"Commerce","appearance":"Appearance","hospitality":"Hospitality","theme":"Theme","dark":"Dark","light":"Light","motion":"Motion","system":"Use device setting","reduced":"Reduce motion","close":"Close","count":"{n} patterns","reviews":"Reviews","reviewNote":"Demo collection. These cards show what to collect and are not endorsements.","people":"People you may know","guests":"All the love","companies":"From companies","creatorTitle":"Creator or public figure","creatorNote":"Space for a confirmed quote and any partnership disclosure.","guestTitle":"Guest review","guestNote":"Space for approved feedback from a customer who used the service.","companyTitle":"Business partner","companyNote":"Space for a verified recommendation and permission to name the organization.","previous":"Previous","next":"Next","leadEmail":"Email address","leadPhone":"WhatsApp phone number","leadAction":"Get the checklist","leadNote":"Demo. Nothing sent.","leadDone":"Your checklist is ready. No contact details were sent.","leadDownload":"Download checklist","patternPosition":"Pattern scroll position","reviewPosition":"Review scroll position","contactMethod":"Contact method","phoneChoice":"Phone","emailChoice":"Email","consentPhone":"WhatsApp me","consentEmail":"Email me","phoneError":"Include the country code, for example +256.","browseShort":"Browse","emailMode":"Use email","emailRequired":"Enter your email address.","emailError":"Enter a valid email address.","phoneRequired":"Enter your WhatsApp number.","consentRequired":"Check the box to agree to contact.","patternSearch":"Search patterns","patternSearchFallback":"Improve words for better results","footerLinks":"Site links","footerNotes":"Reference notes","footerTop":"Back to top","evidenceAction":"Acceptance and evidence","sourceLink":"Original reference","patternCore":"core","patternOptional":"optional","checkPassed":"Spam check passed. Tap the arrow to send.","checkFailed":"Spam check could not finish. Tap the arrow to retry.","checking":"Checking for spam?","sending":"Sending?","contactSaved":"Contact saved.","sendFailed":"Could not send. Please try again.","normalMotion":"Normal motion","sectionNav":"On this page","sectionHome":"Home","homePreview":"Browse and download the design checklist.","patternsPreview":"Search and explore the pattern library.","reviewsPreview":"Browse examples of review layouts.","sectionCurrent":"You’re here","more":"More","moreActions":"Actions","moreWhatsApp":"WhatsApp us","morePhone":"Call us","moreEmail":"Email us","moreMap":"Get directions","homeSearch":"Search","browseCategories":"Browse categories","menuBack":"Back","demoDetails":"Sample contact details","demoMap":"Sample Studio, 100 Example Street","searchResults":"Search results","systemShort":"Device","normalShort":"Normal","reducedShort":"Reduced"},"fr":{"brand":"Référentiel","language":"Langue","settings":"Réglages","menu":"Menu","title":"Modèles","intro":"Checklist","browse":"Voir les modèles","patterns":"Modèles de conception","description":"Les mod?les sont r?sum?s dans votre langue.","all":"Tout","navigation":"Navigation","accessibility":"Accessibilité","commerce":"Commerce","appearance":"Apparence","hospitality":"Hôtellerie et restauration","theme":"Thème","dark":"Sombre","light":"Clair","motion":"Animations","system":"Selon l’appareil","reduced":"Réduire les animations","close":"Fermer","count":"{n} modèles","reviews":"Avis","reviewNote":"Exemples de présentation. Ces fiches ne sont pas des recommandations.","people":"Personnalités","guests":"Avis des clients","companies":"Entreprises","creatorTitle":"Créateur ou personnalité","creatorNote":"Emplacement pour une citation approuvée et la mention du partenariat.","guestTitle":"Avis d’un client","guestNote":"Emplacement pour un témoignage client approuvé.","companyTitle":"Partenaire professionnel","companyNote":"Emplacement pour une recommandation vérifiée avec autorisation de citer l’organisation.","previous":"Précédent","next":"Suivant","leadEmail":"Adresse e-mail","leadPhone":"Numéro WhatsApp","leadAction":"Obtenir la liste","leadNote":"Démo. Aucun envoi.","leadDone":"Votre liste est prête. Aucune coordonnée n’a été envoyée.","leadDownload":"Télécharger la liste","patternPosition":"Position dans les modèles","reviewPosition":"Position dans les avis","contactMethod":"Moyen de contact","phoneChoice":"Téléphone","emailChoice":"E-mail","consentPhone":"Via WhatsApp","consentEmail":"Par e-mail","phoneError":"Ajoutez l’indicatif du pays, par exemple +256.","browseShort":"Parcourir","emailMode":"Utiliser l’e-mail","emailRequired":"Saisissez votre adresse e-mail.","emailError":"Saisissez une adresse e-mail valide.","phoneRequired":"Saisissez votre numéro WhatsApp.","consentRequired":"Cochez la case pour accepter d’être contacté.","patternSearch":"Rechercher des mod?les","patternSearchFallback":"Pr?cisez les mots pour de meilleurs r?sultats","footerLinks":"Liens du site","footerNotes":"Notes de r?f?rence","footerTop":"Retour en haut","evidenceAction":"Crit?res et preuves","sourceLink":"R?f?rence originale","patternCore":"essentiel","patternOptional":"facultatif","checkPassed":"V?rification r?ussie. Touchez la fl?che pour envoyer.","checkFailed":"La v?rification a ?chou?. Touchez la fl?che pour r?essayer.","checking":"V?rification en cours?","sending":"Envoi?","contactSaved":"Coordonn?es enregistr?es.","sendFailed":"?chec de l?envoi. R?essayez.","normalMotion":"Animations normales","sectionNav":"Sur cette page","sectionHome":"Accueil","homePreview":"Consultez et téléchargez la liste de contrôle.","patternsPreview":"Recherchez et explorez les modèles.","reviewsPreview":"Découvrez des exemples de présentation des avis.","sectionCurrent":"Vous êtes ici","more":"Plus","moreActions":"Actions","moreWhatsApp":"Écrivez-nous sur WhatsApp","morePhone":"Appelez-nous","moreEmail":"Écrivez-nous","moreMap":"Itinéraire","homeSearch":"Recherche","browseCategories":"Parcourir les catégories","menuBack":"Retour","demoDetails":"Coordonnées fictives","demoMap":"Studio exemple, 100 rue Exemple","searchResults":"Résultats","systemShort":"Appareil","normalShort":"Normal","reducedShort":"Réduit"},"es":{"brand":"Referencia","language":"Idioma","settings":"Ajustes","menu":"Menú","title":"Patrones","intro":"Checklist","browse":"Ver patrones","patterns":"Patrones de diseño","description":"Los patrones se resumen en tu idioma.","all":"Todos","navigation":"Navegación","accessibility":"Accesibilidad","commerce":"Comercio","appearance":"Apariencia","hospitality":"Hostelería","theme":"Tema","dark":"Oscuro","light":"Claro","motion":"Movimiento","system":"Según el dispositivo","reduced":"Reducir movimiento","close":"Cerrar","count":"{n} patrones","reviews":"Reseñas","reviewNote":"Ejemplos de presentación. Estas tarjetas no son recomendaciones.","people":"Personas conocidas","guests":"Opiniones de clientes","companies":"Empresas","creatorTitle":"Creador o figura pública","creatorNote":"Espacio para una cita aprobada y la divulgación de la colaboración.","guestTitle":"Reseña de un cliente","guestNote":"Espacio para una opinión de cliente aprobada.","companyTitle":"Socio comercial","companyNote":"Espacio para una recomendación verificada y permiso para nombrar a la organización.","previous":"Anterior","next":"Siguiente","leadEmail":"Correo electrónico","leadPhone":"Número de WhatsApp","leadAction":"Obtener la lista","leadNote":"Demo. Nada enviado.","leadDone":"Tu lista está lista. No se enviaron datos.","leadDownload":"Descargar la lista","patternPosition":"Posición en patrones","reviewPosition":"Posición en reseñas","contactMethod":"Método de contacto","phoneChoice":"Teléfono","emailChoice":"Correo","consentPhone":"Por WhatsApp","consentEmail":"Por correo","phoneError":"Incluye el código de país, por ejemplo +256.","browseShort":"Explorar","emailMode":"Usar correo","emailRequired":"Introduce tu correo electrónico.","emailError":"Introduce un correo electrónico válido.","phoneRequired":"Introduce tu número de WhatsApp.","consentRequired":"Marca la casilla para aceptar el contacto.","patternSearch":"Buscar patrones","patternSearchFallback":"Ajusta las palabras para obtener mejores resultados","footerLinks":"Enlaces del sitio","footerNotes":"Notas de referencia","footerTop":"Volver arriba","evidenceAction":"Criterios y pruebas","sourceLink":"Referencia original","patternCore":"esencial","patternOptional":"opcional","checkPassed":"Verificaci?n completada. Pulsa la flecha para enviar.","checkFailed":"No se complet? la verificaci?n. Pulsa la flecha para reintentar.","checking":"Verificando?","sending":"Enviando?","contactSaved":"Contacto guardado.","sendFailed":"No se pudo enviar. Int?ntalo de nuevo.","normalMotion":"Movimiento normal","sectionNav":"En esta página","sectionHome":"Inicio","homePreview":"Consulta y descarga la lista de diseño.","patternsPreview":"Busca y explora la biblioteca de patrones.","reviewsPreview":"Explora ejemplos de presentación de reseñas.","sectionCurrent":"Estás aquí","more":"Más","moreActions":"Acciones","moreWhatsApp":"Escríbenos por WhatsApp","morePhone":"Llámanos","moreEmail":"Envíanos un correo","moreMap":"Cómo llegar","homeSearch":"Buscar","browseCategories":"Explorar categorías","menuBack":"Atrás","demoDetails":"Datos de contacto ficticios","demoMap":"Estudio de ejemplo, Calle Ejemplo 100","searchResults":"Resultados","systemShort":"Dispositivo","normalShort":"Normal","reducedShort":"Reducido"},"sw":{"brand":"Marejeo","language":"Lugha","settings":"Mipangilio","menu":"Menyu","title":"Miundo","intro":"Orodha","browse":"Vinjari miundo","patterns":"Miundo ya tovuti","description":"Mifumo imefupishwa kwa lugha yako.","all":"Zote","navigation":"Urambazaji","accessibility":"Ufikivu","commerce":"Biashara","appearance":"Mwonekano","hospitality":"Ukarimu","theme":"Mandhari","dark":"Nyeusi","light":"Nyepesi","motion":"Uhuishaji","system":"Fuata mipangilio ya kifaa","reduced":"Punguza uhuishaji","close":"Funga","count":"Miundo {n}","reviews":"Maoni","reviewNote":"Huu ni mfano wa mpangilio, si mapendekezo halisi.","people":"Watu unaoweza kuwajua","guests":"Maoni ya wateja","companies":"Kampuni","creatorTitle":"Mbunifu au mtu maarufu","creatorNote":"Nafasi ya nukuu iliyoidhinishwa na taarifa ya ushirikiano.","guestTitle":"Maoni ya mteja","guestNote":"Nafasi ya maoni ya mteja yaliyoidhinishwa.","companyTitle":"Mshirika wa biashara","companyNote":"Nafasi ya pendekezo lililothibitishwa na ruhusa ya kutaja shirika.","previous":"Iliyotangulia","next":"Inayofuata","leadEmail":"Anwani ya barua pepe","leadPhone":"Nambari ya WhatsApp","leadAction":"Pata orodha","leadNote":"Onyesho. Hakuna kilichotumwa.","leadDone":"Orodha iko tayari. Hakuna taarifa zilizotumwa.","leadDownload":"Pakua orodha","patternPosition":"Nafasi katika miundo","reviewPosition":"Nafasi katika maoni","contactMethod":"Njia ya mawasiliano","phoneChoice":"Simu","emailChoice":"Barua pepe","consentPhone":"Kwa WhatsApp","consentEmail":"Kwa barua pepe","phoneError":"Jumuisha msimbo wa nchi, kwa mfano +256.","browseShort":"Vinjari","emailMode":"Tumia barua pepe","emailRequired":"Weka anwani yako ya barua pepe.","emailError":"Weka anwani halali ya barua pepe.","phoneRequired":"Weka nambari yako ya WhatsApp.","consentRequired":"Weka tiki ili kukubali kuwasiliana nasi.","patternSearch":"Tafuta mifumo","patternSearchFallback":"Boresha maneno ili kupata matokeo bora","footerLinks":"Viungo vya tovuti","footerNotes":"Maelezo ya marejeo","footerTop":"Rudi juu","evidenceAction":"Vigezo na ushahidi","sourceLink":"Rejeleo asili","patternCore":"muhimu","patternOptional":"hiari","checkPassed":"Ukaguzi umekamilika. Gusa mshale ili kutuma.","checkFailed":"Ukaguzi haukukamilika. Gusa mshale kujaribu tena.","checking":"Inakagua?","sending":"Inatuma?","contactSaved":"Anwani imehifadhiwa.","sendFailed":"Imeshindwa kutuma. Jaribu tena.","normalMotion":"Mwendo wa kawaida","sectionNav":"Katika ukurasa huu","sectionHome":"Mwanzo","homePreview":"Tazama na pakua orodha ya ukaguzi wa usanifu.","patternsPreview":"Tafuta na uchunguze maktaba ya mifumo.","reviewsPreview":"Angalia mifano ya mipangilio ya hakiki.","sectionCurrent":"Uko hapa","more":"Zaidi","moreActions":"Vitendo","moreWhatsApp":"Tuandikie WhatsApp","morePhone":"Tupigie simu","moreEmail":"Tutumie barua pepe","moreMap":"Pata maelekezo","homeSearch":"Tafuta","browseCategories":"Vinjari kategoria","menuBack":"Rudi","demoDetails":"Mawasiliano ya mfano","demoMap":"Studio ya mfano, 100 Mtaa wa Mfano","searchResults":"Matokeo","systemShort":"Kifaa","normalShort":"Kawaida","reducedShort":"Pungufu"},"ar":{"brand":"المرجع","language":"اللغة","settings":"الإعدادات","menu":"القائمة","title":"الأنماط","intro":"القائمة","browse":"تصفّح الأنماط","patterns":"أنماط التصميم","description":"????? ?????? ??????? ?????.","all":"الكل","navigation":"التنقّل","accessibility":"إمكانية الوصول","commerce":"التجارة","appearance":"المظهر","hospitality":"الضيافة","theme":"المظهر","dark":"داكن","light":"فاتح","motion":"الحركة","system":"استخدام إعداد الجهاز","reduced":"تقليل الحركة","close":"إغلاق","count":"عدد الأنماط: {n}","reviews":"المراجعات","reviewNote":"هذه أمثلة للتنسيق وليست توصيات حقيقية.","people":"أشخاص قد تعرفهم","guests":"آراء العملاء","companies":"من الشركات","creatorTitle":"صانع محتوى أو شخصية عامة","creatorNote":"مساحة لاقتباس معتمد والإفصاح عن الشراكة.","guestTitle":"رأي عميل","guestNote":"مساحة لرأي معتمد من عميل استخدم الخدمة.","companyTitle":"شريك أعمال","companyNote":"مساحة لتوصية موثقة مع إذن بذكر اسم المؤسسة.","previous":"السابق","next":"التالي","leadEmail":"البريد الإلكتروني","leadPhone":"رقم هاتف واتساب","leadAction":"احصل على القائمة","leadNote":"عرض تجريبي. لا إرسال.","leadDone":"القائمة جاهزة. لم تُرسل بيانات الاتصال.","leadDownload":"تنزيل القائمة","patternPosition":"موضع عرض الأنماط","reviewPosition":"موضع عرض المراجعات","contactMethod":"طريقة التواصل","phoneChoice":"هاتف","emailChoice":"بريد","consentPhone":"تواصل عبر واتساب","consentEmail":"تواصل بالبريد","phoneError":"أضف رمز الدولة، مثل ‎+256.","browseShort":"تصفّح","emailMode":"استخدام البريد الإلكتروني","emailRequired":"أدخل بريدك الإلكتروني.","emailError":"أدخل بريدًا إلكترونيًا صالحًا.","phoneRequired":"أدخل رقم واتساب.","consentRequired":"حدّد المربع للموافقة على التواصل معك.","patternSearch":"???? ?? ?????","patternSearchFallback":"???? ????? ????? ?????? ??? ????? ????","footerLinks":"????? ??????","footerNotes":"??????? ??????","footerTop":"?????? ??? ??????","evidenceAction":"???????? ???????","sourceLink":"?????? ??????","patternCore":"?????","patternOptional":"???????","checkPassed":"????? ??????. ???? ????? ???????.","checkFailed":"?? ????? ??????. ???? ????? ???????? ??????.","checking":"???? ???????","sending":"???? ????????","contactSaved":"?? ??? ?????? ???????.","sendFailed":"????? ???????. ???? ??????.","normalMotion":"???? ?????","sectionNav":"في هذه الصفحة","sectionHome":"الرئيسية","homePreview":"تصفّح قائمة مراجعة التصميم ونزّلها.","patternsPreview":"ابحث في مكتبة أنماط التصميم واستكشفها.","reviewsPreview":"اطّلع على أمثلة لتنسيق المراجعات.","sectionCurrent":"أنت هنا","more":"المزيد","moreActions":"الإجراءات","moreWhatsApp":"راسلنا على واتساب","morePhone":"اتصل بنا","moreEmail":"راسلنا بالبريد الإلكتروني","moreMap":"احصل على الاتجاهات","homeSearch":"بحث","browseCategories":"تصفّح الفئات","menuBack":"رجوع","demoDetails":"بيانات اتصال تجريبية","demoMap":"استوديو تجريبي، 100 شارع المثال","searchResults":"نتائج البحث","systemShort":"الجهاز","normalShort":"عادي","reducedShort":"مخفض"},"zh-Hans":{"brand":"参考","language":"语言","settings":"设置","menu":"菜单","title":"模式","intro":"清单","browse":"浏览模式","patterns":"设计模式","description":"??????????????","all":"全部","navigation":"导航","accessibility":"无障碍","commerce":"商务","appearance":"外观","hospitality":"餐饮与住宿","theme":"主题","dark":"深色","light":"浅色","motion":"动效","system":"使用设备设置","reduced":"减少动效","close":"关闭","count":"{n} 种模式","reviews":"评价","reviewNote":"这些卡片仅用于展示版式，不是实际推荐。","people":"你可能认识的人","guests":"顾客好评","companies":"企业评价","creatorTitle":"创作者或公众人物","creatorNote":"在此放置经确认的引语和合作关系说明。","guestTitle":"顾客评价","guestNote":"在此放置经授权的顾客反馈。","companyTitle":"商业伙伴","companyNote":"在此放置经核实的推荐，并确认可公开组织名称。","previous":"上一项","next":"下一项","leadEmail":"电子邮箱","leadPhone":"WhatsApp 手机号码","leadAction":"获取清单","leadNote":"演示，不发送。","leadDone":"清单已就绪，未发送联系方式。","leadDownload":"下载清单","patternPosition":"设计模式滚动位置","reviewPosition":"评价滚动位置","contactMethod":"联系方式","phoneChoice":"手机","emailChoice":"邮箱","consentPhone":"通过 WhatsApp 联系我","consentEmail":"给我发邮件","phoneError":"请加上国家代码，例如 +256。","browseShort":"浏览","emailMode":"使用电子邮箱","emailRequired":"请输入电子邮箱。","emailError":"请输入有效的电子邮箱。","phoneRequired":"请输入 WhatsApp 号码。","consentRequired":"请勾选方框以同意联系。","patternSearch":"??????","patternSearchFallback":"?????????????","footerLinks":"????","footerNotes":"????","footerTop":"????","evidenceAction":"???????","sourceLink":"??????","patternCore":"??","patternOptional":"??","checkPassed":"????????????","checkFailed":"?????????????","checking":"?????","sending":"?????","contactSaved":"????????","sendFailed":"?????????","normalMotion":"????","sectionNav":"本页导航","sectionHome":"首页","homePreview":"浏览并下载设计检查清单。","patternsPreview":"搜索和浏览设计模式库。","reviewsPreview":"浏览评价布局示例。","sectionCurrent":"当前位置","more":"更多","moreActions":"操作","moreWhatsApp":"通过 WhatsApp 联系","morePhone":"致电我们","moreEmail":"发送邮件","moreMap":"查看路线","homeSearch":"搜索","browseCategories":"浏览分类","menuBack":"返回","demoDetails":"示例联系方式","demoMap":"示例工作室，示例街100号","searchResults":"搜索结果","systemShort":"设备","normalShort":"正常","reducedShort":"减少"}};
 const get=id=>document.getElementById(id);
 const root=document.documentElement;
+// Keep a touch drag and its settle in one motion, with native scrolling as fallback.
+const pagingPhone=matchMedia('(max-width:699px) and (min-height:561px) and (pointer:coarse)');
+const pageSections=[...document.querySelectorAll('main > .hero, main > .section')];
+let pageGesture;
+let pageFrame;
+function endPageMotion(){
+  cancelAnimationFrame(pageFrame);
+  pageFrame=undefined;
+  delete root.dataset.pageMoving;
+}
+document.addEventListener('touchstart',event=>{
+  endPageMotion();
+  pageGesture=undefined;
+  if(!pagingPhone.matches||root.dataset.motion==='reduced'||matchMedia('(prefers-reduced-motion: reduce)').matches
+    || event.touches.length!==1||event.target.closest('input,button,a,select,textarea,dialog,.filters,.footer-links,.rail-scrubber,.controls'))return;
+  const index=pageSections.findIndex(section=>Math.abs(section.getBoundingClientRect().top)<4
+    && section.offsetHeight<=innerHeight+4);
+  if(index<0)return;
+  const touch=event.touches[0];
+  pageGesture={index,x:touch.clientX,y:touch.clientY,top:scrollY,started:performance.now(),distance:0,active:false};
+},{passive:true});
+document.addEventListener('touchmove',event=>{
+  const gesture=pageGesture;
+  if(!gesture)return;
+  if(event.touches.length!==1||!event.cancelable){pageGesture=undefined;endPageMotion();return}
+  const touch=event.touches[0];
+  const distance=gesture.y-touch.clientY;
+  if(!gesture.active){
+    if(gesture.top<=1&&distance<0){pageGesture=undefined;return}
+    if(Math.abs(distance)<=Math.abs(touch.clientX-gesture.x)){pageGesture=undefined;return}
+    gesture.active=true;
+    root.dataset.pageMoving='';
+  }
+  event.preventDefault();
+  gesture.distance=distance;
+  const next=pageSections[gesture.index+Math.sign(distance)];
+  const limit=next?Math.abs(next.getBoundingClientRect().top+scrollY-gesture.top):0;
+  scrollTo({top:gesture.top+Math.sign(distance)*Math.min(Math.abs(distance),limit),behavior:'instant'});
+},{passive:false});
+function settlePage(event){
+  const gesture=pageGesture;
+  pageGesture=undefined;
+  if(!gesture?.active)return;
+  const distance=Math.abs(gesture.distance);
+  const velocity=distance/Math.max(1,performance.now()-gesture.started);
+  const advances=event.type==='touchend'&&(distance>=innerHeight*.22||(distance>=24&&velocity>=.45));
+  const next=advances?pageSections[gesture.index+Math.sign(gesture.distance)]:null;
+  const target=next?next.getBoundingClientRect().top+scrollY:gesture.top;
+  const start=scrollY;
+  const duration=Math.max(180,Math.min(340,180+Math.abs(target-start)*.22));
+  const started=performance.now();
+  function frame(now){
+    const progress=Math.min(1,(now-started)/duration);
+    const eased=progress*progress*(3-2*progress);
+    scrollTo({top:start+(target-start)*eased,behavior:'instant'});
+    if(progress<1)pageFrame=requestAnimationFrame(frame);
+    else endPageMotion();
+  }
+  pageFrame=requestAnimationFrame(frame);
+}
+document.addEventListener('touchend',settlePage,{passive:true});
+document.addEventListener('touchcancel',settlePage,{passive:true});
+
 const filters=[...document.querySelectorAll('[data-filter]')];
 for(const strip of document.querySelectorAll('.filters'))strip.addEventListener('focusin',event=>{
   const item=event.target;
+  if(!item.matches(':focus-visible'))return;
   const bounds=strip.getBoundingClientRect();
   const target=item.getBoundingClientRect();
   if(target.left<bounds.left||target.right>bounds.right)item.scrollIntoView({inline:'nearest',block:'nearest',behavior:'instant'});
 });
 const cards=[...document.querySelectorAll('[data-topic]')];
+const patternTranslations={"fr":{"language":["Changer de langue","Gardez les raccourcis fr?quents visibles et les liens secondaires dans un menu."],"drawer":["Menu ? deux niveaux","Pr?sentez un index de cat?gories et un niveau de d?tail ? la fois."],"mega":["Navigation visuelle par cat?gorie","Adaptez le panneau ? son contenu."],"settings":["Th?me et animations","Placez un bouton R?glages visible."],"booking":["Achat ou r?servation toujours accessible","Affichez le bouton, le prix et les frais r?currents ensemble."],"cards":["Comparer depuis la liste","Utilisez des ic?nes simples avec des libell?s."],"consent":["Fermeture claire du consentement","Utilisez un bouton de fermeture accessible et indiquez son effet."],"hero":["Ouverture centr?e sur le visuel","Utilisez une image ou une vid?o dominante."],"help":["Chat qui laisse les commandes accessibles","Libellez le bouton et clarifiez les commandes du panneau."],"restaurant":["Menu et r?servation","Associez une image du caf? ? un acc?s direct ? la r?servation."],"compact-mobile-filters":["Filtres mobiles compacts","Gardez la navigation fr?quente dans la zone inf?rieure."],"inline-hero-signup":["Inscription sous la promesse","Placez un formulaire court sous la promesse si l?inscription est prioritaire."]},"es":{"language":["Cambio de idioma visible","Mant?n visibles los accesos frecuentes y re?ne los enlaces secundarios en un men?."],"drawer":["Men? de dos niveles","Muestra un ?ndice de categor?as y un nivel de detalle a la vez."],"mega":["Navegaci?n visual por categor?as","Ajusta el panel a su contenido."],"settings":["Tema y movimiento","Coloca un bot?n de ajustes visible."],"booking":["Compra o reserva siempre accesible","Muestra juntos el bot?n, el precio y los costes recurrentes."],"cards":["Comparar desde la lista","Usa iconos sencillos con etiquetas."],"consent":["Cierre claro del aviso de consentimiento","Ofrece un bot?n de cierre accesible e indica su efecto."],"hero":["Apertura centrada en la imagen","Usa una imagen o un v?deo dominante."],"help":["Chat que deja libres los controles","Etiqueta el bot?n y aclara los controles del panel."],"restaurant":["Men? y reservas","Combina una imagen del caf? con un acceso directo a la reserva."],"compact-mobile-filters":["Filtros m?viles compactos","Mant?n la navegaci?n frecuente en la zona inferior."],"inline-hero-signup":["Registro debajo de la propuesta","Coloca un formulario breve debajo de la propuesta si registrarse es el objetivo principal."]},"sw":{"language":["Chaguo la lugha linaloonekana","Weka njia za mkato zinazoletumika mara nyingi wazi na viungo vingine kwenye menyu."],"drawer":["Menyu ya ngazi mbili","Onyesha orodha ya kategoria na ngazi moja ya maelezo kwa wakati."],"mega":["Urambazaji wa kategoria kwa picha","Linganisha ukubwa wa paneli na maudhui yake."],"settings":["Mandhari na mwendo","Weka kitufe cha mipangilio kinachoonekana."],"booking":["Ununuzi au uhifadhi unaofikika","Onyesha kitufe, bei na gharama zinazojirudia pamoja."],"cards":["Linganisha kutoka kwenye orodha","Tumia ikoni rahisi zenye lebo."],"consent":["Kufunga ujumbe wa idhini kwa uwazi","Weka kitufe cha kufunga kinachofikika na eleza matokeo yake."],"hero":["Utangulizi unaoongozwa na picha","Tumia picha au video moja kuu."],"help":["Gumzo lisilofunika vidhibiti","Weka lebo kwenye kitufe na vidhibiti vilivyo wazi."],"restaurant":["Menyu na uhifadhi","Onyesha picha ya mkahawa pamoja na njia ya kuhifadhi nafasi."],"compact-mobile-filters":["Vichujio vifupi vya simu","Weka vitufe vinavyotumika mara nyingi sehemu ya chini."],"inline-hero-signup":["Usajili chini ya ahadi","Weka fomu fupi chini ya ahadi ikiwa usajili ndio lengo kuu."]},"ar":{"language":["????? ????? ?????","???? ?????????? ???????? ????? ??? ??????? ???????? ?? ?????."],"drawer":["????? ???? ????????","???? ???? ?????? ?????? ?????? ?? ???????? ?? ?? ???."],"mega":["???? ???? ??? ?????","???? ??? ?????? ??????? ????????."],"settings":["?????? ???????","?? ?? ??????? ??????."],"booking":["?????? ?? ????? ?? ?????? ????","???? ?? ?????? ?????? ????????? ???????? ????."],"cards":["???????? ?? ???????","?????? ?????? ????? ?? ??????."],"consent":["????? ????? ???????? ?????","???? ?? ????? ???? ?????? ???? ????? ????."],"hero":["?????? ????? ??? ??????","?????? ???? ?? ????? ??????? ??????."],"help":["?????? ?? ???? ????? ??????","???? ?? ???????? ????? ????? ??????."],"restaurant":["??????? ??????","???? ???? ?????? ????? ???? ?????."],"compact-mobile-filters":["????? ????? ??????","?? ?????? ?????? ???????? ?? ????? ??????."],"inline-hero-signup":["??????? ??? ?????","?? ??????? ?????? ??? ????? ??? ??? ??????? ?? ????? ???????."]},"zh-Hans":{"language":["???????","?????????????????????????"],"drawer":["??????","????????????????"],"mega":["???????","??????????"],"settings":["???????","????????????"],"booking":["?????????","???????????????????"],"cards":["??????","??????????????"],"consent":["????????","??????????????????????"],"hero":["????????","??????????????"],"help":["????????","??????????????????"],"restaurant":["?????","??????????????"],"compact-mobile-filters":["????????","????????????"],"inline-hero-signup":["???????????","???????????????????????"]}};
+const hospitalityTranslations={"es":{"palette-hero":["Composición de portada con la paleta","Da prioridad a la emoción de la visita."],"adaptive-photo-catalog":["Fotos cuadradas adaptables","Da prioridad a las fotos en el menú."],"dish-detail-panel":["Detalles del plato","Abre la ficha desde el botón más."],"restaurant-flow":["Menú y reservas en varios idiomas","Usa datos confirmados y accesos claros."]},"fr":{"palette-hero":["Image d’accueil et palette","Composez l’image autour de l’émotion recherchée."],"adaptive-photo-catalog":["Photos carrées adaptatives","Donnez la priorité aux photos du menu."],"dish-detail-panel":["Détails du plat","Ouvrez les détails avec le bouton plus."],"restaurant-flow":["Menu et réservation multilingues","Utilisez des informations vérifiées et des accès clairs."]},"sw":{"palette-hero":["Picha ya mwanzo na rangi","Tumia picha inayoonyesha hisia za ziara."],"adaptive-photo-catalog":["Picha za mraba zinazobadilika","Zipe picha za chakula nafasi zaidi."],"dish-detail-panel":["Maelezo ya chakula","Fungua maelezo kwa kitufe cha kuongeza."],"restaurant-flow":["Menyu na uhifadhi kwa lugha mbalimbali","Tumia taarifa zilizothibitishwa na viungo wazi."]},"ar":{"palette-hero":["الصورة الرئيسية ولوحة الألوان","اجعل الصورة تعبر عن إحساس الزيارة."],"adaptive-photo-catalog":["صور مربعة متكيفة","أعط صور الأطباق الأولوية."],"dish-detail-panel":["تفاصيل الطبق","افتح التفاصيل بزر الإضافة."],"restaurant-flow":["القائمة والحجز بلغات متعددة","استخدم معلومات مؤكدة ومسارات واضحة."]},"zh-Hans":{"palette-hero":["首屏构图与配色","让首屏照片传达用餐体验。"],"adaptive-photo-catalog":["自适应方形菜品照片","让菜品照片成为菜单的焦点。"],"dish-detail-panel":["菜品详情","用加号按钮打开详情。"],"restaurant-flow":["多语言菜单与预订","使用已核实的信息和清晰的入口。"]}};
+for(const [locale,labels] of Object.entries(hospitalityTranslations)){
+  Object.assign(patternTranslations[locale],labels);
+}
+const originalPatterns=cards.map(card=>({
+  card,
+  title:card.querySelector('h3').textContent,
+  summary:card.querySelector('p:not(.kicker)').textContent,
+  status:card.querySelector('.kicker').textContent.split(' / ')[0]
+}));
+function translatePatterns(locale){
+  const labels=copy[locale];
+  for(const {card,title,summary,status} of originalPatterns){
+    const text=patternTranslations[locale]?.[card.id.slice(8)]??[title,summary];
+    card.lang=locale;
+    card.dir=root.dir;
+    card.querySelector('h3').textContent=text[0];
+    card.querySelector('p:not(.kicker)').textContent=text[1];
+    card.querySelector('.kicker').textContent=labels[status==='core'?'patternCore':'patternOptional']+' / '+labels[card.dataset.topic];
+    card.querySelector('[data-pattern-detail]').textContent=labels.evidenceAction+' '+String.fromCodePoint(8594);
+  }
+}
 const locales=[...document.querySelectorAll('[data-locale]')];
 const themes=[...document.querySelectorAll('input[name="theme"]')];
 const motionOptions=[...document.querySelectorAll('input[name="motion"]')];
@@ -251,23 +672,40 @@ let openPanel=null;
 function read(id){try{return localStorage.getItem('reference-'+id)}catch{return null}}
 function write(id,value){try{localStorage.setItem('reference-'+id,value)}catch{}}
 function updateCount(){get('count').textContent=copy[root.lang].count.replace('{n}',new Intl.NumberFormat(root.lang).format(cards.filter(card=>!card.hidden).length))}
+function refreshLeadFeedback(){
+  const feedback=get('lead-feedback');
+  if(feedback)feedback.textContent=copy[root.lang][feedback.dataset.message]??'';
+}
+function setLeadFeedback(message){
+  get('lead-feedback').dataset.message=message;
+  refreshLeadFeedback();
+}
 function setLanguage(value){
   root.lang=value;
   root.dir=value==='ar'?'rtl':'ltr';
   document.title=copy[value].brand;
+  get('pattern-search').placeholder=copy[value].patternSearch;
+  get('home-search-input').placeholder=copy[value].patternSearch;
+  get('pattern-search-form').setAttribute('aria-label',copy[value].patternSearch);
+  if(get('pattern-search-feedback').textContent)get('pattern-search-feedback').textContent=copy[value].patternSearchFallback;
   for(const node of document.querySelectorAll('[data-text]'))node.textContent=copy[value][node.dataset.text];
   for(const node of document.querySelectorAll('[data-label]'))node.setAttribute('aria-label',copy[value][node.dataset.label]);
   for(const button of locales)button.setAttribute('aria-pressed',String(button.dataset.locale===value));
   const current=get('current-language');
   current.textContent=locales.find(button=>button.dataset.locale===value).textContent;
   current.lang=value;
-  if(!get('lead-result').hidden)get('lead-status').textContent=copy[value].leadDone;
+  if(!get('lead-result').hidden)get('lead-status').textContent=copy[value]['leadDone'];
   if(document.getElementById('lead-contact')){
     syncLeadCopy();
     for(const error of document.querySelectorAll('#hero-lead .lead-error')){
       if(error.dataset.issue)error.textContent=copy[value][error.dataset.issue];
     }
   }
+  queueSectionNavigation();
+  translatePatterns(value);
+  for(const rail of document.querySelectorAll('.card-rail'))reserveRailHeight(rail);
+  if(patternSearch.value)filterPatterns();
+  refreshLeadFeedback();
   updateCount();
 }
 function setTheme(value){
@@ -277,7 +715,7 @@ function setTheme(value){
 }
 
 function positionPanel(){
-  if(!openPanel)return;
+  if(!openPanel||mobileNavigation.matches)return;
   const {trigger,panel}=openPanel;
   const anchor=trigger.getBoundingClientRect();
   const direction=root.dir;
@@ -287,7 +725,7 @@ function positionPanel(){
   const visibleTop=viewport?.offsetTop??0;
   const visibleWidth=viewport?.width??document.documentElement.clientWidth;
   const visibleHeight=viewport?.height??document.documentElement.clientHeight;
-  const width=Math.max(0,Math.min(292,visibleWidth-2*margin));
+  const width=Math.max(0,Math.min(panel.id==='settings'?252:292,visibleWidth-2*margin));
   panel.style.setProperty('--flyout-width',width+'px');
   const desiredLeft=direction==='rtl'?anchor.left:anchor.right-width;
   const left=Math.max(visibleLeft+margin,Math.min(desiredLeft,visibleLeft+visibleWidth-margin-width));
@@ -301,30 +739,53 @@ function positionPanel(){
   panel.style.setProperty('--flyout-top',top+'px');
   panel.style.setProperty('--flyout-left',left+'px');
 }
+function motionReduced(){
+  return root.dataset.motion==='reduced'||matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+const closingPopups=new WeakMap();
+function dismissPopup(panel,restore=true){
+  if(!panel.open)return Promise.resolve();
+  if(closingPopups.has(panel))return closingPopups.get(panel);
+  const finish=()=>{
+    closingPopups.delete(panel);
+    if(openPanel?.panel===panel)closePanel(restore);
+    else panel.close();
+  };
+  if(motionReduced()){finish();return Promise.resolve()}
+  const end=panel.id==='home-search-panel'?'0 -100%':mobileNavigation.matches?'0 12px':panel.matches('.flyout')?'0 -5px':root.dir==='rtl'?'-12% 0':'12% 0';
+  const current=getComputedStyle(panel);
+  const animation=panel.animate([{translate:current.translate,opacity:current.opacity},{translate:end,opacity:0}],{duration:190,easing:'cubic-bezier(.4,0,.7,1)',fill:'forwards'});
+  const pending=animation.finished.catch(()=>{}).then(()=>{finish();animation.cancel()});
+  closingPopups.set(panel,pending);
+  return pending;
+}
 function closePanel(restore=false){
   if(!openPanel)return;
   const {trigger,panel}=openPanel;
   openPanel=null;
   trigger.setAttribute('aria-expanded','false');
+  if(panel.open)panel.close();
   panel.hidden=true;
   if(restore)trigger.focus({preventScroll:true});
 }
 for(const trigger of document.querySelectorAll('.disclosure-trigger')){
   const panel=get(trigger.getAttribute('aria-controls'));
   trigger.addEventListener('click',()=>{
-    if(openPanel?.trigger===trigger){closePanel();return}
+    if(openPanel?.trigger===trigger){dismissPopup(panel);return}
     closePanel();
     openPanel={trigger,panel};
     panel.hidden=false;
     trigger.setAttribute('aria-expanded','true');
+    if(mobileNavigation.matches)panel.showModal();
+    else panel.show();
     positionPanel();
   });
 }
 document.addEventListener('pointerdown',event=>{
-  if(openPanel&&!openPanel.panel.contains(event.target)&&!openPanel.trigger.contains(event.target))closePanel();
+  if(!mobileNavigation.matches&&openPanel&&!openPanel.panel.contains(event.target)&&!openPanel.trigger.contains(event.target))dismissPopup(openPanel.panel,false);
 });
 document.addEventListener('focusin',event=>{
-  if(openPanel&&!openPanel.panel.contains(event.target)&&!openPanel.trigger.contains(event.target))closePanel();
+  if(!mobileNavigation.matches&&openPanel&&!openPanel.panel.contains(event.target)&&!openPanel.trigger.contains(event.target))dismissPopup(openPanel.panel,false);
   if(mobileNavigation.matches&&event.target instanceof HTMLElement&&!utilities.contains(event.target)&&!event.target.closest('dialog')){
     const rect=event.target.getBoundingClientRect();
     const bar=utilities.getBoundingClientRect();
@@ -332,9 +793,32 @@ document.addEventListener('focusin',event=>{
   }
 });
 document.addEventListener('keydown',event=>{
-  if(event.key==='Escape'&&openPanel){event.preventDefault();closePanel(true)}
+  if(event.key==='Escape'&&openPanel){event.preventDefault();dismissPopup(openPanel.panel)}
 });
-mobileNavigation.addEventListener('change',placeNavigation);
+for(const panel of document.querySelectorAll('.popup-sheet')){
+  panel.querySelector('[data-close-popup]').addEventListener('click',()=>dismissPopup(panel));
+  panel.addEventListener('cancel',event=>{event.preventDefault();dismissPopup(panel)});
+  panel.addEventListener('submit',event=>{
+    if(event.target.getAttribute('method')==='dialog'){event.preventDefault();dismissPopup(panel)}
+  });
+  panel.addEventListener('wheel',event=>{
+    if(event.target===panel)event.preventDefault();
+  },{passive:false});
+  panel.addEventListener('close',()=>{
+    if(!panel.open&&openPanel?.panel===panel)closePanel(true);
+  });
+  panel.addEventListener('click',event=>{
+    if(!panel.matches(':modal')||event.target!==panel)return;
+    const bounds=panel.getBoundingClientRect();
+    if(event.clientY>=bounds.top&&event.clientY<=bounds.bottom&&event.clientX>=bounds.left&&event.clientX<=bounds.right)return;
+    dismissPopup(panel);
+  });
+}
+mobileNavigation.addEventListener('change',()=>{
+  closePanel();
+  for(const panel of document.querySelectorAll('.popup-sheet[open]'))panel.close();
+  placeNavigation();
+});
 if('ResizeObserver' in window)new ResizeObserver(sizeNavigation).observe(utilities);
 placeNavigation();
 window.addEventListener('resize',positionPanel);
@@ -342,17 +826,19 @@ window.addEventListener('scroll',positionPanel,{passive:true});
 viewport?.addEventListener('resize',positionPanel);
 viewport?.addEventListener('scroll',positionPanel);
 const savedLanguage=read('language');
-setLanguage(Object.hasOwn(copy,savedLanguage)?savedLanguage:'en');
+
 setTheme(read('theme')==='light'?'light':'dark');
-setMotion(read('motion')==='reduced'?'reduced':'system');
+const savedMotion=read('motion');
+setMotion(['normal','reduced'].includes(savedMotion)?savedMotion:'system');
 for(const button of locales)button.addEventListener('click',()=>{
   setLanguage(button.dataset.locale);
   write('language',button.dataset.locale);
-  closePanel(true);
+  if(openPanel)dismissPopup(openPanel.panel);
 });
 for(const radio of themes)radio.addEventListener('change',()=>{setTheme(radio.value);write('theme',radio.value)});
 function setMotion(value){
   root.dataset.motion=value;
+  if(value==='reduced'){pageGesture=undefined;endPageMotion()}
   for(const radio of motionOptions)radio.checked=radio.value===value;
 }
 for(const radio of motionOptions)radio.addEventListener('change',()=>{setMotion(radio.value);write('motion',radio.value)});
@@ -385,48 +871,305 @@ themeControl.addEventListener('click',event=>{
     write('theme',value);
   }
 });
-for(const filter of filters)filter.addEventListener('click',()=>{
-  for(const button of filters)button.setAttribute('aria-pressed',String(button===filter));
-  for(const card of cards)card.hidden=filter.dataset.filter!=='all'&&card.dataset.topic!==filter.dataset.filter;
-  updateCount();
+const patternSearch=get('pattern-search');
+const patternSearchFeedback=get('pattern-search-feedback');
+function searchWords(value){
+  return value.normalize('NFKD').replace(/\p{M}/gu,'').toLocaleLowerCase()
+    .match(/[\p{L}\p{N}]+/gu)??[];
+}
+function patternIndex(){
+  return originalPatterns.map(({card,title,summary})=>{
+    const localizedTitle=card.querySelector('h3').textContent;
+    const localizedSummary=card.querySelector('p:not(.kicker)').textContent;
+    return {
+      card,
+      title:searchWords(localizedTitle),
+      words:searchWords([localizedTitle,localizedSummary,copy[root.lang][card.dataset.topic],title,summary,card.dataset.topic].join(' ')),
+    };
+  });
+}
+function similarity(query,word){
+  if(word===query)return 20;
+  if(word.startsWith(query))return 12;
+  if(word.includes(query))return 8;
+  if(query.length<2)return 0;
+  let shared=0;
+  for(let i=0;i<query.length-1;i++){
+    if(word.includes(query.slice(i,i+2)))shared++;
+  }
+  if(shared)return 3+4*shared/(query.length-1);
+  return [...new Set(query)].some(letter=>word.includes(letter))?1:0;
+}
+function rankPatterns(query,topic='all'){
+  const terms=searchWords(query);
+  const index=patternIndex();
+  const candidates=index.filter(({card})=>topic==='all'||card.dataset.topic===topic);
+  const ranked=(candidates.length?candidates:index).map(item=>{
+    const exact=terms.every(term=>item.words.includes(term));
+    const score=terms.reduce((total,term)=>total+Math.max(0,...item.words.map(word=>similarity(term,word)),...item.title.map(word=>similarity(term,word)*1.3)),0);
+    return {...item,exact,score};
+  });
+  const direct=ranked.filter(item=>item.exact);
+  const fallback=terms.length>0&&!direct.length;
+  const results=(fallback?ranked:direct).sort((a,b)=>b.score-a.score);
+  return {displayed:fallback?results.slice(0,4):results,fallback};
+}
+function filterPatterns(){
+  const topic=filters.find(button=>button.getAttribute('aria-pressed')==='true').dataset.filter;
+  const {displayed,fallback}=rankPatterns(patternSearch.value,topic);
+  for(const card of cards)card.hidden=true;
   const rail=get('pattern-rail');
+  for(const {card} of displayed){card.hidden=false;rail.append(card)}
+  patternSearchFeedback.textContent=fallback?copy[root.lang].patternSearchFallback:'';
+  updateCount();
   rail.scrollLeft=0;
   railState(rail);
+}
+get('pattern-search-form').addEventListener('submit',event=>event.preventDefault());
+patternSearch.addEventListener('input',filterPatterns);
+let searchBlurTimer;
+patternSearch.addEventListener('focus',()=>{
+  clearTimeout(searchBlurTimer);
+  root.dataset.searchEditing='';
+});
+patternSearch.addEventListener('blur',()=>{
+  searchBlurTimer=setTimeout(()=>delete root.dataset.searchEditing,250);
+});
+for(const filter of filters)filter.addEventListener('click',()=>{
+  for(const button of filters)button.setAttribute('aria-pressed',String(button===filter));
+  filterPatterns();
 });
 document.querySelector('[data-open="drawer"]').addEventListener('click',()=>{closePanel();get('drawer').showModal()});
-for(const link of get('drawer').querySelectorAll('nav a'))link.addEventListener('click',()=>get('drawer').close());
+const sectionDestinations=[
+  {id:'top',box:document.querySelector('.hero'),label:'sectionHome'},
+  {id:'patterns',box:get('patterns'),label:'patterns'},
+  {id:'reviews',box:get('reviews'),label:'reviews'}
+];
+const sectionLinks=[...document.querySelectorAll('[data-section-link]')];
+let activeSection;
+let sectionFrame;
+function updateSectionNavigation(){
+  sectionFrame=undefined;
+  const readingLine=window.innerHeight*.44;
+  const destination=sectionDestinations.find(({box})=>box.getBoundingClientRect().bottom>readingLine)
+    ??sectionDestinations.at(-1);
+  if(activeSection!==destination){
+    activeSection=destination;
+    for(const link of sectionLinks){
+      if(link.hash==='#'+destination.id)link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
+    }
+  }
+  get('menu-location').textContent=copy[root.lang][destination.label];
+}
+function queueSectionNavigation(){
+  if(sectionFrame===undefined)sectionFrame=requestAnimationFrame(updateSectionNavigation);
+}
+window.addEventListener('scroll',queueSectionNavigation,{passive:true});
+window.addEventListener('resize',queueSectionNavigation);
+function jumpToSection(hash){
+  const target=get(hash.slice(1));
+  if(location.hash!==hash)history.pushState(null,'',hash);
+  const heading=target.id==='top'?get('title'):target.querySelector(':scope > h2');
+  heading?.setAttribute('tabindex','-1');
+  heading?.focus({preventScroll:true});
+  target.scrollIntoView({block:'start',behavior:motionReduced()?'instant':'smooth'});
+  queueSectionNavigation();
+}
+for(const link of sectionLinks)link.addEventListener('click',async event=>{
+  if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+  event.preventDefault();
+  await dismissPopup(get('drawer'));
+  jumpToSection(link.hash);
+});
+// Supply real destination URLs from the site configuration. Omitted actions stay hidden.
+const moreActionUrls={whatsapp:'',phone:'',email:'',map:''};
+for(const action of document.querySelectorAll('[data-more-action]')){
+  const href=moreActionUrls[action.dataset.moreAction];
+  if(!href)continue;
+  action.href=href;
+  action.hidden=false;
+  document.querySelector('[data-demo-action="'+action.dataset.moreAction+'"]').hidden=true;
+}
+for(const action of document.querySelectorAll('.more-action-list a')){
+  action.addEventListener('click',()=>dismissPopup(get('drawer')));
+}
+const demoValues={whatsapp:'+1 202-555-0146',phone:'+1 202-555-0146',email:'hello@example.com'};
+for(const action of document.querySelectorAll('[data-demo-action]')){
+  action.addEventListener('click',()=>{
+    const key=action.dataset.demoAction;
+    get('more-demo-status').textContent=copy[root.lang].demoDetails+' '+(demoValues[key]??copy[root.lang].demoMap);
+  });
+}
+const drawer=get('drawer');
+const drawerRoot=drawer.querySelector('[data-menu-view="root"]');
+const drawerDetail=drawer.querySelector('[data-menu-view="detail"]');
+const drawerBack=get('drawer-back');
+const drawerView=get('drawer-view');
+const menuPath=[];
+function menuList(items){
+  const list=document.createElement('ul');
+  list.className='drawer-items';
+  for(const [label,select] of items){
+    const item=document.createElement('li');
+    const button=document.createElement('button');
+    button.type='button';
+    button.textContent=label;
+    button.addEventListener('click',select);
+    item.append(button);
+    list.append(item);
+  }
+  return list;
+}
+function renderMenu(){
+  const stage=menuPath.at(-1);
+  drawerRoot.hidden=Boolean(stage);
+  drawerDetail.hidden=!stage;
+  if(!stage){get('drawer-explore').focus({preventScroll:true});return}
+  const title=document.createElement('h3');
+  const labels=copy[root.lang];
+  if(stage.kind==='categories'){
+    title.textContent=labels.browseCategories;
+    const topics=[...new Set(cards.map(card=>card.dataset.topic))];
+    drawerView.replaceChildren(title,menuList(topics.map(topic=>[labels[topic],()=>{
+      menuPath.push({kind:'topic',topic});
+      renderMenu();
+    }])));
+  }else if(stage.kind==='topic'){
+    title.textContent=labels[stage.topic];
+    drawerView.replaceChildren(title,menuList(cards.filter(card=>card.dataset.topic===stage.topic).map(card=>[
+      card.querySelector('h3').textContent,()=>{menuPath.push({kind:'card',card});renderMenu();}
+    ])));
+  }else{
+    title.textContent=stage.card.querySelector('h3').textContent;
+    const summary=document.createElement('p');
+    summary.textContent=stage.card.querySelector('p:not(.kicker)').textContent;
+    const source=stage.card.querySelector('template').content.querySelector('a').cloneNode(true);
+    source.textContent=labels.sourceLink;
+    drawerView.replaceChildren(title,summary,source);
+  }
+  drawer.querySelector('.popup-content').scrollTop=0;
+  if(!motionReduced())drawerView.animate([{opacity:.6,translate:'8px 0'},{opacity:1,translate:'0 0'}],{duration:160,easing:'ease-out'});
+  drawerBack.focus({preventScroll:true});
+}
+get('drawer-explore').addEventListener('click',()=>{
+  menuPath.push({kind:'categories'});
+  renderMenu();
+});
+drawerBack.addEventListener('click',()=>{menuPath.pop();renderMenu()});
+drawer.addEventListener('close',()=>{
+  menuPath.length=0;
+  drawerRoot.hidden=false;
+  drawerDetail.hidden=true;
+  drawer.querySelector('.popup-content').scrollTop=0;
+  get('more-demo-status').textContent=copy[root.lang].demoDetails;
+});
+const homeSearchPanel=get('home-search-panel');
+const homeSearchInput=get('home-search-input');
+const homeSearchResults=get('home-search-results');
+function renderHomeSearch(){
+  const {displayed,fallback}=rankPatterns(homeSearchInput.value);
+  const labels=copy[root.lang];
+  homeSearchResults.replaceChildren();
+  homeSearchResults.setAttribute('aria-label',labels.searchResults);
+  get('home-search-feedback').textContent=fallback?labels.patternSearchFallback:'';
+  for(const {card} of displayed.slice(0,5)){
+    const item=document.createElement('li');
+    const button=document.createElement('button');
+    button.type='button';
+    button.textContent=card.querySelector('h3').textContent;
+    button.addEventListener('click',()=>submitHomeSearch(button.textContent));
+    item.append(button);
+    homeSearchResults.append(item);
+  }
+}
+async function submitHomeSearch(query){
+  for(const filter of filters)filter.setAttribute('aria-pressed',String(filter.dataset.filter==='all'));
+  patternSearch.value=query;
+  filterPatterns();
+  await dismissPopup(homeSearchPanel);
+  jumpToSection('#patterns');
+}
+get('home-search-trigger').addEventListener('click',()=>{
+  closePanel();
+  homeSearchInput.value=patternSearch.value;
+  renderHomeSearch();
+  homeSearchPanel.showModal();
+});
+homeSearchInput.addEventListener('input',renderHomeSearch);
+homeSearchPanel.addEventListener('keydown',event=>{
+  if(event.key==='Escape'){event.preventDefault();dismissPopup(homeSearchPanel)}
+});
+get('home-search-form').addEventListener('submit',event=>{event.preventDefault();submitHomeSearch(homeSearchInput.value)});
 const detail=get('pattern-detail');
 for(const button of document.querySelectorAll('[data-pattern-detail]'))button.addEventListener('click',()=>{
   const card=button.closest('article');
   get('pattern-detail-title').textContent=card.querySelector('h3').textContent;
-  get('pattern-detail-body').replaceChildren(card.querySelector('template').content.cloneNode(true));
+  const body=get('pattern-detail-body');
+  const content=card.querySelector('template').content.cloneNode(true);
+  detail.lang=root.lang;
+  body.dir=root.dir;
+  get('pattern-detail-title').dir=root.dir;
+  if(root.lang==='en'){
+    body.replaceChildren(content);
+  }else{
+    const summary=document.createElement('p');
+    summary.textContent=card.querySelector('p:not(.kicker)').textContent;
+    const source=content.querySelector('a');
+    if(source)source.textContent=copy[root.lang].sourceLink;
+    body.replaceChildren(summary,...(source?[source]:[]),...content.querySelectorAll('.pattern-example'));
+  }
   detail.showModal();
 });
 const guides=new Map([...document.querySelectorAll("[data-scroll-guide]")].map(input=>[input.dataset.scrollGuide,input]));
+function railStops(rail){
+  const bounds=rail.getBoundingClientRect();
+  const center=bounds.left+bounds.width/2;
+  const direction=getComputedStyle(rail).direction==='rtl'?-1:1;
+  const maximum=Math.max(0,rail.scrollWidth-rail.clientWidth);
+  const stops=[...rail.querySelectorAll('article:not([hidden])')].map(card=>{
+    const rect=card.getBoundingClientRect();
+    const ideal=direction*(rail.scrollLeft+rect.left+rect.width/2-center);
+    return direction*Math.round(Math.min(maximum,Math.max(0,ideal)));
+  });
+  return [...new Set(stops)];
+}
+function reserveRailHeight(rail){
+  const previousScroll=rail.scrollLeft;
+  const hidden=[...rail.querySelectorAll('article[hidden]')];
+  rail.style.minBlockSize='';
+  for(const card of hidden)card.hidden=false;
+  const height=rail.getBoundingClientRect().height;
+  for(const card of hidden)card.hidden=true;
+  rail.style.minBlockSize=height+'px';
+  rail.scrollLeft=previousScroll;
+}
 function railState(rail){
-  const offset=Math.abs(rail.scrollLeft);
   const guide=guides.get(rail.id);
-  const maximum=rail.scrollWidth-rail.clientWidth;
-  guide.parentElement.hidden=maximum<2;
-  guide.value=maximum>0?Math.min(100,Math.round(offset/maximum*100)):0;
-  const buttons=document.querySelectorAll('[data-rail="'+rail.id+'"]');
-  buttons[0].disabled=offset<2;
-  buttons[1].disabled=offset>=rail.scrollWidth-rail.clientWidth-2;
+  const stops=railStops(rail);
+  guide.parentElement.hidden=false;
+  guide.parentElement.toggleAttribute('data-inactive',stops.length<2);
+  guide.disabled=stops.length<2;
+  guide.max=Math.max(0,stops.length-1);
+  if(stops.length){
+    guide.value=stops.reduce((best,stop,index)=>
+      Math.abs(stop-rail.scrollLeft)<Math.abs(stops[best]-rail.scrollLeft)?index:best,0);
+  }
 }
 for(const rail of document.querySelectorAll('.card-rail')){
   rail.addEventListener('scroll',()=>railState(rail),{passive:true});
-  if('ResizeObserver' in window)new ResizeObserver(()=>railState(rail)).observe(rail);
+  if('ResizeObserver' in window){
+    let width;
+    new ResizeObserver(()=>{
+      if(width!==rail.clientWidth){
+        width=rail.clientWidth;
+        reserveRailHeight(rail);
+      }
+      railState(rail);
+    }).observe(rail);
+  }
   railState(rail);
 }
-for(const button of document.querySelectorAll('[data-rail]'))button.addEventListener('click',()=>{
-  const rail=get(button.dataset.rail);
-  const card=rail.querySelector('article:not([hidden])');
-  if(!card)return;
-  const distance=card.getBoundingClientRect().width+parseFloat(getComputedStyle(rail).columnGap);
-  const direction=getComputedStyle(rail).direction==='rtl'?-1:1;
-  const smooth=root.dataset.motion!=='reduced'&&!matchMedia('(prefers-reduced-motion: reduce)').matches;
-  rail.scrollBy({left:Number(button.dataset.step)*distance*direction,behavior:smooth?'smooth':'instant'});
-});
 for(const filter of document.querySelectorAll('[data-review-filter]'))filter.addEventListener('click',()=>{
   for(const button of document.querySelectorAll('[data-review-filter]'))button.setAttribute('aria-pressed',String(button===filter));
   const rail=get('review-rail');
@@ -500,13 +1243,12 @@ syncLeadCopy();
 for(const guide of guides.values()){
   const rail=get(guide.dataset.scrollGuide);
   rail.classList.add('scrubbable');
-  guide.addEventListener('focus',()=>rail.classList.add('scrubbing'));
-  guide.addEventListener('blur',()=>rail.classList.remove('scrubbing'));
   guide.addEventListener('input',()=>{
-    const direction=getComputedStyle(rail).direction==='rtl'?-1:1;
-    rail.scrollLeft=direction*(rail.scrollWidth-rail.clientWidth)*Number(guide.value)/100;
+    const target=railStops(rail)[Number(guide.value)];
+    if(target!==undefined)rail.scrollTo({left:target,behavior:'instant'});
   });
   railState(rail);
 }
 get('copyright-year').textContent=String(new Date().getFullYear());
+setLanguage(Object.hasOwn(copy,savedLanguage)?savedLanguage:'en');
 </script></body></html>

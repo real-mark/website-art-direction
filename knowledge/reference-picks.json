@@ -82,5 +82,63 @@
     "status": "optional",
     "topic": "commerce",
     "record": "reference-netflix-inline-hero-signup"
+  },
+  {
+    "id": "palette-hero",
+    "title": "Palette-led hero composition",
+    "status": "core",
+    "topic": "appearance",
+    "record": "address-palette-hero",
+    "examples": [
+      {
+        "path": "address-example-hero-daylight.webp",
+        "caption": "Light hero with an open neutral wall, a family on the right and a meal based on the supplied menu photo."
+      },
+      {
+        "path": "address-example-hero-night.webp",
+        "caption": "Dark hero with warm artificial light and a small family group against the charcoal wall."
+      }
+    ],
+    "local_application": true
+  },
+  {
+    "id": "adaptive-photo-catalog",
+    "title": "Adaptive square photo tiles",
+    "status": "core",
+    "topic": "hospitality",
+    "record": "address-adaptive-photo-catalog",
+    "examples": [
+      {
+        "path": "address-example-menu-full.webp",
+        "caption": "Full catalog. Two rows and one horizontal position slider."
+      },
+      {
+        "path": "address-example-menu-filter.webp",
+        "caption": "Filtered breakfast results. The five photos grow and reflow without moving the toolbar."
+      }
+    ],
+    "local_application": true
+  },
+  {
+    "id": "dish-detail-panel",
+    "title": "Dish details from a photo tile",
+    "status": "core",
+    "topic": "hospitality",
+    "record": "address-dish-detail-panel",
+    "examples": [
+      {
+        "path": "address-example-menu-detail.webp",
+        "caption": "The menu remains in place while the dish panel shows its description and price."
+      }
+    ],
+    "local_application": true
+  },
+  {
+    "id": "restaurant-flow",
+    "title": "Localized restaurant browsing and booking",
+    "status": "core",
+    "topic": "hospitality",
+    "record": "address-restaurant-flow",
+    "local_application": true
   }
 ]

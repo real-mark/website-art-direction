@@ -1,0 +1,35 @@
+{
+  "id": "address-adaptive-photo-catalog",
+  "title": "The Address Restaurant — Adaptive square photo tiles",
+  "source_url": "https://reference-website.markmukundane.workers.dev/#pattern-adaptive-photo-catalog",
+  "source_site_category": "hospitality-booking",
+  "applicable_site_categories": {
+    "hospitality-booking": "Give food photography the main share of the menu viewport. Keep the full plate inside a square frame and the name below. For a large menu show two rows on desktop and keep its one-row search and category toolbar stable. Compare one and two rows on short result sets and use the largest squares that fit. Preserve native swipes and one synchronized slider for overflow. Check both Light and Dark."
+  },
+  "chapter": "components",
+  "feature": "Adaptive square photo tiles",
+  "task": "Filter a full menu to five items and then one",
+  "tags": [
+    "The Address Restaurant",
+    "restaurant",
+    "adaptive-photo-catalog"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-06",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "viewport": [
+        1440,
+        900
+      ],
+      "browser": "Chromium",
+      "result": "The Address implementation was inspected in Chromium. Full catalog. Two rows and one horizontal position slider.",
+      "limits": "Local preview and browser viewport evidence. Real-device behavior and live booking receipt remain unverified."
+    }
+  ],
+  "transfer": "Give food photography the main share of the menu viewport. Keep the full plate inside a square frame and the name below. For a large menu show two rows on desktop and keep its one-row search and category toolbar stable. Compare one and two rows on short result sets and use the largest squares that fit. Preserve native swipes and one synchronized slider for overflow. Check both Light and Dark.",
+  "acceptance": "Filter a full menu to five items and then one. Verify image sizes, viewport fit, stable controls, no page spillage, and a whole-card landing at the end of an overflowing rail. Check a short desktop and a narrow phone.",
+  "applications": []
+}

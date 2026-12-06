@@ -1,0 +1,35 @@
+{
+  "id": "address-dish-detail-panel",
+  "title": "The Address Restaurant — Dish details from a photo tile",
+  "source_url": "https://reference-website.markmukundane.workers.dev/#pattern-dish-detail-panel",
+  "source_site_category": "hospitality-booking",
+  "applicable_site_categories": {
+    "hospitality-booking": "Use one translucent plus button at the lower corner of each tile. Make it opaque on hover or focus. Give the button a name that includes the dish. For browsing-first menus, place price and full description in the detail panel. Keep a title and working details for items without a matching photo."
+  },
+  "chapter": "components",
+  "feature": "Dish details from a photo tile",
+  "task": "Open a photographed dish and a text-only dish by keyboard and touch",
+  "tags": [
+    "The Address Restaurant",
+    "restaurant",
+    "dish-detail-panel"
+  ],
+  "observations": [
+    {
+      "date": "2026-12-06",
+      "basis": "rendered",
+      "profile": "desktop",
+      "environment": "emulated",
+      "viewport": [
+        1440,
+        900
+      ],
+      "browser": "Chromium",
+      "result": "The Address implementation was inspected in Chromium. The menu remains in place while the dish panel shows its description and price.",
+      "limits": "Local preview and browser viewport evidence. Real-device behavior and live booking receipt remain unverified."
+    }
+  ],
+  "transfer": "Use one translucent plus button at the lower corner of each tile. Make it opaque on hover or focus. Give the button a name that includes the dish. For browsing-first menus, place price and full description in the detail panel. Keep a title and working details for items without a matching photo.",
+  "acceptance": "Open a photographed dish and a text-only dish by keyboard and touch. Verify the correct photo, description, and price. Close via Escape, close control or outside tap. Confirm focus and scroll position return to the originating tile.",
+  "applications": []
+}

@@ -24,6 +24,21 @@ def render():
         check = record["acceptance"]
         source = record["source_url"]
         evidence = ", ".join(sorted({item["basis"] for item in record["observations"]}))
+        examples = []
+        for example in card.get("examples", []):
+            path = Path(example["path"])
+            if path.name != str(path) or not (KNOWLEDGE / path).is_file():
+                raise ValueError(f"Example asset missing or invalid: {path}")
+            examples.append(
+                f'<figure class="pattern-example" lang="en" dir="ltr">'
+                f'<img src="{escape(path.name, quote=True)}" loading="lazy" alt="">'
+                f'<figcaption>{escape(example["caption"])}</figcaption></figure>'
+            )
+        attribution = (
+            '<p>The Address Restaurant · Chromium viewport evidence</p>'
+            if card.get("local_application")
+            else f'<p>{escape(evidence)} · <a href="{escape(source, quote=True)}">Original reference</a></p>'
+        )
         brief.append(f"- **{title} ({status}, {card['topic']})**. {transfer} Record: `{record['id']}`.")
         markup.append(
             f'<article class="pattern-card" lang="en" dir="ltr" id="pattern-{escape(card["id"])}" data-topic="{escape(card["topic"])}">'
@@ -31,7 +46,7 @@ def render():
             f'<h3>{escape(title)}</h3><p>{escape(summary)}</p>'
             f'<button type="button" data-pattern-detail aria-haspopup="dialog">Acceptance and evidence &rarr;</button>'
             f'<template><p>{escape(transfer)}</p><p>{escape(check)}</p>'
-            f'<p>{escape(evidence)} · <a href="{escape(source, quote=True)}">Original reference</a></p>'
+            f'{attribution}{"".join(examples)}'
             f'<code>{escape(record["id"])}</code></template></article>'
         )
     template = (KNOWLEDGE / "reference-template.html").read_text(encoding="utf-8")

@@ -1,0 +1,317 @@
+{
+  "id": "reference-standards-release",
+  "kind": "behavior",
+  "summary": "Release the Reference baseline, restaurant patterns, publishing workflow, and full-marks checklist.",
+  "reason": "Make the current design standards available through one versioned release.",
+  "requirements": [
+    "LEAD-01",
+    "NAV-01",
+    "NAV-02",
+    "NAV-03",
+    "PREF-01",
+    "PREF-02",
+    "QA-01",
+    "QA-02",
+    "QA-03",
+    "REF-07"
+  ],
+  "files": [
+    ".gitignore",
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "SKILL.md",
+    "assets/site-profile/Commit and push.cmd",
+    "changes/reference-standards-release.json",
+    "evals/evals.json",
+    "knowledge/CATALOG.md",
+    "knowledge/REFERENCE.md",
+    "knowledge/address-example-hero-daylight.webp",
+    "knowledge/address-example-hero-night.webp",
+    "knowledge/address-example-menu-detail.webp",
+    "knowledge/address-example-menu-filter.webp",
+    "knowledge/address-example-menu-full.webp",
+    "knowledge/records/address-adaptive-photo-catalog.json",
+    "knowledge/records/address-dish-detail-panel.json",
+    "knowledge/records/address-palette-hero.json",
+    "knowledge/records/address-restaurant-flow.json",
+    "knowledge/reference-assets.json",
+    "knowledge/reference-hero-cream.webp",
+    "knowledge/reference-hero-light.webp",
+    "knowledge/reference-hero-mocha.webp",
+    "knowledge/reference-picks.json",
+    "knowledge/reference-template.html",
+    "knowledge/reference.html",
+    "references/art-direction.md",
+    "references/cloudflare-leads.md",
+    "references/component-variants.md",
+    "references/design-preferences.md",
+    "references/hero-image-prompt.md",
+    "references/language-theme-settings.md",
+    "references/living-reference.md",
+    "references/site-profile.md",
+    "scripts/reference-site.py",
+    "scripts/site-handoff.py"
+  ],
+  "verification": "Check Git history, benchmark catalog, generated Reference, and site profile smoke tests. Exercise checklist scoring and package integrity.",
+  "draft_changes": [
+    {
+      "id": "address-reference-patterns",
+      "kind": "behavior",
+      "summary": "Add searchable hospitality case studies and a hero prompt standard.",
+      "reason": "Carry verified Address design improvements into future website work.",
+      "requirements": [
+        "REF-07",
+        "NAV-02"
+      ],
+      "files": [
+        "BLUEPRINT.md",
+        "CHANGELOG.md",
+        "SKILL.md",
+        "changes/address-reference-patterns.json",
+        "evals/evals.json",
+        "knowledge/CATALOG.md",
+        "knowledge/REFERENCE.md",
+        "knowledge/address-example-hero-daylight.webp",
+        "knowledge/address-example-hero-night.webp",
+        "knowledge/address-example-menu-detail.webp",
+        "knowledge/address-example-menu-filter.webp",
+        "knowledge/address-example-menu-full.webp",
+        "knowledge/records/address-adaptive-photo-catalog.json",
+        "knowledge/records/address-dish-detail-panel.json",
+        "knowledge/records/address-palette-hero.json",
+        "knowledge/records/address-restaurant-flow.json",
+        "knowledge/reference-assets.json",
+        "knowledge/reference-picks.json",
+        "knowledge/reference-template.html",
+        "knowledge/reference.html",
+        "references/art-direction.md",
+        "references/design-preferences.md",
+        "references/hero-image-prompt.md",
+        "references/living-reference.md",
+        "scripts/reference-site.py"
+      ],
+      "verification": "Validate the benchmark catalog, rebuild the Reference and exercise the illustrated pattern detail views in Chromium."
+    },
+    {
+      "id": "cloudflare-lead-runbook",
+      "kind": "behavior",
+      "summary": "Route Cloudflare lead setup and maintenance through a controlled-English runbook.",
+      "reason": "Make D1 and scheduled inbox verification repeatable.",
+      "requirements": [
+        "LEAD-01"
+      ],
+      "files": [
+        "BLUEPRINT.md",
+        "CHANGELOG.md",
+        "SKILL.md",
+        "changes/cloudflare-lead-runbook.json",
+        "evals/evals.json",
+        "references/cloudflare-leads.md",
+        "references/design-preferences.md"
+      ],
+      "verification": "Check routing, checklist links, starter configuration and acceptance coverage."
+    },
+    {
+      "id": "compact-food-tiles",
+      "kind": "wording",
+      "summary": "Document two food menu card options.",
+      "reason": "Preserve the prior layout and record a denser option for large catalogs.",
+      "requirements": [
+        "NAV-02"
+      ],
+      "files": [
+        "CHANGELOG.md",
+        "changes/compact-food-tiles.json",
+        "references/component-variants.md"
+      ],
+      "verification": "Verify square frames, desktop rows, card details, Escape focus return and viewport fit in The Address."
+    },
+    {
+      "id": "component-variants",
+      "kind": "behavior",
+      "summary": "Choose component variants with shared verification and approval checks.",
+      "reason": "Support distinct site designs and retain verifiable behavior.",
+      "requirements": [
+        "NAV-01"
+      ],
+      "files": [
+        "BLUEPRINT.md",
+        "CHANGELOG.md",
+        "SKILL.md",
+        "changes/component-variants.json",
+        "evals/evals.json",
+        "references/component-variants.md",
+        "references/design-preferences.md"
+      ],
+      "verification": "Inspect the supplied mobile recording and verify reference links and eval coverage."
+    },
+    {
+      "id": "design-preferences-guide",
+      "kind": "behavior",
+      "summary": "Use one starting guide for standing website preferences.",
+      "reason": "Reduce repeated context and make past regressions explicit acceptance checks.",
+      "requirements": [
+        "QA-02"
+      ],
+      "files": [
+        "BLUEPRINT.md",
+        "CHANGELOG.md",
+        "SKILL.md",
+        "changes/design-preferences-guide.json",
+        "evals/evals.json",
+        "references/design-preferences.md"
+      ],
+      "verification": "Verify guide routing, identical source and installed guide contents, and reference generator consistency."
+    },
+    {
+      "id": "language-and-control-baseline",
+      "kind": "behavior",
+      "summary": "Require verified multilingual coverage and Reference control comparisons.",
+      "reason": "Prevent language and interaction regressions from reaching handoff.",
+      "requirements": [
+        "PREF-01",
+        "PREF-02"
+      ],
+      "files": [
+        "BLUEPRINT.md",
+        "CHANGELOG.md",
+        "SKILL.md",
+        "changes/language-and-control-baseline.json",
+        "evals/evals.json",
+        "references/design-preferences.md",
+        "references/language-theme-settings.md"
+      ],
+      "verification": "Verify required locale list, checklist routing, and acceptance coverage for both requirements."
+    },
+    {
+      "id": "mandatory-reference-skeleton",
+      "kind": "behavior",
+      "summary": "Require the site skeleton and one-row collection toolbar.",
+      "reason": "Carry all applicable Reference requirements into each website without repeated instructions.",
+      "requirements": [
+        "QA-02"
+      ],
+      "files": [
+        "BLUEPRINT.md",
+        "CHANGELOG.md",
+        "SKILL.md",
+        "changes/mandatory-reference-skeleton.json",
+        "evals/evals.json",
+        "knowledge/reference-template.html",
+        "knowledge/reference.html",
+        "references/design-preferences.md"
+      ],
+      "verification": "Check aligned search and category controls at six viewport sizes and in both languages."
+    },
+    {
+      "id": "mobile-section-paging",
+      "kind": "behavior",
+      "summary": "Align mobile paging with the visible viewport.",
+      "reason": "Keep adjacent sections readable and avoid a separate snap stop for a short footer.",
+      "requirements": [
+        "NAV-03",
+        "QA-01"
+      ],
+      "files": [
+        "BLUEPRINT.md",
+        "CHANGELOG.md",
+        "SKILL.md",
+        "changes/mobile-section-paging.json",
+        "evals/evals.json",
+        "knowledge/reference-template.html",
+        "knowledge/reference.html",
+        "references/living-reference.md"
+      ],
+      "verification": "Regenerate the reference and check live shipping markup. Physical touch, browser chrome and enlarged-text checks remain open."
+    },
+    {
+      "id": "photo-rail-drag",
+      "kind": "behavior",
+      "summary": "Make desktop photo drag and themed plus states default for image card rails.",
+      "reason": "Keep rails discoverable and operable across input types.",
+      "requirements": [
+        "NAV-02"
+      ],
+      "files": [
+        "BLUEPRINT.md",
+        "CHANGELOG.md",
+        "SKILL.md",
+        "changes/photo-rail-drag.json",
+        "evals/evals.json",
+        "references/design-preferences.md"
+      ],
+      "verification": "Verify guide routing and the eval case. Use The Address browser evidence for drag, column landing, slider sync and plus activation."
+    },
+    {
+      "id": "reference-baseline",
+      "kind": "behavior",
+      "summary": "Use the master Reference as the baseline for every site build and improvement.",
+      "reason": "Carry forward verified behavior while maintaining distinct website identities.",
+      "requirements": [
+        "QA-02"
+      ],
+      "files": [
+        "BLUEPRINT.md",
+        "CHANGELOG.md",
+        "SKILL.md",
+        "changes/reference-baseline.json",
+        "evals/evals.json",
+        "references/design-preferences.md"
+      ],
+      "verification": "Validate reference routing and compare applicable features in The Address browser checks."
+    },
+    {
+      "id": "required-scroll-checks",
+      "kind": "behavior",
+      "summary": "Require viewport fit, side navigation and assisted scrolling.",
+      "reason": "Catch missing baseline interactions before handoff.",
+      "requirements": [
+        "NAV-03"
+      ],
+      "files": [
+        "BLUEPRINT.md",
+        "CHANGELOG.md",
+        "SKILL.md",
+        "changes/required-scroll-checks.json",
+        "evals/evals.json",
+        "references/design-preferences.md"
+      ],
+      "verification": "Measure viewport fit and exercise both scroll axes in The Address."
+    },
+    {
+      "id": "square-food-cards",
+      "kind": "wording",
+      "summary": "Document a food card layout option.",
+      "reason": "Keep plated dishes visible and improve scanning in large menus.",
+      "requirements": [
+        "NAV-02"
+      ],
+      "files": [
+        "CHANGELOG.md",
+        "changes/square-food-cards.json",
+        "references/component-variants.md"
+      ],
+      "verification": "Playwright verified square images, a shared card edge and radius, stacked columns and whole-card landing across six viewport sizes in The Address."
+    },
+    {
+      "id": "website-handoff-gate",
+      "kind": "behavior",
+      "summary": "Verify the actual publishing checkout and grade handoff evidence and require full marks.",
+      "reason": "A launcher in a parent folder and missing browser checks could pass a prose-only review.",
+      "requirements": [
+        "QA-03"
+      ],
+      "files": [
+        "BLUEPRINT.md",
+        "CHANGELOG.md",
+        "SKILL.md",
+        "changes/website-handoff-gate.json",
+        "evals/evals.json",
+        "references/design-preferences.md",
+        "references/site-profile.md",
+        "scripts/site-handoff.py"
+      ],
+      "verification": "Exercise missing launcher, missing and unverified evidence, invalid applicability, partial marks and passing evidence in a temporary checkout."
+    }
+  ]
+}

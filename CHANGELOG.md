@@ -1,5 +1,53 @@
 # Change history
 
+## photo-rail-drag
+
+Require desktop drag and theme color inversion for actions on photo rails.
+
+## address-reference-patterns
+
+Add The Address patterns, rendered examples and the reusable hero prompt standard.
+
+## compact-food-tiles
+
+Preserve the side-by-side menu card and document compact photo tiles with detail panels.
+
+## language-and-control-baseline
+
+Require language coverage and Reference control comparisons on public builds and redesigns.
+
+## square-food-cards
+
+Document the stacked food card variant and its square photo and scroll checks.
+
+## mandatory-reference-skeleton
+
+Require the Reference skeleton and all applicable acceptance checks. Keep search and category controls on one row at phone and desktop widths.
+
+## required-scroll-checks
+
+Require measured viewport fit, side navigation and both axes of scroll assistance in the acceptance checklist.
+
+## reference-baseline
+
+Require every build and improvement to benchmark the master Reference and retain a distinct project identity.
+
+## component-variants
+
+Add component choices and approval checks. Document the mobile section dock with quick actions from the Kushan Elevators recording.
+
+## cloudflare-lead-runbook
+
+Document Cloudflare lead storage and scheduled email in one setup and verification checklist.
+
+## design-preferences-guide
+
+Consolidate standing site preferences into a short starting guide with observable handoff checks.
+
+## mobile-section-paging
+
+Use visible-viewport sections with native snap, a footer inside the last section, and proximity snapping for short viewports.
+
 ## required-contact-consent
 
 - Require channel consent in the reference form preview.
@@ -191,3 +239,11 @@
 - Preserve the pre-blueprint source in the `legacy-baseline` Git tag.
 - Add a release check, SHA-256 receipt, and independent reconstruction scoring rules.
 - See [the change record](changes/blueprint-initial.json) for affected files and verification.
+
+## website-handoff-gate
+
+Verify the publishing checkout and grade each applicable design check from evidence. Require full marks before handoff.
+
+## reference-standards-release
+
+Release the outstanding Reference, website design, publishing, and scoring changes together. Preserve the original draft records in the release change record.

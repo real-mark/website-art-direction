@@ -28,6 +28,225 @@
           "rtl": "Mirror the image and shading"
         }
       }
+    },
+    {
+      "id": "reference-hero-light",
+      "path": "knowledge/reference-hero-light.webp",
+      "role": "Decorative light-theme opening image for the Living Website Reference",
+      "source": {
+        "type": "generated",
+        "reference": "OpenAI ImageGen daylight variant of the original architecture."
+      },
+      "usage": {
+        "state": "used-in-preview",
+        "basis": "Generated for this reference project. No external stock asset was supplied."
+      },
+      "depiction": "concept",
+      "accessibility": {
+        "treatment": "decorative",
+        "alt": ""
+      },
+      "rendering": {
+        "width": 1440,
+        "height": 810,
+        "focalPoint": "architectural arch on the right",
+        "crops": {
+          "phone": "Portrait crop uses object-position 65% center at narrow widths",
+          "desktop": "Wide crop with the arch clear of the lower-start copy",
+          "rtl": "Mirror the image and shading"
+        }
+      }
+    },
+    {
+      "id": "reference-hero-mocha",
+      "path": "knowledge/reference-hero-mocha.webp",
+      "role": "Decorative dark-theme hero for the Luxe reference palette",
+      "source": {
+        "type": "generated",
+        "reference": "OpenAI ImageGen mocha and wine companion artwork for the Reference site."
+      },
+      "usage": {
+        "state": "used-in-preview",
+        "basis": "Generated for this reference project. No external stock asset was supplied."
+      },
+      "depiction": "concept",
+      "accessibility": {
+        "treatment": "decorative",
+        "alt": ""
+      },
+      "rendering": {
+        "width": 1440,
+        "height": 810,
+        "focalPoint": "architectural arch on the right",
+        "crops": {
+          "phone": "Portrait crop uses object-position 65% center at narrow widths",
+          "desktop": "Wide crop with the arch clear of the lower-start copy",
+          "rtl": "Mirror the image and shading"
+        }
+      }
+    },
+    {
+      "id": "reference-hero-cream",
+      "path": "knowledge/reference-hero-cream.webp",
+      "role": "Decorative light-theme hero for the Luxe reference palette",
+      "source": {
+        "type": "generated",
+        "reference": "OpenAI ImageGen cream limestone, soft grey plaster and wine detail. Paired with the Luxe mocha hero."
+      },
+      "usage": {
+        "state": "used-in-preview",
+        "basis": "Generated for this reference project. No external stock asset was supplied."
+      },
+      "depiction": "concept",
+      "accessibility": {
+        "treatment": "decorative",
+        "alt": ""
+      },
+      "rendering": {
+        "width": 1440,
+        "height": 810,
+        "focalPoint": "architectural arch on the right",
+        "crops": {
+          "phone": "Portrait crop uses object-position 65% center at narrow widths",
+          "desktop": "Wide crop with the arch clear of the lower-start copy",
+          "rtl": "Mirror the image and shading"
+        }
+      }
+    },
+    {
+      "id": "address-example-hero-daylight",
+      "path": "knowledge/address-example-hero-daylight.webp",
+      "role": "The Address case study illustration",
+      "source": {
+        "type": "generated",
+        "reference": "The Address Restaurant generated campaign artwork"
+      },
+      "usage": {
+        "state": "used-in-preview",
+        "basis": "Prepared as evidence for the project design reference."
+      },
+      "depiction": "concept",
+      "accessibility": {
+        "treatment": "captioned-example",
+        "alt": ""
+      },
+      "rendering": {
+        "width": 960,
+        "height": 640,
+        "focalPoint": "Family interaction and food",
+        "crops": {
+          "desktop": "Preserve the full example",
+          "phone": "Scale to the details panel width"
+        }
+      }
+    },
+    {
+      "id": "address-example-hero-night",
+      "path": "knowledge/address-example-hero-night.webp",
+      "role": "The Address case study illustration",
+      "source": {
+        "type": "generated",
+        "reference": "The Address Restaurant generated campaign artwork"
+      },
+      "usage": {
+        "state": "used-in-preview",
+        "basis": "Prepared as evidence for the project design reference."
+      },
+      "depiction": "concept",
+      "accessibility": {
+        "treatment": "captioned-example",
+        "alt": ""
+      },
+      "rendering": {
+        "width": 960,
+        "height": 640,
+        "focalPoint": "Family interaction and food",
+        "crops": {
+          "desktop": "Preserve the full example",
+          "phone": "Scale to the details panel width"
+        }
+      }
+    },
+    {
+      "id": "address-example-menu-detail",
+      "path": "knowledge/address-example-menu-detail.webp",
+      "role": "The Address case study illustration",
+      "source": {
+        "type": "project-screenshot",
+        "reference": "The Address Restaurant local Chromium preview"
+      },
+      "usage": {
+        "state": "used-in-preview",
+        "basis": "Prepared as evidence for the project design reference."
+      },
+      "depiction": "project-preview",
+      "accessibility": {
+        "treatment": "captioned-example",
+        "alt": ""
+      },
+      "rendering": {
+        "width": 960,
+        "height": 434,
+        "focalPoint": "Menu layout and photo tiles",
+        "crops": {
+          "desktop": "Preserve the full example",
+          "phone": "Scale to the details panel width"
+        }
+      }
+    },
+    {
+      "id": "address-example-menu-filter",
+      "path": "knowledge/address-example-menu-filter.webp",
+      "role": "The Address case study illustration",
+      "source": {
+        "type": "project-screenshot",
+        "reference": "The Address Restaurant local Chromium preview"
+      },
+      "usage": {
+        "state": "used-in-preview",
+        "basis": "Prepared as evidence for the project design reference."
+      },
+      "depiction": "project-preview",
+      "accessibility": {
+        "treatment": "captioned-example",
+        "alt": ""
+      },
+      "rendering": {
+        "width": 960,
+        "height": 434,
+        "focalPoint": "Menu layout and photo tiles",
+        "crops": {
+          "desktop": "Preserve the full example",
+          "phone": "Scale to the details panel width"
+        }
+      }
+    },
+    {
+      "id": "address-example-menu-full",
+      "path": "knowledge/address-example-menu-full.webp",
+      "role": "The Address case study illustration",
+      "source": {
+        "type": "project-screenshot",
+        "reference": "The Address Restaurant local Chromium preview"
+      },
+      "usage": {
+        "state": "used-in-preview",
+        "basis": "Prepared as evidence for the project design reference."
+      },
+      "depiction": "project-preview",
+      "accessibility": {
+        "treatment": "captioned-example",
+        "alt": ""
+      },
+      "rendering": {
+        "width": 960,
+        "height": 434,
+        "focalPoint": "Menu layout and photo tiles",
+        "crops": {
+          "desktop": "Preserve the full example",
+          "phone": "Scale to the details panel width"
+        }
+      }
     }
   ]
 }

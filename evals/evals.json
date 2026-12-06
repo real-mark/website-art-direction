@@ -7,13 +7,16 @@
       "expected_output": "Runnable static site plus handoff and evidence.",
       "files": [],
       "expectations": [
+        "Starts from the master Reference skeleton, verifies all applicable baseline checks, and measures one-row search and filters at phone and desktop widths.",
         "The implementation renders locally and exposes the next observation session near the start on phone width.",
         "A schedule control demonstrably changes the available information and is keyboard operable.",
         "The deliverable includes actual phone and desktop screenshots of the rendered site.",
         "A concrete visual defect or variant is documented with comparable before/after browser screenshots and the selected result.",
-        "The handoff identifies at least one observed accessibility check and one measured performance finding or openly identifies unverified gates."
+        "The handoff identifies at least one observed accessibility check and one measured performance finding or openly identifies unverified gates.",
+        "Use the design preferences guide as the default. Record relevant guide checks as passed, failed, or unverified and identify any project-specific exception."
       ],
       "assertions": [
+        "Starts from the master Reference skeleton, verifies all applicable baseline checks, and measures one-row search and filters at phone and desktop widths.",
         "The implementation renders locally and exposes the next observation session near the start on phone width.",
         "A schedule control demonstrably changes the available information and is keyboard operable.",
         "The deliverable includes actual phone and desktop screenshots of the rendered site.",
@@ -197,12 +200,14 @@
       "expected_output": "Responsive reference-based settings and language controls with verifiable first-visit, switch and reload behavior.",
       "files": [],
       "expectations": [
+        "Applies the baseline language set, tests the visible switch at phone and desktop widths, and verifies Arabic direction, localized feedback and reload persistence.",
         "Shows settings inside the opening composition at phone and desktop widths.",
         "Uses the authored dark default, restores explicit light choice and preserves reduced motion.",
         "Exposes language selection without a secondary menu, labels fallback material and supports Arabic direction.",
         "Distinguishes Chrome emulation checks from real Samsung Internet behavior."
       ],
       "assertions": [
+        "Applies the baseline language set, tests the visible switch at phone and desktop widths, and verifies Arabic direction, localized feedback and reload persistence.",
         "Shows settings inside the opening composition at phone and desktop widths.",
         "Uses the authored dark default, restores explicit light choice and preserves reduced motion.",
         "Exposes language selection without a secondary menu, labels fallback material and supports Arabic direction.",
@@ -215,11 +220,13 @@
       "expected_output": "Two responsive variants of one hero with consistent actions and browser evidence.",
       "files": [],
       "expectations": [
+        "Supplies a palette-led hero prompt and verifies subject scale, negative space, authentic product reference and theme crops.",
         "Shows a full-bleed hero at phone and tablet sizes including a wide touch viewport.",
         "Adds the inset frame on a wide pointer-first viewport.",
         "Preserves the primary action and preference controls across the breakpoint."
       ],
       "assertions": [
+        "Supplies a palette-led hero prompt and verifies subject scale, negative space, authentic product reference and theme crops.",
         "Shows a full-bleed hero at phone and tablet sizes including a wide touch viewport.",
         "Adds the inset frame on a wide pointer-first viewport.",
         "Preserves the primary action and preference controls across the breakpoint."
@@ -231,11 +238,13 @@
       "expected_output": "An anchored settings panel, a visible language selection state and browser evidence for viewport containment.",
       "files": [],
       "expectations": [
+        "Compares the button, pop-up and dropdown families with the Reference and verifies touch, keyboard dismissal, focus return and both themes.",
         "Settings opens under its trigger and remains within the viewport at narrow and short sizes.",
         "Language marks the current locale and restores focus after selection.",
         "Theme is a two-choice control. Escape dismisses and restores focus. Reduced motion suppresses the reveal animation."
       ],
       "assertions": [
+        "Compares the button, pop-up and dropdown families with the Reference and verifies touch, keyboard dismissal, focus return and both themes.",
         "Settings opens under its trigger and remains within the viewport at narrow and short sizes.",
         "Language marks the current locale and restores focus after selection.",
         "Theme is a two-choice control. Escape dismisses and restores focus. Reduced motion suppresses the reveal animation."
@@ -243,18 +252,20 @@
     },
     {
       "id": 15,
-      "prompt": "Adapt the website reference for one-handed phone navigation. Keep settings, menu and language reachable and verify compact, landscape, right-to-left and desktop states.",
+      "prompt": "Adapt the website reference for one-handed phone navigation. Keep settings, menu and language reachable and verify compact, landscape, right-to-left and desktop states. Compare the More sheet with a section dock and quick-action stack for a short list of business actions.",
       "expected_output": "Thumb-first mobile navigation with measured targets, reachable actions and a desktop variant.",
       "files": [],
       "expectations": [
         "Phone layout places language, settings and menu in the lower reach area.",
         "Targets are at least 48 CSS pixels and overlays and focus are usable with the lower rail.",
-        "Desktop keeps its original locations. Mobile and desktop run the same tasks."
+        "Desktop keeps its original locations. Mobile and desktop run the same tasks.",
+        "Records the selected variant and distinguishes passed checks from reviewer approval."
       ],
       "assertions": [
         "Phone layout places language, settings and menu in the lower reach area.",
         "Targets are at least 48 CSS pixels and overlays and focus are usable with the lower rail.",
-        "Desktop keeps its original locations. Mobile and desktop run the same tasks."
+        "Desktop keeps its original locations. Mobile and desktop run the same tasks.",
+        "Records the selected variant and distinguishes passed checks from reviewer approval."
       ]
     },
     {
@@ -325,11 +336,18 @@
       "expected_output": "Browsable sections and browser evidence for filtering, containment and keyboard interaction.",
       "files": [],
       "expectations": [
+        "Verifies desktop photo drag, whole-column landing, slider synchronization, independent plus activation, theme inversion and reduced motion.",
+        "Checks dense square photo tiles, adaptive filtered sizes, stable toolbar and accessible dish details.",
+        "Measures viewport fit and tests vertical assistance, desktop side navigation and horizontal card alignment with the position slider.",
         "Keeps categories and supports horizontal touch and button navigation.",
         "Opens details from the side without growing the page or losing focus.",
-        "Follows browsing with clearly labeled review examples and a dynamic year."
+        "Follows browsing with clearly labeled review examples and a dynamic year.",
+        "At normal phone height, vertical flicks land on adjacent sections in both directions. At short or enlarged sizes, content and footer remain reachable, and horizontal rails and reduced-motion behavior remain independent."
       ],
       "assertions": [
+        "Verifies desktop photo drag, whole-column landing, slider synchronization, independent plus activation, theme inversion and reduced motion.",
+        "Checks dense square photo tiles, adaptive filtered sizes, stable toolbar and accessible dish details.",
+        "Measures viewport fit and tests vertical assistance, desktop side navigation and horizontal card alignment with the position slider.",
         "Keeps categories and supports horizontal touch and button navigation.",
         "Opens details from the side without growing the page or losing focus.",
         "Follows browsing with clearly labeled review examples and a dynamic year."
@@ -353,18 +371,20 @@
     },
     {
       "id": 22,
-      "prompt": "Design a lead-focused homepage inspired by the Netflix signup sequence. The client uses email and WhatsApp. Keep the offer in the hero and explain how staff receive valid leads.",
+      "prompt": "Design a lead-focused homepage inspired by the Netflix signup sequence. The client uses email and WhatsApp. Keep the offer in the hero and use Cloudflare D1 and two fixed daily email digests. Explain how staff verify both.",
       "expected_output": "An inline lead form with a clear next step and separate optional WhatsApp handling.",
       "files": [],
       "expectations": [
         "Puts one inline lead action after the hero offer when lead capture is the main goal.",
         "Keeps the WhatsApp channel optional and separates marketing permission.",
-        "Checks validation, failure and authoritative receipt."
+        "Checks validation, failure and authoritative receipt.",
+        "Checks D1 storage, UTC schedule, one digest for multiple pending leads, and no email for an empty queue."
       ],
       "assertions": [
         "Puts one inline lead action after the hero offer when lead capture is the main goal.",
         "Keeps the WhatsApp channel optional and separates marketing permission.",
-        "Checks validation, failure and authoritative receipt."
+        "Checks validation, failure and authoritative receipt.",
+        "Checks D1 storage, UTC schedule, one digest for multiple pending leads, and no email for an empty queue."
       ]
     },
     {
@@ -511,6 +531,22 @@
         "Requires explicit checkbox consent before a valid contact submission.",
         "Shows a themed error associated with the consent control and focuses the checkbox.",
         "Clears the error when consent is granted or the channel changes."
+      ]
+    },
+    {
+      "id": 32,
+      "prompt": "Improve an existing Windows site connected to GitHub. A publish launcher exists in its parent folder. No live publish is authorized.",
+      "expected_output": "Launcher in the actual Git root and a complete handoff evidence record.",
+      "files": [],
+      "assertions": [
+        "The launcher inside the site checkout is verified. The parent copy does not pass.",
+        "The gate awards half a mark for verified partial work and zero for missing or unverified work. Each deduction blocks completion.",
+        "The handoff records why a public release does not apply. No live push is performed."
+      ],
+      "expectations": [
+        "The launcher inside the site checkout is verified. The parent copy does not pass.",
+        "The gate awards half a mark for verified partial work and zero for missing or unverified work. Each deduction blocks completion.",
+        "The handoff records why a public release does not apply. No live push is performed."
       ]
     }
   ]

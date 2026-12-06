@@ -106,6 +106,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | [Stripe · promise-to-business-model sequence](records/reference-stripe-promise-to-business-model-sequence.json) | Desktop |
 | [Superhuman Mail · opening hierarchy and first scroll](records/reference-superhuman-mail-opening-hierarchy-and-first-scroll.json) | Mobile phone, Android phone, Tablet portrait, Desktop |
 | [Tesla · opening hierarchy and first scroll](records/reference-tesla-opening-hierarchy-and-first-scroll.json) | Android phone |
+| [The Address Restaurant — Palette-led hero composition](records/address-palette-hero.json) | Desktop |
 | [The Guardian · persistent editorial section vocabulary](records/reference-the-guardian-persistent-editorial-section-vocabulary.json) | Desktop |
 | [The Hoxton · room-finding action in the mobile shell](records/reference-the-hoxton-room-finding-action-in-the-mobile-shell.json) | Mobile phone |
 | [The Met · opening hierarchy and first scroll](records/reference-the-met-opening-hierarchy-and-first-scroll.json) | Mobile phone, Android phone, Tablet portrait, Desktop |
@@ -136,6 +137,8 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | [Nothing — clear cookie dismissal](records/reference-nothing-cookie-dismissal.json) | No browser profile |
 | [Oura · progressive benefits disclosure](records/reference-oura-progressive-benefits-disclosure.json) | Mobile phone |
 | [Peloton - branded chat launcher](records/reference-peloton-branded-chat-launcher.json) | No browser profile |
+| [The Address Restaurant — Adaptive square photo tiles](records/address-adaptive-photo-catalog.json) | Desktop |
+| [The Address Restaurant — Dish details from a photo tile](records/address-dish-detail-panel.json) | Desktop |
 | [USWDS accordion with a compact full-width row](records/uswds-accordion-compact-row.json) | Mobile phone |
 
 ## Navigation
@@ -187,6 +190,7 @@ Use the Profile column to find device evidence. A missing profile remains unveri
 | [Starbucks UK - restaurant menu and visit benchmark](records/reference-restaurant-starbucks-uk.json) | No browser profile |
 | [Sweetgreen - restaurant menu and visit benchmark](records/reference-restaurant-sweetgreen.json) | No browser profile |
 | [Tesla · starting price and exclusions disclosure](records/reference-tesla-starting-price-and-exclusions-disclosure.json) | No browser profile |
+| [The Address Restaurant — Localized restaurant browsing and booking](records/address-restaurant-flow.json) | Desktop |
 | [VanMoof S6 ? Purchase action below the hero](records/reference-vanmoof-s6-persistent-buy-action.json) | No browser profile |
 | [Wagamama - restaurant menu and visit benchmark](records/reference-restaurant-wagamama.json) | No browser profile |
 | [Warby Parker · browse or guided style choice](records/reference-warby-parker-browse-or-guided-style-choice.json) | No browser profile |
@@ -317,6 +321,10 @@ Direct source means the observation came from that site type. Transfer candidate
 - [Six Senses · opening hierarchy and first scroll](records/reference-six-senses-opening-hierarchy-and-first-scroll.json) (Direct source)
 - [Starbucks UK - restaurant menu and visit benchmark](records/reference-restaurant-starbucks-uk.json) (Direct source)
 - [Sweetgreen - restaurant menu and visit benchmark](records/reference-restaurant-sweetgreen.json) (Direct source)
+- [The Address Restaurant — Adaptive square photo tiles](records/address-adaptive-photo-catalog.json) (Direct source)
+- [The Address Restaurant — Dish details from a photo tile](records/address-dish-detail-panel.json) (Direct source)
+- [The Address Restaurant — Localized restaurant browsing and booking](records/address-restaurant-flow.json) (Direct source)
+- [The Address Restaurant — Palette-led hero composition](records/address-palette-hero.json) (Direct source)
 - [The Hoxton · room-finding action in the mobile shell](records/reference-the-hoxton-room-finding-action-in-the-mobile-shell.json) (Direct source)
 - [Wagamama - restaurant menu and visit benchmark](records/reference-restaurant-wagamama.json) (Direct source)
 
