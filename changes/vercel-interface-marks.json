@@ -1,0 +1,18 @@
+{
+  "id": "vercel-interface-marks",
+  "kind": "behavior",
+  "summary": "Add 22 interface checks derived from the installed Vercel guidelines.",
+  "reason": "Give source rules explicit, evidence-backed handoff marks while preserving the Reference design standards.",
+  "requirements": [
+    "QA-03"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "changes/vercel-interface-marks.json",
+    "evals/evals.json",
+    "references/design-preferences.md",
+    "scripts/site-handoff.py"
+  ],
+  "verification": "Verify 64 check IDs, scoring of representative failures and exclusions, and all release checks."
+}

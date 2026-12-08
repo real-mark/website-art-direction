@@ -251,3 +251,7 @@ Release the outstanding Reference, website design, publishing, and scoring chang
 ## expanded-handoff-rubric
 
 Add dedicated marks for the gaps identified in the 22-check design audit. Require launcher execution evidence for Git publishing.
+
+## vercel-interface-marks
+
+Adapt the pinned Web Interface Guidelines into 22 separately scored interface checks. Require code and browser evidence where applicable.

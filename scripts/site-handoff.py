@@ -13,6 +13,8 @@ MARKS = {"passed": 1, "partial": 0.5, "failed": 0, "unverified": 0}
 REQUIRED = {
     "plan", "viewport", "controls", "global-settings", "regression", "language",
     "theme", "reduced-motion", "accessibility", "performance", "content-integrity",
+    "native-semantics", "document-navigation", "focus-indicators", "text-resilience",
+    "typography-copy", "native-theme",
 }
 GIT_REQUIRED = {"publishing", "launcher-execution"}
 

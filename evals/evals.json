@@ -550,6 +550,22 @@
         "The handoff records why a public release does not apply. No live push is performed.",
         "The gate requires every added check in the evidence record and rejects exclusions for accessibility, performance, content integrity, and Git launcher execution."
       ]
+    },
+    {
+      "id": 33,
+      "prompt": "Review and improve a multilingual storefront with checkout fields, long results, sticky navigation, media, and shareable filters using the pinned Web Interface Guidelines.",
+      "expected_output": "Evidence-backed marks covering the expanded interface rubric.",
+      "files": [],
+      "expectations": [
+        "The checklist creates all 64 marks, including the 22 interface checks.",
+        "Missing, partial, and unjustified exclusions block full marks.",
+        "Verify applicable interface behavior through code inspection and browser evidence. Report findings with file and line when available."
+      ],
+      "assertions": [
+        "The checklist creates all 64 marks, including the 22 interface checks.",
+        "Missing, partial, and unjustified exclusions block full marks.",
+        "Verify applicable interface behavior through code inspection and browser evidence. Report findings with file and line when available."
+      ]
     }
   ]
 }
