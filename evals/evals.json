@@ -566,6 +566,24 @@
         "Missing, partial, and unjustified exclusions block full marks.",
         "Verify applicable interface behavior through code inspection and browser evidence. Report findings with file and line when available."
       ]
+    },
+    {
+      "id": 34,
+      "prompt": "Audit the generated Reference with the interface guidelines. Exercise keyboard bypass, reload and history of a selected category, and open a local case study in the nested menu under a non-English browser locale.",
+      "expected_output": "The demo remains usable at phone and desktop viewport widths with stable media and no uncaught errors.",
+      "files": [],
+      "assertions": [
+        "The skip link visibly receives focus and moves focus to Design patterns.",
+        "A category survives reload and Back restores the previous category.",
+        "Local case studies without an external source open in the nested menu.",
+        "Evidence images declare their intrinsic dimensions and load when opened."
+      ],
+      "expectations": [
+        "The skip link visibly receives focus and moves focus to Design patterns.",
+        "A category survives reload and Back restores the previous category.",
+        "Local case studies without an external source open in the nested menu.",
+        "Evidence images declare their intrinsic dimensions and load when opened."
+      ]
     }
   ]
 }

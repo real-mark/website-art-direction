@@ -92,10 +92,14 @@
     "examples": [
       {
         "path": "address-example-hero-daylight.webp",
+        "width": 960,
+        "height": 640,
         "caption": "Light hero with an open neutral wall, a family on the right and a meal based on the supplied menu photo."
       },
       {
         "path": "address-example-hero-night.webp",
+        "width": 960,
+        "height": 640,
         "caption": "Dark hero with warm artificial light and a small family group against the charcoal wall."
       }
     ],
@@ -110,10 +114,14 @@
     "examples": [
       {
         "path": "address-example-menu-full.webp",
+        "width": 960,
+        "height": 434,
         "caption": "Full catalog. Two rows and one horizontal position slider."
       },
       {
         "path": "address-example-menu-filter.webp",
+        "width": 960,
+        "height": 434,
         "caption": "Filtered breakfast results. The five photos grow and reflow without moving the toolbar."
       }
     ],
@@ -128,6 +136,8 @@
     "examples": [
       {
         "path": "address-example-menu-detail.webp",
+        "width": 960,
+        "height": 434,
         "caption": "The menu remains in place while the dish panel shows its description and price."
       }
     ],

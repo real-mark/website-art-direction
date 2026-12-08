@@ -1,0 +1,21 @@
+{
+  "id": "reference-interface-review",
+  "kind": "behavior",
+  "summary": "Improve accessibility, localized feedback, category navigation, and media loading in the Reference.",
+  "reason": "Put the interface rubric into practice on the starter reference.",
+  "requirements": [
+    "REF-06",
+    "QA-03"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "changes/reference-interface-review.json",
+    "evals/evals.json",
+    "knowledge/reference-picks.json",
+    "knowledge/reference-template.html",
+    "knowledge/reference.html",
+    "scripts/reference-site.py"
+  ],
+  "verification": "Compare generated and Cloudflare editions. Run Playwright for keyboard bypass, category history, locale, nested cases, image dimensions, and simulated contact retry. Run release checks."
+}

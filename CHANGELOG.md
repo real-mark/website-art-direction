@@ -255,3 +255,7 @@ Add dedicated marks for the gaps identified in the 22-check design audit. Requir
 ## vercel-interface-marks
 
 Adapt the pinned Web Interface Guidelines into 22 separately scored interface checks. Require code and browser evidence where applicable.
+
+## reference-interface-review
+
+Apply the interface rubric to the Reference. Add keyboard bypass and shareable categories. Repair localized copy and detail navigation. Reserve space for evidence images.

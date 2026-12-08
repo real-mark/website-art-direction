@@ -29,9 +29,13 @@ def render():
             path = Path(example["path"])
             if path.name != str(path) or not (KNOWLEDGE / path).is_file():
                 raise ValueError(f"Example asset missing or invalid: {path}")
+            width, height = example["width"], example["height"]
+            if any(type(value) is not int or value <= 0 for value in (width, height)):
+                raise ValueError(f"Example needs positive image dimensions: {path}")
             examples.append(
                 f'<figure class="pattern-example" lang="en" dir="ltr">'
-                f'<img src="{escape(path.name, quote=True)}" loading="lazy" alt="">'
+                f'<img src="{escape(path.name, quote=True)}" width="{width}" height="{height}" '
+                f'loading="lazy" decoding="async" alt="">'
                 f'<figcaption>{escape(example["caption"])}</figcaption></figure>'
             )
         attribution = (
