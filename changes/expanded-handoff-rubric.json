@@ -1,0 +1,18 @@
+{
+  "id": "expanded-handoff-rubric",
+  "kind": "behavior",
+  "summary": "Add the missing checks to the website handoff rubric.",
+  "reason": "Make separate marks visible for the gaps found in the released 22-check rubric.",
+  "requirements": [
+    "QA-03"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "changes/expanded-handoff-rubric.json",
+    "evals/evals.json",
+    "references/design-preferences.md",
+    "scripts/site-handoff.py"
+  ],
+  "verification": "Exercise all 42 generated rows, missing evidence, invalid exemptions, and a full score. Run the release check."
+}

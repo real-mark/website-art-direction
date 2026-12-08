@@ -541,12 +541,14 @@
       "assertions": [
         "The launcher inside the site checkout is verified. The parent copy does not pass.",
         "The gate awards half a mark for verified partial work and zero for missing or unverified work. Each deduction blocks completion.",
-        "The handoff records why a public release does not apply. No live push is performed."
+        "The handoff records why a public release does not apply. No live push is performed.",
+        "The gate requires every added check in the evidence record and rejects exclusions for accessibility, performance, content integrity, and Git launcher execution."
       ],
       "expectations": [
         "The launcher inside the site checkout is verified. The parent copy does not pass.",
         "The gate awards half a mark for verified partial work and zero for missing or unverified work. Each deduction blocks completion.",
-        "The handoff records why a public release does not apply. No live push is performed."
+        "The handoff records why a public release does not apply. No live push is performed.",
+        "The gate requires every added check in the evidence record and rejects exclusions for accessibility, performance, content integrity, and Git launcher execution."
       ]
     }
   ]

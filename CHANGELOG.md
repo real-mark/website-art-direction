@@ -247,3 +247,7 @@ Verify the publishing checkout and grade each applicable design check from evide
 ## reference-standards-release
 
 Release the outstanding Reference, website design, publishing, and scoring changes together. Preserve the original draft records in the release change record.
+
+## expanded-handoff-rubric
+
+Add dedicated marks for the gaps identified in the 22-check design audit. Require launcher execution evidence for Git publishing.

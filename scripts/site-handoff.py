@@ -10,7 +10,11 @@ import subprocess
 GUIDE = Path(__file__).resolve().parents[1] / "references/design-preferences.md"
 LAUNCHER = "Commit and push.cmd"
 MARKS = {"passed": 1, "partial": 0.5, "failed": 0, "unverified": 0}
-REQUIRED = {"plan", "viewport", "controls", "global-settings", "regression", "language", "theme", "reduced-motion"}
+REQUIRED = {
+    "plan", "viewport", "controls", "global-settings", "regression", "language",
+    "theme", "reduced-motion", "accessibility", "performance", "content-integrity",
+}
+GIT_REQUIRED = {"publishing", "launcher-execution"}
 
 
 def check_ids():
@@ -23,7 +27,7 @@ def check_ids():
         if not match:
             raise ValueError(f"Invalid marking row: {row}")
         ids.append(match[1])
-    if not (REQUIRED | {"publishing"}) <= set(ids) or len(ids) != len(set(ids)):
+    if not (REQUIRED | GIT_REQUIRED) <= set(ids) or len(ids) != len(set(ids)):
         raise ValueError("The handoff table needs unique IDs and all required checks.")
     return ids
 
@@ -54,7 +58,7 @@ def validate(site, record, ids, git_publish):
             problems.append(f"{check}: supply evidence or an applicability reason.")
             continue
         if status == "not applicable":
-            if check in REQUIRED or (check == "publishing" and git_publish):
+            if check in REQUIRED or (check in GIT_REQUIRED and git_publish):
                 problems.append(f"{check}: required for this implementation.")
             else:
                 grades[check] = None
