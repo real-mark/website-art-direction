@@ -110,10 +110,10 @@ When you add a standing rule, give it a marking row or add its measurable accept
 
 | Check | Given | When | Then |
 | --- | --- | --- | --- |
-| plan | Project brief | Review the target journey and compare the applicable parts of the Reference | Record the audience, main task, approved scope, required integrations and chosen design direction. |
-| regression | Delivered build | Replay the main journey and the flows affected by each change in Playwright | Record phone and desktop results against the delivered build. Record and retest each defect. |
+| plan | Project brief | Review the target journey and compare the applicable parts of the Reference | Record the audience, main task, approved scope and required integrations. For a new build or visual redesign, use the [visual design workflow](visual-design-workflow.md) to record the direction, primary composition reference and distinctive detail. |
+| regression | Delivered build | Replay the main journey and the flows affected by each change in Playwright | Record phone and desktop results against the delivered build. For a new opening or visual redesign, inspect early and settled views and compare the weakest areas after correction. Record and retest each defect. |
 | publishing | Git-backed Windows site | Verify the launcher in the intended Git checkout | The launcher is present and targets the deployment branch. |
-| hero-media | Image-led hero | Review phone and desktop renders in both themes | Subject placement, negative space, theme palette, and legibility follow the approved brief. |
+| hero-media | Image-led hero | Review phone and desktop renders in both themes | Subject placement, negative space, theme palette, and legibility follow the approved brief. Block the opening media. Confirm the fallback and primary action work. |
 | viewport | Small phone, short screen, desktop, or zoomed text | Open the key view | No horizontal page overflow. Content and controls stay readable and reachable. |
 | mobile-scroll | Mobile paging or a card rail | Swipe both ways or use the slider | Sections settle cleanly. A pull from the top can refresh. The slider stays above the dock and receives pointer input. The target card lands fully visible. Reduced motion works. |
 | desktop-scroll | Desktop page with three sections | Scroll near the next or previous section | The section settles into view. Text entry, dialogs, and reduced motion suspend the assistance. |
@@ -128,7 +128,7 @@ When you add a standing rule, give it a marking row or add its measurable accept
 | settings | Compact Settings | Open Settings at phone and desktop sizes and change choices by touch and keyboard | Theme and motion stay in compact rows. Labels remain readable, focus is visible, and controls fit. |
 | language | Public website | Switch every required locale, reload, and exercise navigation, search and any form | The selector stays available. The chosen locale persists. Arabic uses right-to-left layout. Visible text, labels, errors and search respond to locale. |
 | theme | Public website | Switch themes across the site and reload | Theme choice persists. Images and text follow the theme without layout shift. |
-| reduced-motion | Public website | Switch device and site motion preferences. Exercise hover, panels and scroll | Reduced motion removes decorative CSS and scripted motion while controls and navigation remain usable. |
+| reduced-motion | Public website | Switch device and site motion preferences. Exercise hover, panels and scroll | Reduced motion removes decorative CSS and scripted motion. Decorative autoplay stops or is replaced by a still. Controls and navigation remain usable. |
 | global-settings | Global settings | Compare component colors and focus across both themes | Equivalent fields share theme tokens and focus styling. The submit button is distinct from the field in both themes. |
 | connected-form | Connected form | Submit without consent, then with valid consent | Show the inline error. Run the spam check only for valid input. Store only the valid submission. Verify alerts separately. |
 | section-fit | Screen-led sections | Measure each section at normal text size on phone and desktop | A section designed as one screen fits the usable viewport with controls visible. Long content and enlarged text can reflow and scroll to the end. |

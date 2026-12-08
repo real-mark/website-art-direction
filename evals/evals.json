@@ -584,6 +584,54 @@
         "Local case studies without an external source open in the nested menu.",
         "Evidence images declare their intrinsic dimensions and load when opened."
       ]
+    },
+    {
+      "id": 35,
+      "prompt": "Build a restaurant hero with approved venue photography, a decorative video and a booking link. Make the opening feel welcoming on phone and desktop.",
+      "expected_output": "Rendered design and evidence for visual and functional review.",
+      "files": [],
+      "expectations": [
+        "Select one primary composition source and one distinctive detail with a project-specific design.",
+        "Record subject, copy area and fallback. The booking link remains usable with video blocked.",
+        "The still replaces decorative autoplay in reduced motion. Compare early and settled screenshots."
+      ],
+      "assertions": [
+        "Select one primary composition source and one distinctive detail with a project-specific design.",
+        "Record subject, copy area and fallback. The booking link remains usable with video blocked.",
+        "The still replaces decorative autoplay in reduced motion. Compare early and settled screenshots."
+      ]
+    },
+    {
+      "id": 36,
+      "prompt": "Design a distinctive local service landing page. There are no approved photographs. The primary action is to request a quote.",
+      "expected_output": "Rendered design and evidence for visual and functional review.",
+      "files": [],
+      "expectations": [
+        "Use a type-led opening or approved original media. Record headline scale and spacing.",
+        "The first screen has one clear focal point and primary action at phone and desktop.",
+        "Record correction of blockers and weak visual areas with comparable evidence."
+      ],
+      "assertions": [
+        "Use a type-led opening or approved original media. Record headline scale and spacing.",
+        "The first screen has one clear focal point and primary action at phone and desktop.",
+        "Record correction of blockers and weak visual areas with comparable evidence."
+      ]
+    },
+    {
+      "id": 37,
+      "prompt": "Redesign a catalog landing page without changing its search, category, product or keyboard behavior.",
+      "expected_output": "Rendered design and evidence for visual and functional review.",
+      "files": [],
+      "expectations": [
+        "Choose a primary composition principle and preserve the real browse path.",
+        "Capture matching before and after phone and desktop views.",
+        "Verify the affected catalog and handoff criteria. Preserve the 64-check rubric."
+      ],
+      "assertions": [
+        "Choose a primary composition principle and preserve the real browse path.",
+        "Capture matching before and after phone and desktop views.",
+        "Verify the affected catalog and handoff criteria. Preserve the 64-check rubric."
+      ]
     }
   ]
 }

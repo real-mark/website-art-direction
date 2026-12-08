@@ -12,6 +12,8 @@ Use the [benchmark procedure](benchmarking.md) for live capture, comparable task
 
 ## Concept selection
 
+Use the [visual design workflow](visual-design-workflow.md) to carry the selected concept into implementation and rendered review.
+
 Write a creative premise that ties the subject to a visual behavior. Convert three directional words into decisions about typography, composition, color, photography, spacing and motion. Sketch a phone opening and a key inner state for each viable direction. Vary the organizing metaphor, visual hierarchy or art treatment across directions. Compare brand fit, distinctiveness, CTA legibility, ability to carry real content and production feasibility. A distinctive detail should survive small screens and sparse content.
 
 Example for a small observatory. Compare a field-guide direction built around annotated sky plates with a broadcast direction built around a single live observation. The field guide suits an archive with strong photography. The broadcast direction suits a current event with reliable data. Both can carry their own scale, type hierarchy and action order.

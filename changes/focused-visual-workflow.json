@@ -1,0 +1,23 @@
+{
+  "id": "focused-visual-workflow",
+  "kind": "behavior",
+  "summary": "Add the focused opening design and review workflow.",
+  "reason": "Apply the observed MotionSites workflow improvements while retaining the Reference acceptance baseline.",
+  "requirements": [
+    "REF-08",
+    "QA-03"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "SKILL.md",
+    "assets/project-design/brief.template.md",
+    "changes/focused-visual-workflow.json",
+    "evals/evals.json",
+    "references/art-direction.md",
+    "references/design-preferences.md",
+    "references/visual-design-workflow.md",
+    "scripts/benchmark-capture.mjs"
+  ],
+  "verification": "Verify the capture option in Chromium on the Reference and on a blocked-media fixture. Confirm 64 IDs and run the release check. Matched design-generation cases are specified for later measurement."
+}

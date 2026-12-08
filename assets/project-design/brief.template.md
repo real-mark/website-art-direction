@@ -9,7 +9,11 @@
 
 ## Decisions
 
-- Direction and the reference principle it uses:
+- Design direction in one sentence:
+- Primary composition reference and principle:
+- Main visual, crops, copy area and fallback:
+- Headline, body, spacing and color values:
+- Distinctive detail, input and fallback:
 - Content, behavior and constraints to preserve:
 - Required languages, integrations or channels:
 - Site profile or source for approved facts:

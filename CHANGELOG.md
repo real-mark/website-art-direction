@@ -259,3 +259,7 @@ Adapt the pinned Web Interface Guidelines into 22 separately scored interface ch
 ## reference-interface-review
 
 Apply the interface rubric to the Reference. Add keyboard bypass and shareable categories. Repair localized copy and detail navigation. Reserve space for evidence images.
+
+## focused-visual-workflow
+
+Turn the MotionSites benchmark findings into a build and review workflow. Reuse the existing marks and add early capture to the browser tool.

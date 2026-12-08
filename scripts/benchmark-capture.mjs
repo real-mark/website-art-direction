@@ -42,8 +42,33 @@ try {
     reducedMotion: plan.reducedMotion ?? 'no-preference'
   });
   page.setDefaultTimeout(10_000);
+  const errors = [];
+  const failedRequests = [];
+  if (plan.earlyCapture) {
+    const reportFailure = (url, failure) => {
+      const { origin, pathname } = new URL(url);
+      failedRequests.push({ url: origin + pathname, failure });
+    };
+    page.on('pageerror', error => errors.push(error.message));
+    page.on('console', message => {
+      if (message.type() === 'error') errors.push(message.text());
+    });
+    page.on('requestfailed', request => reportFailure(request.url(), request.failure()?.errorText));
+    page.on('response', response => {
+      if (response.status() >= 400) reportFailure(response.url(), response.status());
+    });
+  }
   const response = await page.goto(url.href, { waitUntil: 'domcontentloaded', timeout: 45_000 });
   assert.ok(response?.ok(), 'Reference page returned an unsuccessful response.');
+  if (plan.earlyCapture) {
+    const session = await page.context().newCDPSession(page);
+    try {
+      const { data } = await session.send('Page.captureScreenshot', { format: 'png' });
+      await writeFile(join(evidenceFolder, 'early.png'), Buffer.from(data, 'base64'));
+    } finally {
+      await session.detach();
+    }
+  }
   await page.evaluate(() => Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 2000))]));
   const viewport = await page.evaluate(() => [innerWidth, innerHeight]);
   assert.deepEqual(viewport, [dimensions.width, dimensions.height], 'Verify actual CSS viewport.');
@@ -129,6 +154,17 @@ try {
     playwright: require('playwright/package.json').version, viewport,
     profile: plan.profile, emulated: true, device: profile.device ?? null,
     touch: profile.touch, userAgent: await page.evaluate(() => navigator.userAgent), reducedMotion: plan.reducedMotion ?? 'no-preference', states };
+  if (plan.earlyCapture) {
+    report.diagnostics = await page.evaluate(() => ({
+      horizontalOverflow: document.documentElement.scrollWidth - innerWidth,
+      loadedFonts: [...new Set([...document.fonts].filter(font => font.status === 'loaded').map(font => font.family))],
+      brokenImages: [...document.images].filter(image => image.complete && !image.naturalWidth).length,
+      videos: [...document.querySelectorAll('video')].map(video => ({
+        paused: video.paused, readyState: video.readyState, hasPoster: Boolean(video.poster)
+      }))
+    }));
+    Object.assign(report.diagnostics, { errors, failedRequests });
+  }
   await writeFile(join(evidenceFolder, 'evidence.json'), JSON.stringify(report, null, 2) + '\n');
   console.log('Captured ' + states.length + ' states. Open ' + join(evidenceFolder, 'evidence.json'));
 } finally {

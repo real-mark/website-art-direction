@@ -13,6 +13,8 @@ description: Design, build, redesign, or critique visually distinctive mobile-fi
 
 **Check languages and controls before handoff.** For each public build and redesign, implement and verify the language baseline in [language, theme and settings](references/language-theme-settings.md). Benchmark every button, pop-up, and dropdown family against the master Reference. Reuse its behavior or record and verify a measurable improvement.
 
+**Design the opening before the build.** For a new site or a visual redesign, use the [visual design workflow](references/visual-design-workflow.md). Write the direction in one sentence. Select one primary composition reference and the main visual. Plan one distinctive detail. Capture early and settled views. Fix blockers and the weakest visual areas before the handoff checks.
+
 **Prepare media-led heroes.** Follow the [hero prompt standard](references/hero-image-prompt.md). Define feeling, approved colors, focal action, empty space and theme-specific crops before generating media. Verify the rendered composition.
 
 **Choose component variants.** Use the [component variants and approval checks](references/component-variants.md) when selecting a component layout. Record the selected option and verify it in the page.
