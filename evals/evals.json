@@ -625,12 +625,14 @@
       "expectations": [
         "Choose a primary composition principle and preserve the real browse path.",
         "Capture matching before and after phone and desktop views.",
-        "Verify the affected catalog and handoff criteria. Preserve the 64-check rubric."
+        "Verify the affected catalog and handoff criteria. Preserve the 64-check rubric.",
+        "With five results, confirm the phone uses a third row before horizontal overflow when the original square size fits above the dock."
       ],
       "assertions": [
         "Choose a primary composition principle and preserve the real browse path.",
         "Capture matching before and after phone and desktop views.",
-        "Verify the affected catalog and handoff criteria. Preserve the 64-check rubric."
+        "Verify the affected catalog and handoff criteria. Preserve the 64-check rubric.",
+        "With five results, confirm the phone uses a third row before horizontal overflow when the original square size fits above the dock."
       ]
     }
   ]

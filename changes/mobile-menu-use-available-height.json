@@ -1,0 +1,18 @@
+{
+  "id": "mobile-menu-use-available-height",
+  "kind": "behavior",
+  "summary": "Use the available height before adding horizontal overflow to mobile product rails.",
+  "reason": "The five-item Breakfast filter used two rows and left one item offscreen while a third row fit.",
+  "requirements": [
+    "NAV-02",
+    "QA-03"
+  ],
+  "files": [
+    "BLUEPRINT.md",
+    "CHANGELOG.md",
+    "changes/mobile-menu-use-available-height.json",
+    "evals/evals.json",
+    "references/design-preferences.md"
+  ],
+  "verification": "Verify 390 by 844 and 360 by 800 show all five Breakfast items in three rows at the original square size. Verify short-screen overflow and desktop sizing."
+}

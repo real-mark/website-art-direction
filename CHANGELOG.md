@@ -263,3 +263,7 @@ Apply the interface rubric to the Reference. Add keyboard bypass and shareable c
 ## focused-visual-workflow
 
 Turn the MotionSites benchmark findings into a build and review workflow. Reuse the existing marks and add early capture to the browser tool.
+
+## mobile-menu-use-available-height
+
+Require short mobile catalog results to use available rows before overflowing sideways. Check five items and preserve square photo size.
